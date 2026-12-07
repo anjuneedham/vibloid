@@ -1,0 +1,90 @@
+# The money gap
+Let's start with the numbers, because that's how my brain works.
+OpenAI expects about 35 billion dollars of revenue this year.
+That's a real business. Man, that's a lot of money.
+But the same reporting says it expects to burn around 45 billion dollars in cash this year.
+So it spends more than it earns, and it plans to keep doing that.
+Now, look. Losing money isn't a crime.
+Lots of great companies lose money early.
+Well, if you think about it, that's the whole venture-capital model.
+Here's how I'd explain it.
+Imagine a YouTube channel where every million views costs more to produce than it earns in RPM.
+That channel only survives if someone keeps wiring it cash.
+And the question is: how long will they keep doing it?
+So that's the real question, not is the tech good?
+The tech is good. I use it daily.
+The question is: who pays for the gap, and for how long?
+
+# The raise and the haircut
+OpenAI closed a huge round earlier this year: 122 billion dollars at an 852 billion dollar valuation.
+Now it's reportedly trying to raise up to 20 billion at a 1.25 trillion dollar valuation.
+That sounds bigger, but the earlier plan was reportedly 30 billion at a valuation of at least 1.4 trillion.
+So the target got cut.
+The same reporting quotes one adviser who said not one of their wealthy clients wanted in on this round.
+One adviser. That's an anecdote, not data.
+But it's the kind of thing I notice.
+Why would anyone invest in this?
+Honestly, plenty of people still would.
+Revenue is growing.
+OpenAI tells investors it expects about 105 billion dollars in 2027.
+But that's a forecast.
+And a forecast is a story the company tells.
+
+# The missed target
+Here's one that stood out.
+Bloomberg reported OpenAI ended November at about 50 billion dollars in annualized revenue,
+roughly 20 percent below an internal target for the fourth quarter.
+Annualized means: take a recent month, multiply by twelve.
+It's a run rate, not money in the bank.
+Careful with those, bro.
+So even on the company's own measure, it reportedly fell short of the plan.
+Man, I don't know about that.
+And remember: the people lending and investing priced things based on the plan.
+
+# When the banks get picky
+So what are the banks actually doing?
+Let me be careful here, because some of the claims going around aren't accurate.
+Fact one.
+SoftBank, one of OpenAI's big backers, reportedly tried to borrow against its OpenAI stake.
+Bloomberg reported that loan was cut from 10 billion to as little as 6 billion because creditors balked at the valuation.
+Later reporting said talks to raise at least 6 billion stalled.
+Fact two.
+The Information reported OpenAI couldn't close about 18 billion dollars of financing tied to its Broadcom custom chip partnership.
+And a correction, because you might have seen this one.
+Bloomberg reported a stalled 3.1 billion dollar loan for Nvidia chips.
+That deal is for a company in Indonesia called Zankore.
+It's not OpenAI's loan.
+I'm saying that because it's easy to blur those together, and I don't want to put words in anyone's mouth.
+But look at the pattern.
+Lenders seem pickier about AI financing than they were a year ago.
+That's a pattern, not a verdict.
+Also: some of this comes from people familiar with the matter.
+So these are reports, not confirmed facts.
+I'm telling you what's been reported, and where it was reported.
+
+# The compute bill
+Now the biggest number of all.
+OpenAI originally talked about around 1.4 trillion dollars of compute commitments.
+Reportedly, it's now telling investors it's targeting about 600 billion in total compute spend.
+That's a big cut.
+Is it good news or bad news? Both, honestly.
+It's less risk.
+It's also an admission that the first plan was too big.
+So this is how I look at it.
+When a company walks back a number that size, you don't panic.
+But you do ask what changed.
+
+# The IPO and your pension
+Now why should a 35-year-old with a decent portfolio care?
+OpenAI isn't listed.
+Reportedly, an IPO has been pushed to the first half of 2027.
+But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.
+Nasdaq has a fast-entry rule for the very largest listings.
+CRSP's rules would add some mega-IPOs within days.
+Providers also limit the starting weight.
+So here's my inference, and I'm flagging it as mine:
+if you hold broad index funds, which a lot of retirement accounts do, you could end up owning a slice of it.
+Not automatically.
+It depends on the index and where the company lists.
+I'm not telling you that's good or bad.
+I'm telling you to check.

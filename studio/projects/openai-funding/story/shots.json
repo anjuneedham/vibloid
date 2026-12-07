@@ -1,0 +1,2854 @@
+{
+ "title": "OpenAI Spends More Than It Makes (animated sections)",
+ "duration": 350.896,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.7,
+   "line": "Let's start with the numbers, because that's how my brain works.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.42,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        1.2,
+        "explain"
+       ]
+      ],
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.7,
+   "end": 9.19,
+   "line": "OpenAI expects about 35 billion dollars of revenue this year.",
+   "scene": "stat",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "stat",
+    "val": 35,
+    "pre": "$",
+    "suf": "B",
+    "label": "EXPECTED REVENUE · 2026",
+    "color": "good",
+    "at": [
+     "35",
+     "thirty"
+    ],
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 9.19,
+   "end": 13.73,
+   "line": "That's a real business. Man, that's a lot of money.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "smirk",
+    "expr2": "awe"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 13.73,
+   "end": 17.42,
+   "line": "But the same reporting says it expects to burn around 45 billion dollars in cash this year.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "2026 · REPORTED / EXPECTED",
+    "max": 50,
+    "src": "Source: The Information",
+    "rows": [
+     {
+      "label": "REVENUE",
+      "val": 35,
+      "text": "~$35B",
+      "color": "good",
+      "t": 0.3
+     },
+     {
+      "label": "CASH BURN",
+      "val": 45,
+      "text": "~$45B",
+      "color": "red",
+      "at": [
+       "45",
+       "forty"
+      ]
+     }
+    ],
+    "note": "Reported or expected figures. Not audited."
+   }
+  },
+  {
+   "id": "s005",
+   "start": 17.42,
+   "end": 20.92,
+   "line": "But the same reporting says it expects to burn around 45 billion dollars in cash this year.",
+   "scene": "face",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "INVESTOR",
+    "set": "office",
+    "expr": "worried"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 20.92,
+   "end": 26.69,
+   "line": "So it spends more than it earns, and it plans to keep doing that.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "nodes": [
+     {
+      "l": "INVESTORS",
+      "ic": "person",
+      "c": "good"
+     },
+     {
+      "l": "OPENAI",
+      "ic": "tower",
+      "c": "gold"
+     },
+     {
+      "l": "CHIPS & DATA CENTRES",
+      "ic": "chip",
+      "c": "red"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "CASH IN",
+      "c": "good"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "label": "CASH OUT",
+      "c": "red"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "start": 26.69,
+   "end": 30.07,
+   "line": "Now, look. Losing money isn't a crime.",
+   "scene": "face",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "street",
+    "expr": "neutral",
+    "expr2": "smile",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s008",
+   "start": 30.07,
+   "end": 33.26,
+   "line": "Lots of great companies lose money early.",
+   "scene": "scene",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "mood": "dusk",
+    "cam": "left",
+    "cast": [
+     {
+      "w": "EXTRA",
+      "x": 0.1,
+      "walk": [
+       0.1,
+       0.55
+      ]
+     },
+     {
+      "w": "EXTRA",
+      "x": 0.9,
+      "walk": [
+       0.9,
+       0.5
+      ]
+     },
+     {
+      "w": "INVESTOR",
+      "x": 0.72,
+      "pose": "stand",
+      "e": "thinking",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 33.26,
+   "end": 38.19,
+   "line": "Well, if you think about it, that's the whole venture-capital model.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "nodes": [
+     {
+      "l": "FUNDING",
+      "ic": "money",
+      "c": "good"
+     },
+     {
+      "l": "LOSSES",
+      "ic": "chart",
+      "c": "red"
+     },
+     {
+      "l": "SCALE",
+      "ic": "tower",
+      "c": "gold"
+     },
+     {
+      "l": "PROFIT?",
+      "ic": "question",
+      "c": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s010",
+   "start": 38.19,
+   "end": 40.48,
+   "line": "Here's how I'd explain it.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cam": "left",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.4,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.5,
+        "explain"
+       ]
+      ],
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 40.48,
+   "end": 47.75,
+   "line": "Imagine a YouTube channel where every million views costs more to produce than it earns in RPM.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "HYPOTHETICAL YOUTUBE CHANNEL",
+    "max": 10,
+    "rows": [
+     {
+      "label": "COST TO PRODUCE 1M VIEWS",
+      "val": 9,
+      "color": "red",
+      "text": "",
+      "t": 0.5
+     },
+     {
+      "label": "RPM EARNED PER 1M VIEWS",
+      "val": 6,
+      "color": "good",
+      "text": "",
+      "at": [
+       "RPM",
+       "earns"
+      ]
+     }
+    ],
+    "stamp": {
+     "str": "HYPOTHETICAL",
+     "color": "gold",
+     "y": 0.88,
+     "size": 64,
+     "at": 0.8
+    }
+   }
+  },
+  {
+   "id": "s012",
+   "start": 47.75,
+   "end": 52.2,
+   "line": "That channel only survives if someone keeps wiring it cash.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "stamp": {
+     "str": "HYPOTHETICAL",
+     "color": "gold",
+     "y": 0.88,
+     "size": 64,
+     "at": 0.5
+    },
+    "nodes": [
+     {
+      "l": "BACKER",
+      "ic": "money",
+      "c": "good"
+     },
+     {
+      "l": "THE CHANNEL",
+      "ic": "chart",
+      "c": "gold"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "CASH, AGAIN",
+      "c": "good"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s013",
+   "start": 52.2,
+   "end": 57.1,
+   "line": "And the question is: how long will they keep doing it?",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "INVESTOR",
+    "set": "office",
+    "expr": "worried",
+    "expr2": "confused"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 57.1,
+   "end": 61.37,
+   "line": "So that's the real question, not is the tech good?",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "IS THE TECH GOOD?",
+    "strike": true,
+    "strikeAt": [
+     "not"
+    ],
+    "color": "cream",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 61.37,
+   "end": 64.95,
+   "line": "The tech is good. I use it daily.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cam": "right",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.45,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.8,
+        "think"
+       ]
+      ],
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s016",
+   "start": 64.95,
+   "end": 71.39,
+   "line": "The question is: who pays for the gap, and for how long?",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "WHO PAYS FOR THE GAP?",
+    "sub": "AND FOR HOW LONG?",
+    "color": "gold",
+    "bg": "street",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 71.39,
+   "end": 79.03,
+   "line": "OpenAI closed a huge round earlier this year: 122 billion dollars at an 852 billion dollar valuation.",
+   "scene": "stat2",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "stat2",
+    "head": "ROUND CLOSED 31 MAR 2026",
+    "src": "Source: company announcement, as reported",
+    "a": {
+     "val": 122,
+     "pre": "$",
+     "suf": "B",
+     "label": "RAISED",
+     "color": "good",
+     "at": [
+      "122"
+     ]
+    },
+    "b": {
+     "val": 852,
+     "pre": "$",
+     "suf": "B",
+     "label": "VALUATION",
+     "color": "gold",
+     "at": [
+      "852"
+     ]
+    }
+   }
+  },
+  {
+   "id": "s018",
+   "start": 79.03,
+   "end": 85.88,
+   "line": "Now it's reportedly trying to raise up to 20 billion at a 1.25 trillion dollar valuation.",
+   "scene": "stat2",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "stat2",
+    "head": "REPORTEDLY SEEKING NOW",
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)",
+    "a": {
+     "val": 20,
+     "pre": "UP TO $",
+     "suf": "B",
+     "label": "RAISE",
+     "color": "gold"
+    },
+    "b": {
+     "val": 1.25,
+     "dec": 2,
+     "pre": "$",
+     "suf": "T",
+     "label": "VALUATION",
+     "color": "gold"
+    }
+   }
+  },
+  {
+   "id": "s019",
+   "start": 85.88,
+   "end": 90.11,
+   "line": "That sounds bigger, but the earlier plan was reportedly 30 billion at a valuation of at least 1.4 trillion.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "RAISE TARGET",
+    "max": 30,
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)",
+    "rows": [
+     {
+      "label": "SEPTEMBER PLAN · AT $1.4T+ VALUATION",
+      "val": 30,
+      "text": "$30B",
+      "color": "blue",
+      "t": 0.4
+     },
+     {
+      "label": "NOW · AT $1.25T VALUATION",
+      "val": 20,
+      "text": "UP TO $20B",
+      "color": "gold",
+      "t": 3.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "s020",
+   "start": 90.11,
+   "end": 93.99,
+   "line": "That sounds bigger, but the earlier plan was reportedly 30 billion at a valuation of at least 1.4 trillion.",
+   "scene": "face",
+   "set": "bank",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "bank",
+    "expr": "thinking"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s021",
+   "start": 93.99,
+   "end": 96.2,
+   "line": "So the target got cut.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "RAISE TARGET",
+    "max": 30,
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)",
+    "stamp": {
+     "str": "TARGET CUT",
+     "color": "red",
+     "y": 0.86,
+     "size": 80,
+     "at": 0.8
+    },
+    "rows": [
+     {
+      "label": "SEPTEMBER PLAN",
+      "val": 30,
+      "text": "$30B",
+      "color": "blue",
+      "t": 0.1,
+      "strike": true,
+      "strikeAt": [
+       0.9
+      ]
+     },
+     {
+      "label": "NOW",
+      "val": 20,
+      "text": "UP TO $20B",
+      "color": "gold",
+      "t": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "id": "s022",
+   "start": 96.2,
+   "end": 104.25,
+   "line": "The same reporting quotes one adviser who said not one of their wealthy clients wanted in on this round.",
+   "scene": "scene",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "bank",
+    "door": 0.25,
+    "cam": "left",
+    "cast": [
+     {
+      "w": "BANKER",
+      "x": 0.62,
+      "pose": "shrug",
+      "e": "neutral",
+      "f": -1
+     },
+     {
+      "w": "EXTRA",
+      "x": 0.5,
+      "walk": [
+       0.5,
+       0.15
+      ]
+     },
+     {
+      "w": "EXTRA",
+      "x": 0.4,
+      "walk": [
+       0.4,
+       0.05
+      ]
+     },
+     {
+      "w": "EXTRA",
+      "x": 0.3,
+      "walk": [
+       0.3,
+       -0.05
+      ]
+     }
+    ],
+    "callout": {
+     "at": [
+      0.62,
+      0.34
+     ],
+     "to": [
+      0.74,
+      0.22
+     ],
+     "str": "ONE ADVISER (FT)"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s023",
+   "start": 104.25,
+   "end": 107.71,
+   "line": "One adviser. That's an anecdote, not data.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "ANECDOTE, NOT DATA",
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s024",
+   "start": 107.71,
+   "end": 111.1,
+   "line": "But it's the kind of thing I notice.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "thinking"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s025",
+   "start": 111.1,
+   "end": 113.81,
+   "line": "Why would anyone invest in this?",
+   "scene": "face",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "INVESTOR",
+    "set": "street",
+    "expr": "confused",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s026",
+   "start": 113.81,
+   "end": 116.66,
+   "line": "Honestly, plenty of people still would.",
+   "scene": "scene",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "mood": "golden",
+    "cam": "right",
+    "cast": [
+     {
+      "w": "EXTRA",
+      "x": 0.05,
+      "walk": [
+       0.05,
+       0.5
+      ]
+     },
+     {
+      "w": "EXTRA",
+      "x": 0.2,
+      "walk": [
+       0.2,
+       0.6
+      ]
+     },
+     {
+      "w": "EXTRA",
+      "x": 0.0,
+      "walk": [
+       0.0,
+       0.4
+      ]
+     },
+     {
+      "w": "INVESTOR",
+      "x": 0.25,
+      "pose": "stand",
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s027",
+   "start": 116.66,
+   "end": 118.21,
+   "line": "Revenue is growing.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.4,
+      "pose": "point",
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s028",
+   "start": 118.21,
+   "end": 123.14,
+   "line": "OpenAI tells investors it expects about 105 billion dollars in 2027.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "REVENUE",
+    "max": 105,
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)",
+    "rows": [
+     {
+      "label": "2026 · EXPECTED",
+      "val": 35,
+      "text": "~$35B",
+      "color": "good",
+      "t": 0.3
+     },
+     {
+      "label": "2027 · FORECAST",
+      "val": 105,
+      "text": "~$105B",
+      "color": "gold",
+      "outline": true,
+      "at": [
+       "105"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s029",
+   "start": 123.14,
+   "end": 125.05,
+   "line": "But that's a forecast.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "A FORECAST",
+    "sub": "NOT A RESULT",
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s030",
+   "start": 125.05,
+   "end": 130.1,
+   "line": "And a forecast is a story the company tells.",
+   "scene": "face",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "street",
+    "expr": "smirk",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s031",
+   "start": 130.1,
+   "end": 132.39,
+   "line": "Here's one that stood out.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "flat",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.42,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.6,
+        "point"
+       ]
+      ],
+      "e": "thinking",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s032",
+   "start": 132.39,
+   "end": 138.13,
+   "line": "Bloomberg reported OpenAI ended November at about 50 billion dollars in annualized revenue,",
+   "scene": "stat",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "stat",
+    "val": 50,
+    "pre": "$",
+    "suf": "B",
+    "label": "ANNUALIZED REVENUE · END OF NOV",
+    "color": "gold",
+    "at": [
+     "50",
+     "fifty"
+    ],
+    "src": "Source: Bloomberg, via secondary reports"
+   }
+  },
+  {
+   "id": "s033",
+   "start": 138.13,
+   "end": 143.04,
+   "line": "roughly 20 percent below an internal target for the fourth quarter.",
+   "scene": "gauge",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "gauge",
+    "pct": 0.8,
+    "label": "VS INTERNAL Q4 TARGET",
+    "gapText": "-20%",
+    "at": [
+     "20",
+     "twenty"
+    ],
+    "src": "Source: Bloomberg, via secondary reports"
+   }
+  },
+  {
+   "id": "s034",
+   "start": 143.04,
+   "end": 147.42,
+   "line": "Annualized means: take a recent month, multiply by twelve.",
+   "scene": "formula",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "formula",
+    "sub": "A RUN RATE",
+    "parts": [
+     {
+      "s": "1 RECENT MONTH",
+      "box": true
+     },
+     {
+      "s": "×"
+     },
+     {
+      "s": "12"
+     },
+     {
+      "s": "="
+     },
+     {
+      "s": "ANNUALIZED",
+      "c": "gold",
+      "box": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s035",
+   "start": 147.42,
+   "end": 151.17,
+   "line": "It's a run rate, not money in the bank.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "A RUN RATE",
+     "NOT CASH IN THE BANK"
+    ],
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s036",
+   "start": 151.17,
+   "end": 153.12,
+   "line": "Careful with those, bro.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "smirk"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s037",
+   "start": 153.12,
+   "end": 159.09,
+   "line": "So even on the company's own measure, it reportedly fell short of the plan.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "down",
+    "cast": [
+     {
+      "w": "INVESTOR",
+      "x": 0.42,
+      "pose": "crossArms",
+      "e": "worried",
+      "f": 1
+     }
+    ],
+    "stamp": {
+     "str": "REPORTEDLY SHORT OF PLAN",
+     "color": "red",
+     "y": 0.3,
+     "size": 70
+    },
+    "src": "Source: Bloomberg, via secondary reports"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s038",
+   "start": 159.09,
+   "end": 161.74,
+   "line": "Man, I don't know about that.",
+   "scene": "face",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "street",
+    "expr": "confused",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s039",
+   "start": 161.74,
+   "end": 168.94,
+   "line": "And remember: the people lending and investing priced things based on the plan.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "nodes": [
+     {
+      "l": "THE PLAN",
+      "ic": "chart",
+      "c": "gold"
+     },
+     {
+      "l": "THE PRICE",
+      "ic": "money",
+      "c": "gold"
+     },
+     {
+      "l": "INVESTORS & LENDERS",
+      "ic": "bank",
+      "c": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s040",
+   "start": 168.94,
+   "end": 172.05,
+   "line": "So what are the banks actually doing?",
+   "scene": "scene",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "bank",
+    "door": 0.3,
+    "cast": [
+     {
+      "w": "BANKER",
+      "x": 0.34,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.8,
+        "shrug"
+       ]
+      ],
+      "e": "neutral",
+      "f": 1
+     },
+     {
+      "w": "HOST",
+      "x": 0.7,
+      "pose": "stand",
+      "e": "thinking",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s041",
+   "start": 172.05,
+   "end": 178.12,
+   "line": "Let me be careful here, because some of the claims going around aren't accurate.",
+   "scene": "face",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "bank",
+    "expr": "worried"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s042",
+   "start": 178.12,
+   "end": 179.17,
+   "line": "Fact one.",
+   "scene": "card",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "FACT 1",
+    "color": "gold",
+    "bg": "bank"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s043",
+   "start": 179.17,
+   "end": 185.46,
+   "line": "SoftBank, one of OpenAI's big backers, reportedly tried to borrow against its OpenAI stake.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "src": "Source: Bloomberg",
+    "nodes": [
+     {
+      "l": "SOFTBANK",
+      "ic": "fund",
+      "c": "gold"
+     },
+     {
+      "l": "OPENAI STAKE",
+      "ic": "tower",
+      "c": "blue"
+     },
+     {
+      "l": "LENDERS",
+      "ic": "bank",
+      "c": "blue"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "HOLDS",
+      "c": "blue"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "label": "BORROW AGAINST",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s044",
+   "start": 185.46,
+   "end": 194.45,
+   "line": "Bloomberg reported that loan was cut from 10 billion to as little as 6 billion because creditors balked at the valuation.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "SOFTBANK LOAN",
+    "max": 10,
+    "src": "Source: Bloomberg, via The Decoder",
+    "rows": [
+     {
+      "label": "LOAN SOUGHT",
+      "val": 10,
+      "text": "$10B",
+      "color": "blue",
+      "t": 0.3,
+      "strike": true,
+      "strikeAt": [
+       "6",
+       "six"
+      ]
+     },
+     {
+      "label": "LOAN NOW (AS LITTLE AS)",
+      "val": 6,
+      "text": "~$6B",
+      "color": "red",
+      "at": [
+       "6",
+       "six"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s045",
+   "start": 194.45,
+   "end": 199.28,
+   "line": "Later reporting said talks to raise at least 6 billion stalled.",
+   "scene": "reports",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "reports",
+    "head": "LATER REPORTING",
+    "stamp": {
+     "str": "STALLED",
+     "color": "red",
+     "y": 0.84,
+     "size": 80,
+     "at": 1.4
+    },
+    "cards": [
+     {
+      "tag": "BLOOMBERG",
+      "head": "Talks to raise $6B+ against OpenAI stake stalled",
+      "sub": "The reporting says the reason is unclear",
+      "c": "red",
+      "t": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "s046",
+   "start": 199.28,
+   "end": 200.33,
+   "line": "Fact two.",
+   "scene": "card",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "FACT 2",
+    "color": "gold",
+    "bg": "bank"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s047",
+   "start": 200.33,
+   "end": 204.82,
+   "line": "The Information reported OpenAI couldn't close about 18 billion dollars of financing tied to its Broadcom custom chip partnership.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "src": "Source: The Information",
+    "nodes": [
+     {
+      "l": "OPENAI",
+      "ic": "tower",
+      "c": "gold"
+     },
+     {
+      "l": "CUSTOM CHIPS (BROADCOM)",
+      "ic": "chip",
+      "c": "blue"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "~$18B FINANCING",
+      "c": "red",
+      "brk": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s048",
+   "start": 204.82,
+   "end": 208.9,
+   "line": "The Information reported OpenAI couldn't close about 18 billion dollars of financing tied to its Broadcom custom chip partnership.",
+   "scene": "face",
+   "set": "bank",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "bank",
+    "expr": "neutral"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s049",
+   "start": 208.9,
+   "end": 213.27,
+   "line": "And a correction, because you might have seen this one.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "A CORRECTION",
+    "color": "gold",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s050",
+   "start": 213.27,
+   "end": 218.24,
+   "line": "Bloomberg reported a stalled 3.1 billion dollar loan for Nvidia chips.",
+   "scene": "stat",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "stat",
+    "val": 3.1,
+    "dec": 1,
+    "pre": "$",
+    "suf": "B",
+    "label": "STALLED LOAN · NVIDIA CHIPS",
+    "color": "red",
+    "at": [
+     "3.1",
+     "three"
+    ],
+    "src": "Source: Bloomberg"
+   }
+  },
+  {
+   "id": "s051",
+   "start": 218.24,
+   "end": 222.61,
+   "line": "That deal is for a company in Indonesia called Zankore.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "src": "Source: Bloomberg",
+    "nodes": [
+     {
+      "l": "LENDING BANKS",
+      "ic": "bank",
+      "c": "blue"
+     },
+     {
+      "l": "ZANKORE (INDONESIA)",
+      "ic": "tower",
+      "c": "gold"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "$3.1B CHIP LOAN",
+      "c": "red",
+      "brk": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "s052",
+   "start": 222.61,
+   "end": 224.54,
+   "line": "It's not OpenAI's loan.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "NOT AN",
+     "OPENAI LOAN"
+    ],
+    "color": "gold",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s053",
+   "start": 224.54,
+   "end": 232.93,
+   "line": "I'm saying that because it's easy to blur those together, and I don't want to put words in anyone's mouth.",
+   "scene": "face",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "bank",
+    "expr": "determined",
+    "expr2": "neutral"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s054",
+   "start": 232.93,
+   "end": 235.18,
+   "line": "But look at the pattern.",
+   "scene": "scene",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "bank",
+    "doorAnim": true,
+    "cam": "pull",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.3,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.6,
+        "point"
+       ]
+      ],
+      "e": "neutral",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s055",
+   "start": 235.18,
+   "end": 240.37,
+   "line": "Lenders seem pickier about AI financing than they were a year ago.",
+   "scene": "reports",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "reports",
+    "head": "REPORTED, NOT CONFIRMED",
+    "cards": [
+     {
+      "tag": "BLOOMBERG",
+      "head": "SoftBank loan cut, then stalled",
+      "c": "red"
+     },
+     {
+      "tag": "THE INFORMATION",
+      "head": "About $18B chip financing not closed",
+      "c": "red"
+     },
+     {
+      "tag": "BLOOMBERG",
+      "head": "$3.1B Zankore loan stalled (not OpenAI)",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s056",
+   "start": 240.37,
+   "end": 243.08,
+   "line": "That's a pattern, not a verdict.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "A PATTERN",
+     "NOT A VERDICT"
+    ],
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s057",
+   "start": 243.08,
+   "end": 248.14,
+   "line": "Also: some of this comes from people familiar with the matter.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "PEOPLE FAMILIAR WITH THE MATTER",
+    "sub": "UNNAMED SOURCES",
+    "color": "blue",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s058",
+   "start": 248.14,
+   "end": 251.35,
+   "line": "So these are reports, not confirmed facts.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "REPORTS",
+     "NOT CONFIRMED FACTS"
+    ],
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s059",
+   "start": 251.35,
+   "end": 257.4,
+   "line": "I'm telling you what's been reported, and where it was reported.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "flat",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.42,
+      "pose": "explain",
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s060",
+   "start": 257.4,
+   "end": 260.07,
+   "line": "Now the biggest number of all.",
+   "scene": "scene",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "mood": "night",
+    "cam": "pull",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.3,
+      "pose": "stand",
+      "e": "thinking",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s061",
+   "start": 260.07,
+   "end": 265.28,
+   "line": "OpenAI originally talked about around 1.4 trillion dollars of compute commitments.",
+   "scene": "receipt",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "receipt",
+    "head": "COMPUTE COMMITMENTS",
+    "src": "Source: The Information",
+    "items": [
+     {
+      "l": "ORIGINALLY TALKED ABOUT",
+      "v": "~$1.4T",
+      "color": "red",
+      "t": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "s062",
+   "start": 265.28,
+   "end": 271.65,
+   "line": "Reportedly, it's now telling investors it's targeting about 600 billion in total compute spend.",
+   "scene": "receipt",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "receipt",
+    "head": "COMPUTE COMMITMENTS",
+    "src": "Source: The Information",
+    "items": [
+     {
+      "l": "ORIGINALLY TALKED ABOUT",
+      "v": "~$1.4T",
+      "color": "red",
+      "t": 0.3,
+      "strike": true,
+      "strikeAt": [
+       "600",
+       "six"
+      ]
+     },
+     {
+      "l": "NOW TARGETING (REPORTEDLY)",
+      "v": "~$600B",
+      "color": "good",
+      "at": [
+       "600",
+       "six"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s063",
+   "start": 271.65,
+   "end": 273.46,
+   "line": "That's a big cut.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "A BIG CUT",
+    "color": "red",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s064",
+   "start": 273.46,
+   "end": 277.56,
+   "line": "Is it good news or bad news? Both, honestly.",
+   "scene": "face",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "INVESTOR",
+    "set": "bank",
+    "expr": "confused",
+    "expr2": "thinking"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s065",
+   "start": 277.56,
+   "end": 279.03,
+   "line": "It's less risk.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "LESS RISK",
+    "color": "good",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s066",
+   "start": 279.03,
+   "end": 283.7,
+   "line": "It's also an admission that the first plan was too big.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "THE FIRST PLAN",
+     "WAS TOO BIG?"
+    ],
+    "color": "red",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s067",
+   "start": 283.7,
+   "end": 286.93,
+   "line": "So this is how I look at it.",
+   "scene": "face",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "street",
+    "expr": "smile",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s068",
+   "start": 286.93,
+   "end": 292.04,
+   "line": "When a company walks back a number that size, you don't panic.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "flat",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.42,
+      "pose": "relaxed",
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s069",
+   "start": 292.04,
+   "end": 295.87,
+   "line": "But you do ask what changed.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "WHAT CHANGED?",
+    "color": "gold",
+    "bg": "street",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s070",
+   "start": 295.87,
+   "end": 300.3,
+   "line": "Now why should a 35-year-old with a decent portfolio care?",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cast": [
+     {
+      "w": "INVESTOR",
+      "x": 0.45,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.8,
+        "think"
+       ]
+      ],
+      "e": "thinking",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s071",
+   "start": 300.3,
+   "end": 301.87,
+   "line": "OpenAI isn't listed.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "NOT LISTED YET",
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s072",
+   "start": 301.87,
+   "end": 306.96,
+   "line": "Reportedly, an IPO has been pushed to the first half of 2027.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "IPO: FIRST HALF OF 2027",
+    "sub": "REPORTEDLY PUSHED BACK",
+    "color": "gold",
+    "bg": "void",
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)"
+   }
+  },
+  {
+   "id": "s073",
+   "start": 306.96,
+   "end": 310.33,
+   "line": "But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.",
+   "scene": "conv",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "conv",
+    "at": [
+     "lists"
+    ],
+    "src": "Source: Nasdaq, Morningstar"
+   }
+  },
+  {
+   "id": "s074",
+   "start": 310.33,
+   "end": 313.93,
+   "line": "But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "RULES ARE CHANGING",
+    "sub": "SO MEGA-IPOS CAN JOIN INDEXES FASTER",
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s075",
+   "start": 313.93,
+   "end": 318.38,
+   "line": "Nasdaq has a fast-entry rule for the very largest listings.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "NASDAQ-100 FAST ENTRY",
+    "sub": "FOR THE VERY LARGEST IPOS",
+    "color": "blue",
+    "bg": "void",
+    "src": "Source: Nasdaq"
+   }
+  },
+  {
+   "id": "s076",
+   "start": 318.38,
+   "end": 322.05,
+   "line": "CRSP's rules would add some mega-IPOs within days.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "CRSP: WITHIN DAYS",
+    "sub": "FOR SOME MEGA-IPOS",
+    "color": "blue",
+    "bg": "void",
+    "src": "Source: Nasdaq, Morningstar"
+   }
+  },
+  {
+   "id": "s077",
+   "start": 322.05,
+   "end": 324.94,
+   "line": "Providers also limit the starting weight.",
+   "scene": "conv",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "conv",
+    "at": [],
+    "cap": "LIMITED STARTING WEIGHT",
+    "src": "Source: Nasdaq, Morningstar"
+   }
+  },
+  {
+   "id": "s078",
+   "start": 324.94,
+   "end": 329.25,
+   "line": "So here's my inference, and I'm flagging it as mine:",
+   "scene": "card",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "MY INFERENCE",
+    "sub": "NOT A SOURCED FACT",
+    "color": "gold",
+    "bg": "bank"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s079",
+   "start": 329.25,
+   "end": 338.28,
+   "line": "if you hold broad index funds, which a lot of retirement accounts do, you could end up owning a slice of it.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "nodes": [
+     {
+      "l": "YOU",
+      "ic": "person",
+      "c": "blue"
+     },
+     {
+      "l": "YOUR INDEX FUND",
+      "ic": "fund",
+      "c": "gold"
+     },
+     {
+      "l": "A NEW LISTING?",
+      "ic": "question",
+      "c": "red"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "HOLD",
+      "c": "blue"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "label": "COULD OWN",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s080",
+   "start": 338.28,
+   "end": 339.51,
+   "line": "Not automatically.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "NOT AUTOMATICALLY",
+    "color": "red",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s081",
+   "start": 339.51,
+   "end": 343.82,
+   "line": "It depends on the index and where the company lists.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "DEPENDS ON THE INDEX",
+     "AND WHERE IT LISTS"
+    ],
+    "color": "cream",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s082",
+   "start": 343.82,
+   "end": 347.27,
+   "line": "I'm not telling you that's good or bad.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "neutral"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s083",
+   "start": 347.27,
+   "end": 350.896,
+   "line": "I'm telling you to check.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "CHECK WHAT YOU OWN",
+    "color": "gold",
+    "bg": "street",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 71.39,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 71.39,
+   "end": 130.1,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 130.1,
+   "end": 168.94,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 168.94,
+   "end": 257.4,
+   "mood": "dark",
+   "intensity": 0.45
+  },
+  {
+   "start": 257.4,
+   "end": 295.87,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 295.87,
+   "end": 350.896,
+   "mood": "calm",
+   "intensity": 0.4
+  }
+ ]
+}

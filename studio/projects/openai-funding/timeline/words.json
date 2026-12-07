@@ -1,0 +1,3890 @@
+{
+ "source": "estimate",
+ "words": [
+  {
+   "word": "Let's",
+   "start": 0.0,
+   "end": 0.378
+  },
+  {
+   "word": "start",
+   "start": 0.42,
+   "end": 0.798
+  },
+  {
+   "word": "with",
+   "start": 0.84,
+   "end": 1.2
+  },
+  {
+   "word": "the",
+   "start": 1.24,
+   "end": 1.582
+  },
+  {
+   "word": "numbers,",
+   "start": 1.62,
+   "end": 2.052
+  },
+  {
+   "word": "because",
+   "start": 2.1,
+   "end": 2.514
+  },
+  {
+   "word": "that's",
+   "start": 2.56,
+   "end": 2.956
+  },
+  {
+   "word": "how",
+   "start": 3.0,
+   "end": 3.342
+  },
+  {
+   "word": "my",
+   "start": 3.38,
+   "end": 3.704
+  },
+  {
+   "word": "brain",
+   "start": 3.74,
+   "end": 4.118
+  },
+  {
+   "word": "works.",
+   "start": 4.16,
+   "end": 4.556
+  },
+  {
+   "word": "OpenAI",
+   "start": 4.85,
+   "end": 5.246
+  },
+  {
+   "word": "expects",
+   "start": 5.29,
+   "end": 5.704
+  },
+  {
+   "word": "about",
+   "start": 5.75,
+   "end": 6.128
+  },
+  {
+   "word": "35",
+   "start": 6.17,
+   "end": 6.494
+  },
+  {
+   "word": "billion",
+   "start": 6.53,
+   "end": 6.944
+  },
+  {
+   "word": "dollars",
+   "start": 6.99,
+   "end": 7.404
+  },
+  {
+   "word": "of",
+   "start": 7.45,
+   "end": 7.774
+  },
+  {
+   "word": "revenue",
+   "start": 7.81,
+   "end": 8.224
+  },
+  {
+   "word": "this",
+   "start": 8.27,
+   "end": 8.63
+  },
+  {
+   "word": "year.",
+   "start": 8.67,
+   "end": 9.048
+  },
+  {
+   "word": "That's",
+   "start": 9.34,
+   "end": 9.736
+  },
+  {
+   "word": "a",
+   "start": 9.78,
+   "end": 10.086
+  },
+  {
+   "word": "real",
+   "start": 10.12,
+   "end": 10.48
+  },
+  {
+   "word": "business.",
+   "start": 10.52,
+   "end": 10.97
+  },
+  {
+   "word": "Man,",
+   "start": 11.27,
+   "end": 11.63
+  },
+  {
+   "word": "that's",
+   "start": 11.67,
+   "end": 12.066
+  },
+  {
+   "word": "a",
+   "start": 12.11,
+   "end": 12.416
+  },
+  {
+   "word": "lot",
+   "start": 12.45,
+   "end": 12.792
+  },
+  {
+   "word": "of",
+   "start": 12.83,
+   "end": 13.154
+  },
+  {
+   "word": "money.",
+   "start": 13.19,
+   "end": 13.586
+  },
+  {
+   "word": "But",
+   "start": 13.88,
+   "end": 14.222
+  },
+  {
+   "word": "the",
+   "start": 14.26,
+   "end": 14.602
+  },
+  {
+   "word": "same",
+   "start": 14.64,
+   "end": 15.0
+  },
+  {
+   "word": "reporting",
+   "start": 15.04,
+   "end": 15.49
+  },
+  {
+   "word": "says",
+   "start": 15.54,
+   "end": 15.9
+  },
+  {
+   "word": "it",
+   "start": 15.94,
+   "end": 16.264
+  },
+  {
+   "word": "expects",
+   "start": 16.3,
+   "end": 16.714
+  },
+  {
+   "word": "to",
+   "start": 16.76,
+   "end": 17.084
+  },
+  {
+   "word": "burn",
+   "start": 17.12,
+   "end": 17.48
+  },
+  {
+   "word": "around",
+   "start": 17.52,
+   "end": 17.916
+  },
+  {
+   "word": "45",
+   "start": 17.96,
+   "end": 18.284
+  },
+  {
+   "word": "billion",
+   "start": 18.32,
+   "end": 18.734
+  },
+  {
+   "word": "dollars",
+   "start": 18.78,
+   "end": 19.194
+  },
+  {
+   "word": "in",
+   "start": 19.24,
+   "end": 19.564
+  },
+  {
+   "word": "cash",
+   "start": 19.6,
+   "end": 19.96
+  },
+  {
+   "word": "this",
+   "start": 20.0,
+   "end": 20.36
+  },
+  {
+   "word": "year.",
+   "start": 20.4,
+   "end": 20.778
+  },
+  {
+   "word": "So",
+   "start": 21.07,
+   "end": 21.394
+  },
+  {
+   "word": "it",
+   "start": 21.43,
+   "end": 21.754
+  },
+  {
+   "word": "spends",
+   "start": 21.79,
+   "end": 22.186
+  },
+  {
+   "word": "more",
+   "start": 22.23,
+   "end": 22.59
+  },
+  {
+   "word": "than",
+   "start": 22.63,
+   "end": 22.99
+  },
+  {
+   "word": "it",
+   "start": 23.03,
+   "end": 23.354
+  },
+  {
+   "word": "earns,",
+   "start": 23.39,
+   "end": 23.786
+  },
+  {
+   "word": "and",
+   "start": 23.83,
+   "end": 24.172
+  },
+  {
+   "word": "it",
+   "start": 24.21,
+   "end": 24.534
+  },
+  {
+   "word": "plans",
+   "start": 24.57,
+   "end": 24.948
+  },
+  {
+   "word": "to",
+   "start": 24.99,
+   "end": 25.314
+  },
+  {
+   "word": "keep",
+   "start": 25.35,
+   "end": 25.71
+  },
+  {
+   "word": "doing",
+   "start": 25.75,
+   "end": 26.128
+  },
+  {
+   "word": "that.",
+   "start": 26.17,
+   "end": 26.548
+  },
+  {
+   "word": "Now,",
+   "start": 26.84,
+   "end": 27.2
+  },
+  {
+   "word": "look.",
+   "start": 27.24,
+   "end": 27.618
+  },
+  {
+   "word": "Losing",
+   "start": 27.91,
+   "end": 28.306
+  },
+  {
+   "word": "money",
+   "start": 28.35,
+   "end": 28.728
+  },
+  {
+   "word": "isn't",
+   "start": 28.77,
+   "end": 29.148
+  },
+  {
+   "word": "a",
+   "start": 29.19,
+   "end": 29.496
+  },
+  {
+   "word": "crime.",
+   "start": 29.53,
+   "end": 29.926
+  },
+  {
+   "word": "Lots",
+   "start": 30.22,
+   "end": 30.58
+  },
+  {
+   "word": "of",
+   "start": 30.62,
+   "end": 30.944
+  },
+  {
+   "word": "great",
+   "start": 30.98,
+   "end": 31.358
+  },
+  {
+   "word": "companies",
+   "start": 31.4,
+   "end": 31.85
+  },
+  {
+   "word": "lose",
+   "start": 31.9,
+   "end": 32.26
+  },
+  {
+   "word": "money",
+   "start": 32.3,
+   "end": 32.678
+  },
+  {
+   "word": "early.",
+   "start": 32.72,
+   "end": 33.116
+  },
+  {
+   "word": "Well,",
+   "start": 33.41,
+   "end": 33.788
+  },
+  {
+   "word": "if",
+   "start": 33.83,
+   "end": 34.154
+  },
+  {
+   "word": "you",
+   "start": 34.19,
+   "end": 34.532
+  },
+  {
+   "word": "think",
+   "start": 34.57,
+   "end": 34.948
+  },
+  {
+   "word": "about",
+   "start": 34.99,
+   "end": 35.368
+  },
+  {
+   "word": "it,",
+   "start": 35.41,
+   "end": 35.752
+  },
+  {
+   "word": "that's",
+   "start": 35.79,
+   "end": 36.186
+  },
+  {
+   "word": "the",
+   "start": 36.23,
+   "end": 36.572
+  },
+  {
+   "word": "whole",
+   "start": 36.61,
+   "end": 36.988
+  },
+  {
+   "word": "venture-capital",
+   "start": 37.03,
+   "end": 37.588
+  },
+  {
+   "word": "model.",
+   "start": 37.65,
+   "end": 38.046
+  },
+  {
+   "word": "Here's",
+   "start": 38.34,
+   "end": 38.736
+  },
+  {
+   "word": "how",
+   "start": 38.78,
+   "end": 39.122
+  },
+  {
+   "word": "I'd",
+   "start": 39.16,
+   "end": 39.502
+  },
+  {
+   "word": "explain",
+   "start": 39.54,
+   "end": 39.954
+  },
+  {
+   "word": "it.",
+   "start": 40.0,
+   "end": 40.342
+  },
+  {
+   "word": "Imagine",
+   "start": 40.63,
+   "end": 41.044
+  },
+  {
+   "word": "a",
+   "start": 41.09,
+   "end": 41.396
+  },
+  {
+   "word": "YouTube",
+   "start": 41.43,
+   "end": 41.844
+  },
+  {
+   "word": "channel",
+   "start": 41.89,
+   "end": 42.304
+  },
+  {
+   "word": "where",
+   "start": 42.35,
+   "end": 42.728
+  },
+  {
+   "word": "every",
+   "start": 42.77,
+   "end": 43.148
+  },
+  {
+   "word": "million",
+   "start": 43.19,
+   "end": 43.604
+  },
+  {
+   "word": "views",
+   "start": 43.65,
+   "end": 44.028
+  },
+  {
+   "word": "costs",
+   "start": 44.07,
+   "end": 44.448
+  },
+  {
+   "word": "more",
+   "start": 44.49,
+   "end": 44.85
+  },
+  {
+   "word": "to",
+   "start": 44.89,
+   "end": 45.214
+  },
+  {
+   "word": "produce",
+   "start": 45.25,
+   "end": 45.664
+  },
+  {
+   "word": "than",
+   "start": 45.71,
+   "end": 46.07
+  },
+  {
+   "word": "it",
+   "start": 46.11,
+   "end": 46.434
+  },
+  {
+   "word": "earns",
+   "start": 46.47,
+   "end": 46.848
+  },
+  {
+   "word": "in",
+   "start": 46.89,
+   "end": 47.214
+  },
+  {
+   "word": "RPM.",
+   "start": 47.25,
+   "end": 47.61
+  },
+  {
+   "word": "That",
+   "start": 47.9,
+   "end": 48.26
+  },
+  {
+   "word": "channel",
+   "start": 48.3,
+   "end": 48.714
+  },
+  {
+   "word": "only",
+   "start": 48.76,
+   "end": 49.12
+  },
+  {
+   "word": "survives",
+   "start": 49.16,
+   "end": 49.592
+  },
+  {
+   "word": "if",
+   "start": 49.64,
+   "end": 49.964
+  },
+  {
+   "word": "someone",
+   "start": 50.0,
+   "end": 50.414
+  },
+  {
+   "word": "keeps",
+   "start": 50.46,
+   "end": 50.838
+  },
+  {
+   "word": "wiring",
+   "start": 50.88,
+   "end": 51.276
+  },
+  {
+   "word": "it",
+   "start": 51.32,
+   "end": 51.644
+  },
+  {
+   "word": "cash.",
+   "start": 51.68,
+   "end": 52.058
+  },
+  {
+   "word": "And",
+   "start": 52.35,
+   "end": 52.692
+  },
+  {
+   "word": "the",
+   "start": 52.73,
+   "end": 53.072
+  },
+  {
+   "word": "question",
+   "start": 53.11,
+   "end": 53.542
+  },
+  {
+   "word": "is:",
+   "start": 53.59,
+   "end": 53.932
+  },
+  {
+   "word": "how",
+   "start": 54.22,
+   "end": 54.562
+  },
+  {
+   "word": "long",
+   "start": 54.6,
+   "end": 54.96
+  },
+  {
+   "word": "will",
+   "start": 55.0,
+   "end": 55.36
+  },
+  {
+   "word": "they",
+   "start": 55.4,
+   "end": 55.76
+  },
+  {
+   "word": "keep",
+   "start": 55.8,
+   "end": 56.16
+  },
+  {
+   "word": "doing",
+   "start": 56.2,
+   "end": 56.578
+  },
+  {
+   "word": "it?",
+   "start": 56.62,
+   "end": 56.962
+  },
+  {
+   "word": "So",
+   "start": 57.25,
+   "end": 57.574
+  },
+  {
+   "word": "that's",
+   "start": 57.61,
+   "end": 58.006
+  },
+  {
+   "word": "the",
+   "start": 58.05,
+   "end": 58.392
+  },
+  {
+   "word": "real",
+   "start": 58.43,
+   "end": 58.79
+  },
+  {
+   "word": "question,",
+   "start": 58.83,
+   "end": 59.28
+  },
+  {
+   "word": "not",
+   "start": 59.33,
+   "end": 59.672
+  },
+  {
+   "word": "is",
+   "start": 59.71,
+   "end": 60.034
+  },
+  {
+   "word": "the",
+   "start": 60.07,
+   "end": 60.412
+  },
+  {
+   "word": "tech",
+   "start": 60.45,
+   "end": 60.81
+  },
+  {
+   "word": "good?",
+   "start": 60.85,
+   "end": 61.228
+  },
+  {
+   "word": "The",
+   "start": 61.52,
+   "end": 61.862
+  },
+  {
+   "word": "tech",
+   "start": 61.9,
+   "end": 62.26
+  },
+  {
+   "word": "is",
+   "start": 62.3,
+   "end": 62.624
+  },
+  {
+   "word": "good.",
+   "start": 62.66,
+   "end": 63.038
+  },
+  {
+   "word": "I",
+   "start": 63.33,
+   "end": 63.636
+  },
+  {
+   "word": "use",
+   "start": 63.67,
+   "end": 64.012
+  },
+  {
+   "word": "it",
+   "start": 64.05,
+   "end": 64.374
+  },
+  {
+   "word": "daily.",
+   "start": 64.41,
+   "end": 64.806
+  },
+  {
+   "word": "The",
+   "start": 65.1,
+   "end": 65.442
+  },
+  {
+   "word": "question",
+   "start": 65.48,
+   "end": 65.912
+  },
+  {
+   "word": "is:",
+   "start": 65.96,
+   "end": 66.302
+  },
+  {
+   "word": "who",
+   "start": 66.59,
+   "end": 66.932
+  },
+  {
+   "word": "pays",
+   "start": 66.97,
+   "end": 67.33
+  },
+  {
+   "word": "for",
+   "start": 67.37,
+   "end": 67.712
+  },
+  {
+   "word": "the",
+   "start": 67.75,
+   "end": 68.092
+  },
+  {
+   "word": "gap,",
+   "start": 68.13,
+   "end": 68.49
+  },
+  {
+   "word": "and",
+   "start": 68.53,
+   "end": 68.872
+  },
+  {
+   "word": "for",
+   "start": 68.91,
+   "end": 69.252
+  },
+  {
+   "word": "how",
+   "start": 69.29,
+   "end": 69.632
+  },
+  {
+   "word": "long?",
+   "start": 69.67,
+   "end": 70.048
+  },
+  {
+   "word": "OpenAI",
+   "start": 71.54,
+   "end": 71.936
+  },
+  {
+   "word": "closed",
+   "start": 71.98,
+   "end": 72.376
+  },
+  {
+   "word": "a",
+   "start": 72.42,
+   "end": 72.726
+  },
+  {
+   "word": "huge",
+   "start": 72.76,
+   "end": 73.12
+  },
+  {
+   "word": "round",
+   "start": 73.16,
+   "end": 73.538
+  },
+  {
+   "word": "earlier",
+   "start": 73.58,
+   "end": 73.994
+  },
+  {
+   "word": "this",
+   "start": 74.04,
+   "end": 74.4
+  },
+  {
+   "word": "year:",
+   "start": 74.44,
+   "end": 74.818
+  },
+  {
+   "word": "122",
+   "start": 75.11,
+   "end": 75.452
+  },
+  {
+   "word": "billion",
+   "start": 75.49,
+   "end": 75.904
+  },
+  {
+   "word": "dollars",
+   "start": 75.95,
+   "end": 76.364
+  },
+  {
+   "word": "at",
+   "start": 76.41,
+   "end": 76.734
+  },
+  {
+   "word": "an",
+   "start": 76.77,
+   "end": 77.094
+  },
+  {
+   "word": "852",
+   "start": 77.13,
+   "end": 77.472
+  },
+  {
+   "word": "billion",
+   "start": 77.51,
+   "end": 77.924
+  },
+  {
+   "word": "dollar",
+   "start": 77.97,
+   "end": 78.366
+  },
+  {
+   "word": "valuation.",
+   "start": 78.41,
+   "end": 78.878
+  },
+  {
+   "word": "Now",
+   "start": 79.18,
+   "end": 79.522
+  },
+  {
+   "word": "it's",
+   "start": 79.56,
+   "end": 79.92
+  },
+  {
+   "word": "reportedly",
+   "start": 79.96,
+   "end": 80.428
+  },
+  {
+   "word": "trying",
+   "start": 80.48,
+   "end": 80.876
+  },
+  {
+   "word": "to",
+   "start": 80.92,
+   "end": 81.244
+  },
+  {
+   "word": "raise",
+   "start": 81.28,
+   "end": 81.658
+  },
+  {
+   "word": "up",
+   "start": 81.7,
+   "end": 82.024
+  },
+  {
+   "word": "to",
+   "start": 82.06,
+   "end": 82.384
+  },
+  {
+   "word": "20",
+   "start": 82.42,
+   "end": 82.744
+  },
+  {
+   "word": "billion",
+   "start": 82.78,
+   "end": 83.194
+  },
+  {
+   "word": "at",
+   "start": 83.24,
+   "end": 83.564
+  },
+  {
+   "word": "a",
+   "start": 83.6,
+   "end": 83.906
+  },
+  {
+   "word": "1.25",
+   "start": 83.94,
+   "end": 84.3
+  },
+  {
+   "word": "trillion",
+   "start": 84.34,
+   "end": 84.772
+  },
+  {
+   "word": "dollar",
+   "start": 84.82,
+   "end": 85.216
+  },
+  {
+   "word": "valuation.",
+   "start": 85.26,
+   "end": 85.728
+  },
+  {
+   "word": "That",
+   "start": 86.03,
+   "end": 86.39
+  },
+  {
+   "word": "sounds",
+   "start": 86.43,
+   "end": 86.826
+  },
+  {
+   "word": "bigger,",
+   "start": 86.87,
+   "end": 87.284
+  },
+  {
+   "word": "but",
+   "start": 87.33,
+   "end": 87.672
+  },
+  {
+   "word": "the",
+   "start": 87.71,
+   "end": 88.052
+  },
+  {
+   "word": "earlier",
+   "start": 88.09,
+   "end": 88.504
+  },
+  {
+   "word": "plan",
+   "start": 88.55,
+   "end": 88.91
+  },
+  {
+   "word": "was",
+   "start": 88.95,
+   "end": 89.292
+  },
+  {
+   "word": "reportedly",
+   "start": 89.33,
+   "end": 89.798
+  },
+  {
+   "word": "30",
+   "start": 89.85,
+   "end": 90.174
+  },
+  {
+   "word": "billion",
+   "start": 90.21,
+   "end": 90.624
+  },
+  {
+   "word": "at",
+   "start": 90.67,
+   "end": 90.994
+  },
+  {
+   "word": "a",
+   "start": 91.03,
+   "end": 91.336
+  },
+  {
+   "word": "valuation",
+   "start": 91.37,
+   "end": 91.82
+  },
+  {
+   "word": "of",
+   "start": 91.87,
+   "end": 92.194
+  },
+  {
+   "word": "at",
+   "start": 92.23,
+   "end": 92.554
+  },
+  {
+   "word": "least",
+   "start": 92.59,
+   "end": 92.968
+  },
+  {
+   "word": "1.4",
+   "start": 93.01,
+   "end": 93.352
+  },
+  {
+   "word": "trillion.",
+   "start": 93.39,
+   "end": 93.84
+  },
+  {
+   "word": "So",
+   "start": 94.14,
+   "end": 94.464
+  },
+  {
+   "word": "the",
+   "start": 94.5,
+   "end": 94.842
+  },
+  {
+   "word": "target",
+   "start": 94.88,
+   "end": 95.276
+  },
+  {
+   "word": "got",
+   "start": 95.32,
+   "end": 95.662
+  },
+  {
+   "word": "cut.",
+   "start": 95.7,
+   "end": 96.06
+  },
+  {
+   "word": "The",
+   "start": 96.35,
+   "end": 96.692
+  },
+  {
+   "word": "same",
+   "start": 96.73,
+   "end": 97.09
+  },
+  {
+   "word": "reporting",
+   "start": 97.13,
+   "end": 97.58
+  },
+  {
+   "word": "quotes",
+   "start": 97.63,
+   "end": 98.026
+  },
+  {
+   "word": "one",
+   "start": 98.07,
+   "end": 98.412
+  },
+  {
+   "word": "adviser",
+   "start": 98.45,
+   "end": 98.864
+  },
+  {
+   "word": "who",
+   "start": 98.91,
+   "end": 99.252
+  },
+  {
+   "word": "said",
+   "start": 99.29,
+   "end": 99.65
+  },
+  {
+   "word": "not",
+   "start": 99.69,
+   "end": 100.032
+  },
+  {
+   "word": "one",
+   "start": 100.07,
+   "end": 100.412
+  },
+  {
+   "word": "of",
+   "start": 100.45,
+   "end": 100.774
+  },
+  {
+   "word": "their",
+   "start": 100.81,
+   "end": 101.188
+  },
+  {
+   "word": "wealthy",
+   "start": 101.23,
+   "end": 101.644
+  },
+  {
+   "word": "clients",
+   "start": 101.69,
+   "end": 102.104
+  },
+  {
+   "word": "wanted",
+   "start": 102.15,
+   "end": 102.546
+  },
+  {
+   "word": "in",
+   "start": 102.59,
+   "end": 102.914
+  },
+  {
+   "word": "on",
+   "start": 102.95,
+   "end": 103.274
+  },
+  {
+   "word": "this",
+   "start": 103.31,
+   "end": 103.67
+  },
+  {
+   "word": "round.",
+   "start": 103.71,
+   "end": 104.106
+  },
+  {
+   "word": "One",
+   "start": 104.4,
+   "end": 104.742
+  },
+  {
+   "word": "adviser.",
+   "start": 104.78,
+   "end": 105.212
+  },
+  {
+   "word": "That's",
+   "start": 105.51,
+   "end": 105.906
+  },
+  {
+   "word": "an",
+   "start": 105.95,
+   "end": 106.274
+  },
+  {
+   "word": "anecdote,",
+   "start": 106.31,
+   "end": 106.76
+  },
+  {
+   "word": "not",
+   "start": 106.81,
+   "end": 107.152
+  },
+  {
+   "word": "data.",
+   "start": 107.19,
+   "end": 107.568
+  },
+  {
+   "word": "But",
+   "start": 107.86,
+   "end": 108.202
+  },
+  {
+   "word": "it's",
+   "start": 108.24,
+   "end": 108.6
+  },
+  {
+   "word": "the",
+   "start": 108.64,
+   "end": 108.982
+  },
+  {
+   "word": "kind",
+   "start": 109.02,
+   "end": 109.38
+  },
+  {
+   "word": "of",
+   "start": 109.42,
+   "end": 109.744
+  },
+  {
+   "word": "thing",
+   "start": 109.78,
+   "end": 110.158
+  },
+  {
+   "word": "I",
+   "start": 110.2,
+   "end": 110.506
+  },
+  {
+   "word": "notice.",
+   "start": 110.54,
+   "end": 110.954
+  },
+  {
+   "word": "Why",
+   "start": 111.25,
+   "end": 111.592
+  },
+  {
+   "word": "would",
+   "start": 111.63,
+   "end": 112.008
+  },
+  {
+   "word": "anyone",
+   "start": 112.05,
+   "end": 112.446
+  },
+  {
+   "word": "invest",
+   "start": 112.49,
+   "end": 112.886
+  },
+  {
+   "word": "in",
+   "start": 112.93,
+   "end": 113.254
+  },
+  {
+   "word": "this?",
+   "start": 113.29,
+   "end": 113.668
+  },
+  {
+   "word": "Honestly,",
+   "start": 113.96,
+   "end": 114.41
+  },
+  {
+   "word": "plenty",
+   "start": 114.46,
+   "end": 114.856
+  },
+  {
+   "word": "of",
+   "start": 114.9,
+   "end": 115.224
+  },
+  {
+   "word": "people",
+   "start": 115.26,
+   "end": 115.656
+  },
+  {
+   "word": "still",
+   "start": 115.7,
+   "end": 116.078
+  },
+  {
+   "word": "would.",
+   "start": 116.12,
+   "end": 116.516
+  },
+  {
+   "word": "Revenue",
+   "start": 116.81,
+   "end": 117.224
+  },
+  {
+   "word": "is",
+   "start": 117.27,
+   "end": 117.594
+  },
+  {
+   "word": "growing.",
+   "start": 117.63,
+   "end": 118.062
+  },
+  {
+   "word": "OpenAI",
+   "start": 118.36,
+   "end": 118.756
+  },
+  {
+   "word": "tells",
+   "start": 118.8,
+   "end": 119.178
+  },
+  {
+   "word": "investors",
+   "start": 119.22,
+   "end": 119.67
+  },
+  {
+   "word": "it",
+   "start": 119.72,
+   "end": 120.044
+  },
+  {
+   "word": "expects",
+   "start": 120.08,
+   "end": 120.494
+  },
+  {
+   "word": "about",
+   "start": 120.54,
+   "end": 120.918
+  },
+  {
+   "word": "105",
+   "start": 120.96,
+   "end": 121.302
+  },
+  {
+   "word": "billion",
+   "start": 121.34,
+   "end": 121.754
+  },
+  {
+   "word": "dollars",
+   "start": 121.8,
+   "end": 122.214
+  },
+  {
+   "word": "in",
+   "start": 122.26,
+   "end": 122.584
+  },
+  {
+   "word": "2027.",
+   "start": 122.62,
+   "end": 122.998
+  },
+  {
+   "word": "But",
+   "start": 123.29,
+   "end": 123.632
+  },
+  {
+   "word": "that's",
+   "start": 123.67,
+   "end": 124.066
+  },
+  {
+   "word": "a",
+   "start": 124.11,
+   "end": 124.416
+  },
+  {
+   "word": "forecast.",
+   "start": 124.45,
+   "end": 124.9
+  },
+  {
+   "word": "And",
+   "start": 125.2,
+   "end": 125.542
+  },
+  {
+   "word": "a",
+   "start": 125.58,
+   "end": 125.886
+  },
+  {
+   "word": "forecast",
+   "start": 125.92,
+   "end": 126.352
+  },
+  {
+   "word": "is",
+   "start": 126.4,
+   "end": 126.724
+  },
+  {
+   "word": "a",
+   "start": 126.76,
+   "end": 127.066
+  },
+  {
+   "word": "story",
+   "start": 127.1,
+   "end": 127.478
+  },
+  {
+   "word": "the",
+   "start": 127.52,
+   "end": 127.862
+  },
+  {
+   "word": "company",
+   "start": 127.9,
+   "end": 128.314
+  },
+  {
+   "word": "tells.",
+   "start": 128.36,
+   "end": 128.756
+  },
+  {
+   "word": "Here's",
+   "start": 130.25,
+   "end": 130.646
+  },
+  {
+   "word": "one",
+   "start": 130.69,
+   "end": 131.032
+  },
+  {
+   "word": "that",
+   "start": 131.07,
+   "end": 131.43
+  },
+  {
+   "word": "stood",
+   "start": 131.47,
+   "end": 131.848
+  },
+  {
+   "word": "out.",
+   "start": 131.89,
+   "end": 132.25
+  },
+  {
+   "word": "Bloomberg",
+   "start": 132.54,
+   "end": 132.99
+  },
+  {
+   "word": "reported",
+   "start": 133.04,
+   "end": 133.472
+  },
+  {
+   "word": "OpenAI",
+   "start": 133.52,
+   "end": 133.916
+  },
+  {
+   "word": "ended",
+   "start": 133.96,
+   "end": 134.338
+  },
+  {
+   "word": "November",
+   "start": 134.38,
+   "end": 134.812
+  },
+  {
+   "word": "at",
+   "start": 134.86,
+   "end": 135.184
+  },
+  {
+   "word": "about",
+   "start": 135.22,
+   "end": 135.598
+  },
+  {
+   "word": "50",
+   "start": 135.64,
+   "end": 135.964
+  },
+  {
+   "word": "billion",
+   "start": 136.0,
+   "end": 136.414
+  },
+  {
+   "word": "dollars",
+   "start": 136.46,
+   "end": 136.874
+  },
+  {
+   "word": "in",
+   "start": 136.92,
+   "end": 137.244
+  },
+  {
+   "word": "annualized",
+   "start": 137.28,
+   "end": 137.748
+  },
+  {
+   "word": "revenue,",
+   "start": 137.8,
+   "end": 138.232
+  },
+  {
+   "word": "roughly",
+   "start": 138.28,
+   "end": 138.694
+  },
+  {
+   "word": "20",
+   "start": 138.74,
+   "end": 139.064
+  },
+  {
+   "word": "percent",
+   "start": 139.1,
+   "end": 139.514
+  },
+  {
+   "word": "below",
+   "start": 139.56,
+   "end": 139.938
+  },
+  {
+   "word": "an",
+   "start": 139.98,
+   "end": 140.304
+  },
+  {
+   "word": "internal",
+   "start": 140.34,
+   "end": 140.772
+  },
+  {
+   "word": "target",
+   "start": 140.82,
+   "end": 141.216
+  },
+  {
+   "word": "for",
+   "start": 141.26,
+   "end": 141.602
+  },
+  {
+   "word": "the",
+   "start": 141.64,
+   "end": 141.982
+  },
+  {
+   "word": "fourth",
+   "start": 142.02,
+   "end": 142.416
+  },
+  {
+   "word": "quarter.",
+   "start": 142.46,
+   "end": 142.892
+  },
+  {
+   "word": "Annualized",
+   "start": 143.19,
+   "end": 143.658
+  },
+  {
+   "word": "means:",
+   "start": 143.71,
+   "end": 144.106
+  },
+  {
+   "word": "take",
+   "start": 144.4,
+   "end": 144.76
+  },
+  {
+   "word": "a",
+   "start": 144.8,
+   "end": 145.106
+  },
+  {
+   "word": "recent",
+   "start": 145.14,
+   "end": 145.536
+  },
+  {
+   "word": "month,",
+   "start": 145.58,
+   "end": 145.976
+  },
+  {
+   "word": "multiply",
+   "start": 146.02,
+   "end": 146.452
+  },
+  {
+   "word": "by",
+   "start": 146.5,
+   "end": 146.824
+  },
+  {
+   "word": "twelve.",
+   "start": 146.86,
+   "end": 147.274
+  },
+  {
+   "word": "It's",
+   "start": 147.57,
+   "end": 147.93
+  },
+  {
+   "word": "a",
+   "start": 147.97,
+   "end": 148.276
+  },
+  {
+   "word": "run",
+   "start": 148.31,
+   "end": 148.652
+  },
+  {
+   "word": "rate,",
+   "start": 148.69,
+   "end": 149.068
+  },
+  {
+   "word": "not",
+   "start": 149.11,
+   "end": 149.452
+  },
+  {
+   "word": "money",
+   "start": 149.49,
+   "end": 149.868
+  },
+  {
+   "word": "in",
+   "start": 149.91,
+   "end": 150.234
+  },
+  {
+   "word": "the",
+   "start": 150.27,
+   "end": 150.612
+  },
+  {
+   "word": "bank.",
+   "start": 150.65,
+   "end": 151.028
+  },
+  {
+   "word": "Careful",
+   "start": 151.32,
+   "end": 151.734
+  },
+  {
+   "word": "with",
+   "start": 151.78,
+   "end": 152.14
+  },
+  {
+   "word": "those,",
+   "start": 152.18,
+   "end": 152.576
+  },
+  {
+   "word": "bro.",
+   "start": 152.62,
+   "end": 152.98
+  },
+  {
+   "word": "So",
+   "start": 153.27,
+   "end": 153.594
+  },
+  {
+   "word": "even",
+   "start": 153.63,
+   "end": 153.99
+  },
+  {
+   "word": "on",
+   "start": 154.03,
+   "end": 154.354
+  },
+  {
+   "word": "the",
+   "start": 154.39,
+   "end": 154.732
+  },
+  {
+   "word": "company's",
+   "start": 154.77,
+   "end": 155.22
+  },
+  {
+   "word": "own",
+   "start": 155.27,
+   "end": 155.612
+  },
+  {
+   "word": "measure,",
+   "start": 155.65,
+   "end": 156.082
+  },
+  {
+   "word": "it",
+   "start": 156.13,
+   "end": 156.454
+  },
+  {
+   "word": "reportedly",
+   "start": 156.49,
+   "end": 156.958
+  },
+  {
+   "word": "fell",
+   "start": 157.01,
+   "end": 157.37
+  },
+  {
+   "word": "short",
+   "start": 157.41,
+   "end": 157.788
+  },
+  {
+   "word": "of",
+   "start": 157.83,
+   "end": 158.154
+  },
+  {
+   "word": "the",
+   "start": 158.19,
+   "end": 158.532
+  },
+  {
+   "word": "plan.",
+   "start": 158.57,
+   "end": 158.948
+  },
+  {
+   "word": "Man,",
+   "start": 159.24,
+   "end": 159.6
+  },
+  {
+   "word": "I",
+   "start": 159.64,
+   "end": 159.946
+  },
+  {
+   "word": "don't",
+   "start": 159.98,
+   "end": 160.358
+  },
+  {
+   "word": "know",
+   "start": 160.4,
+   "end": 160.76
+  },
+  {
+   "word": "about",
+   "start": 160.8,
+   "end": 161.178
+  },
+  {
+   "word": "that.",
+   "start": 161.22,
+   "end": 161.598
+  },
+  {
+   "word": "And",
+   "start": 161.89,
+   "end": 162.232
+  },
+  {
+   "word": "remember:",
+   "start": 162.27,
+   "end": 162.72
+  },
+  {
+   "word": "the",
+   "start": 163.02,
+   "end": 163.362
+  },
+  {
+   "word": "people",
+   "start": 163.4,
+   "end": 163.796
+  },
+  {
+   "word": "lending",
+   "start": 163.84,
+   "end": 164.254
+  },
+  {
+   "word": "and",
+   "start": 164.3,
+   "end": 164.642
+  },
+  {
+   "word": "investing",
+   "start": 164.68,
+   "end": 165.13
+  },
+  {
+   "word": "priced",
+   "start": 165.18,
+   "end": 165.576
+  },
+  {
+   "word": "things",
+   "start": 165.62,
+   "end": 166.016
+  },
+  {
+   "word": "based",
+   "start": 166.06,
+   "end": 166.438
+  },
+  {
+   "word": "on",
+   "start": 166.48,
+   "end": 166.804
+  },
+  {
+   "word": "the",
+   "start": 166.84,
+   "end": 167.182
+  },
+  {
+   "word": "plan.",
+   "start": 167.22,
+   "end": 167.598
+  },
+  {
+   "word": "So",
+   "start": 169.09,
+   "end": 169.414
+  },
+  {
+   "word": "what",
+   "start": 169.45,
+   "end": 169.81
+  },
+  {
+   "word": "are",
+   "start": 169.85,
+   "end": 170.192
+  },
+  {
+   "word": "the",
+   "start": 170.23,
+   "end": 170.572
+  },
+  {
+   "word": "banks",
+   "start": 170.61,
+   "end": 170.988
+  },
+  {
+   "word": "actually",
+   "start": 171.03,
+   "end": 171.462
+  },
+  {
+   "word": "doing?",
+   "start": 171.51,
+   "end": 171.906
+  },
+  {
+   "word": "Let",
+   "start": 172.2,
+   "end": 172.542
+  },
+  {
+   "word": "me",
+   "start": 172.58,
+   "end": 172.904
+  },
+  {
+   "word": "be",
+   "start": 172.94,
+   "end": 173.264
+  },
+  {
+   "word": "careful",
+   "start": 173.3,
+   "end": 173.714
+  },
+  {
+   "word": "here,",
+   "start": 173.76,
+   "end": 174.138
+  },
+  {
+   "word": "because",
+   "start": 174.18,
+   "end": 174.594
+  },
+  {
+   "word": "some",
+   "start": 174.64,
+   "end": 175.0
+  },
+  {
+   "word": "of",
+   "start": 175.04,
+   "end": 175.364
+  },
+  {
+   "word": "the",
+   "start": 175.4,
+   "end": 175.742
+  },
+  {
+   "word": "claims",
+   "start": 175.78,
+   "end": 176.176
+  },
+  {
+   "word": "going",
+   "start": 176.22,
+   "end": 176.598
+  },
+  {
+   "word": "around",
+   "start": 176.64,
+   "end": 177.036
+  },
+  {
+   "word": "aren't",
+   "start": 177.08,
+   "end": 177.476
+  },
+  {
+   "word": "accurate.",
+   "start": 177.52,
+   "end": 177.97
+  },
+  {
+   "word": "Fact",
+   "start": 178.27,
+   "end": 178.63
+  },
+  {
+   "word": "one.",
+   "start": 178.67,
+   "end": 179.03
+  },
+  {
+   "word": "SoftBank,",
+   "start": 179.32,
+   "end": 179.77
+  },
+  {
+   "word": "one",
+   "start": 179.82,
+   "end": 180.162
+  },
+  {
+   "word": "of",
+   "start": 180.2,
+   "end": 180.524
+  },
+  {
+   "word": "OpenAI's",
+   "start": 180.56,
+   "end": 180.992
+  },
+  {
+   "word": "big",
+   "start": 181.04,
+   "end": 181.382
+  },
+  {
+   "word": "backers,",
+   "start": 181.42,
+   "end": 181.852
+  },
+  {
+   "word": "reportedly",
+   "start": 181.9,
+   "end": 182.368
+  },
+  {
+   "word": "tried",
+   "start": 182.42,
+   "end": 182.798
+  },
+  {
+   "word": "to",
+   "start": 182.84,
+   "end": 183.164
+  },
+  {
+   "word": "borrow",
+   "start": 183.2,
+   "end": 183.596
+  },
+  {
+   "word": "against",
+   "start": 183.64,
+   "end": 184.054
+  },
+  {
+   "word": "its",
+   "start": 184.1,
+   "end": 184.442
+  },
+  {
+   "word": "OpenAI",
+   "start": 184.48,
+   "end": 184.876
+  },
+  {
+   "word": "stake.",
+   "start": 184.92,
+   "end": 185.316
+  },
+  {
+   "word": "Bloomberg",
+   "start": 185.61,
+   "end": 186.06
+  },
+  {
+   "word": "reported",
+   "start": 186.11,
+   "end": 186.542
+  },
+  {
+   "word": "that",
+   "start": 186.59,
+   "end": 186.95
+  },
+  {
+   "word": "loan",
+   "start": 186.99,
+   "end": 187.35
+  },
+  {
+   "word": "was",
+   "start": 187.39,
+   "end": 187.732
+  },
+  {
+   "word": "cut",
+   "start": 187.77,
+   "end": 188.112
+  },
+  {
+   "word": "from",
+   "start": 188.15,
+   "end": 188.51
+  },
+  {
+   "word": "10",
+   "start": 188.55,
+   "end": 188.874
+  },
+  {
+   "word": "billion",
+   "start": 188.91,
+   "end": 189.324
+  },
+  {
+   "word": "to",
+   "start": 189.37,
+   "end": 189.694
+  },
+  {
+   "word": "as",
+   "start": 189.73,
+   "end": 190.054
+  },
+  {
+   "word": "little",
+   "start": 190.09,
+   "end": 190.486
+  },
+  {
+   "word": "as",
+   "start": 190.53,
+   "end": 190.854
+  },
+  {
+   "word": "6",
+   "start": 190.89,
+   "end": 191.196
+  },
+  {
+   "word": "billion",
+   "start": 191.23,
+   "end": 191.644
+  },
+  {
+   "word": "because",
+   "start": 191.69,
+   "end": 192.104
+  },
+  {
+   "word": "creditors",
+   "start": 192.15,
+   "end": 192.6
+  },
+  {
+   "word": "balked",
+   "start": 192.65,
+   "end": 193.046
+  },
+  {
+   "word": "at",
+   "start": 193.09,
+   "end": 193.414
+  },
+  {
+   "word": "the",
+   "start": 193.45,
+   "end": 193.792
+  },
+  {
+   "word": "valuation.",
+   "start": 193.83,
+   "end": 194.298
+  },
+  {
+   "word": "Later",
+   "start": 194.6,
+   "end": 194.978
+  },
+  {
+   "word": "reporting",
+   "start": 195.02,
+   "end": 195.47
+  },
+  {
+   "word": "said",
+   "start": 195.52,
+   "end": 195.88
+  },
+  {
+   "word": "talks",
+   "start": 195.92,
+   "end": 196.298
+  },
+  {
+   "word": "to",
+   "start": 196.34,
+   "end": 196.664
+  },
+  {
+   "word": "raise",
+   "start": 196.7,
+   "end": 197.078
+  },
+  {
+   "word": "at",
+   "start": 197.12,
+   "end": 197.444
+  },
+  {
+   "word": "least",
+   "start": 197.48,
+   "end": 197.858
+  },
+  {
+   "word": "6",
+   "start": 197.9,
+   "end": 198.206
+  },
+  {
+   "word": "billion",
+   "start": 198.24,
+   "end": 198.654
+  },
+  {
+   "word": "stalled.",
+   "start": 198.7,
+   "end": 199.132
+  },
+  {
+   "word": "Fact",
+   "start": 199.43,
+   "end": 199.79
+  },
+  {
+   "word": "two.",
+   "start": 199.83,
+   "end": 200.19
+  },
+  {
+   "word": "The",
+   "start": 200.48,
+   "end": 200.822
+  },
+  {
+   "word": "Information",
+   "start": 200.86,
+   "end": 201.346
+  },
+  {
+   "word": "reported",
+   "start": 201.4,
+   "end": 201.832
+  },
+  {
+   "word": "OpenAI",
+   "start": 201.88,
+   "end": 202.276
+  },
+  {
+   "word": "couldn't",
+   "start": 202.32,
+   "end": 202.752
+  },
+  {
+   "word": "close",
+   "start": 202.8,
+   "end": 203.178
+  },
+  {
+   "word": "about",
+   "start": 203.22,
+   "end": 203.598
+  },
+  {
+   "word": "18",
+   "start": 203.64,
+   "end": 203.964
+  },
+  {
+   "word": "billion",
+   "start": 204.0,
+   "end": 204.414
+  },
+  {
+   "word": "dollars",
+   "start": 204.46,
+   "end": 204.874
+  },
+  {
+   "word": "of",
+   "start": 204.92,
+   "end": 205.244
+  },
+  {
+   "word": "financing",
+   "start": 205.28,
+   "end": 205.73
+  },
+  {
+   "word": "tied",
+   "start": 205.78,
+   "end": 206.14
+  },
+  {
+   "word": "to",
+   "start": 206.18,
+   "end": 206.504
+  },
+  {
+   "word": "its",
+   "start": 206.54,
+   "end": 206.882
+  },
+  {
+   "word": "Broadcom",
+   "start": 206.92,
+   "end": 207.352
+  },
+  {
+   "word": "custom",
+   "start": 207.4,
+   "end": 207.796
+  },
+  {
+   "word": "chip",
+   "start": 207.84,
+   "end": 208.2
+  },
+  {
+   "word": "partnership.",
+   "start": 208.24,
+   "end": 208.744
+  },
+  {
+   "word": "And",
+   "start": 209.05,
+   "end": 209.392
+  },
+  {
+   "word": "a",
+   "start": 209.43,
+   "end": 209.736
+  },
+  {
+   "word": "correction,",
+   "start": 209.77,
+   "end": 210.256
+  },
+  {
+   "word": "because",
+   "start": 210.31,
+   "end": 210.724
+  },
+  {
+   "word": "you",
+   "start": 210.77,
+   "end": 211.112
+  },
+  {
+   "word": "might",
+   "start": 211.15,
+   "end": 211.528
+  },
+  {
+   "word": "have",
+   "start": 211.57,
+   "end": 211.93
+  },
+  {
+   "word": "seen",
+   "start": 211.97,
+   "end": 212.33
+  },
+  {
+   "word": "this",
+   "start": 212.37,
+   "end": 212.73
+  },
+  {
+   "word": "one.",
+   "start": 212.77,
+   "end": 213.13
+  },
+  {
+   "word": "Bloomberg",
+   "start": 213.42,
+   "end": 213.87
+  },
+  {
+   "word": "reported",
+   "start": 213.92,
+   "end": 214.352
+  },
+  {
+   "word": "a",
+   "start": 214.4,
+   "end": 214.706
+  },
+  {
+   "word": "stalled",
+   "start": 214.74,
+   "end": 215.154
+  },
+  {
+   "word": "3.1",
+   "start": 215.2,
+   "end": 215.542
+  },
+  {
+   "word": "billion",
+   "start": 215.58,
+   "end": 215.994
+  },
+  {
+   "word": "dollar",
+   "start": 216.04,
+   "end": 216.436
+  },
+  {
+   "word": "loan",
+   "start": 216.48,
+   "end": 216.84
+  },
+  {
+   "word": "for",
+   "start": 216.88,
+   "end": 217.222
+  },
+  {
+   "word": "Nvidia",
+   "start": 217.26,
+   "end": 217.656
+  },
+  {
+   "word": "chips.",
+   "start": 217.7,
+   "end": 218.096
+  },
+  {
+   "word": "That",
+   "start": 218.39,
+   "end": 218.75
+  },
+  {
+   "word": "deal",
+   "start": 218.79,
+   "end": 219.15
+  },
+  {
+   "word": "is",
+   "start": 219.19,
+   "end": 219.514
+  },
+  {
+   "word": "for",
+   "start": 219.55,
+   "end": 219.892
+  },
+  {
+   "word": "a",
+   "start": 219.93,
+   "end": 220.236
+  },
+  {
+   "word": "company",
+   "start": 220.27,
+   "end": 220.684
+  },
+  {
+   "word": "in",
+   "start": 220.73,
+   "end": 221.054
+  },
+  {
+   "word": "Indonesia",
+   "start": 221.09,
+   "end": 221.54
+  },
+  {
+   "word": "called",
+   "start": 221.59,
+   "end": 221.986
+  },
+  {
+   "word": "Zankore.",
+   "start": 222.03,
+   "end": 222.462
+  },
+  {
+   "word": "It's",
+   "start": 222.76,
+   "end": 223.12
+  },
+  {
+   "word": "not",
+   "start": 223.16,
+   "end": 223.502
+  },
+  {
+   "word": "OpenAI's",
+   "start": 223.54,
+   "end": 223.972
+  },
+  {
+   "word": "loan.",
+   "start": 224.02,
+   "end": 224.398
+  },
+  {
+   "word": "I'm",
+   "start": 224.69,
+   "end": 225.032
+  },
+  {
+   "word": "saying",
+   "start": 225.07,
+   "end": 225.466
+  },
+  {
+   "word": "that",
+   "start": 225.51,
+   "end": 225.87
+  },
+  {
+   "word": "because",
+   "start": 225.91,
+   "end": 226.324
+  },
+  {
+   "word": "it's",
+   "start": 226.37,
+   "end": 226.73
+  },
+  {
+   "word": "easy",
+   "start": 226.77,
+   "end": 227.13
+  },
+  {
+   "word": "to",
+   "start": 227.17,
+   "end": 227.494
+  },
+  {
+   "word": "blur",
+   "start": 227.53,
+   "end": 227.89
+  },
+  {
+   "word": "those",
+   "start": 227.93,
+   "end": 228.308
+  },
+  {
+   "word": "together,",
+   "start": 228.35,
+   "end": 228.8
+  },
+  {
+   "word": "and",
+   "start": 228.85,
+   "end": 229.192
+  },
+  {
+   "word": "I",
+   "start": 229.23,
+   "end": 229.536
+  },
+  {
+   "word": "don't",
+   "start": 229.57,
+   "end": 229.948
+  },
+  {
+   "word": "want",
+   "start": 229.99,
+   "end": 230.35
+  },
+  {
+   "word": "to",
+   "start": 230.39,
+   "end": 230.714
+  },
+  {
+   "word": "put",
+   "start": 230.75,
+   "end": 231.092
+  },
+  {
+   "word": "words",
+   "start": 231.13,
+   "end": 231.508
+  },
+  {
+   "word": "in",
+   "start": 231.55,
+   "end": 231.874
+  },
+  {
+   "word": "anyone's",
+   "start": 231.91,
+   "end": 232.342
+  },
+  {
+   "word": "mouth.",
+   "start": 232.39,
+   "end": 232.786
+  },
+  {
+   "word": "But",
+   "start": 233.08,
+   "end": 233.422
+  },
+  {
+   "word": "look",
+   "start": 233.46,
+   "end": 233.82
+  },
+  {
+   "word": "at",
+   "start": 233.86,
+   "end": 234.184
+  },
+  {
+   "word": "the",
+   "start": 234.22,
+   "end": 234.562
+  },
+  {
+   "word": "pattern.",
+   "start": 234.6,
+   "end": 235.032
+  },
+  {
+   "word": "Lenders",
+   "start": 235.33,
+   "end": 235.744
+  },
+  {
+   "word": "seem",
+   "start": 235.79,
+   "end": 236.15
+  },
+  {
+   "word": "pickier",
+   "start": 236.19,
+   "end": 236.604
+  },
+  {
+   "word": "about",
+   "start": 236.65,
+   "end": 237.028
+  },
+  {
+   "word": "AI",
+   "start": 237.07,
+   "end": 237.394
+  },
+  {
+   "word": "financing",
+   "start": 237.43,
+   "end": 237.88
+  },
+  {
+   "word": "than",
+   "start": 237.93,
+   "end": 238.29
+  },
+  {
+   "word": "they",
+   "start": 238.33,
+   "end": 238.69
+  },
+  {
+   "word": "were",
+   "start": 238.73,
+   "end": 239.09
+  },
+  {
+   "word": "a",
+   "start": 239.13,
+   "end": 239.436
+  },
+  {
+   "word": "year",
+   "start": 239.47,
+   "end": 239.83
+  },
+  {
+   "word": "ago.",
+   "start": 239.87,
+   "end": 240.23
+  },
+  {
+   "word": "That's",
+   "start": 240.52,
+   "end": 240.916
+  },
+  {
+   "word": "a",
+   "start": 240.96,
+   "end": 241.266
+  },
+  {
+   "word": "pattern,",
+   "start": 241.3,
+   "end": 241.732
+  },
+  {
+   "word": "not",
+   "start": 241.78,
+   "end": 242.122
+  },
+  {
+   "word": "a",
+   "start": 242.16,
+   "end": 242.466
+  },
+  {
+   "word": "verdict.",
+   "start": 242.5,
+   "end": 242.932
+  },
+  {
+   "word": "Also:",
+   "start": 243.23,
+   "end": 243.608
+  },
+  {
+   "word": "some",
+   "start": 243.9,
+   "end": 244.26
+  },
+  {
+   "word": "of",
+   "start": 244.3,
+   "end": 244.624
+  },
+  {
+   "word": "this",
+   "start": 244.66,
+   "end": 245.02
+  },
+  {
+   "word": "comes",
+   "start": 245.06,
+   "end": 245.438
+  },
+  {
+   "word": "from",
+   "start": 245.48,
+   "end": 245.84
+  },
+  {
+   "word": "people",
+   "start": 245.88,
+   "end": 246.276
+  },
+  {
+   "word": "familiar",
+   "start": 246.32,
+   "end": 246.752
+  },
+  {
+   "word": "with",
+   "start": 246.8,
+   "end": 247.16
+  },
+  {
+   "word": "the",
+   "start": 247.2,
+   "end": 247.542
+  },
+  {
+   "word": "matter.",
+   "start": 247.58,
+   "end": 247.994
+  },
+  {
+   "word": "So",
+   "start": 248.29,
+   "end": 248.614
+  },
+  {
+   "word": "these",
+   "start": 248.65,
+   "end": 249.028
+  },
+  {
+   "word": "are",
+   "start": 249.07,
+   "end": 249.412
+  },
+  {
+   "word": "reports,",
+   "start": 249.45,
+   "end": 249.882
+  },
+  {
+   "word": "not",
+   "start": 249.93,
+   "end": 250.272
+  },
+  {
+   "word": "confirmed",
+   "start": 250.31,
+   "end": 250.76
+  },
+  {
+   "word": "facts.",
+   "start": 250.81,
+   "end": 251.206
+  },
+  {
+   "word": "I'm",
+   "start": 251.5,
+   "end": 251.842
+  },
+  {
+   "word": "telling",
+   "start": 251.88,
+   "end": 252.294
+  },
+  {
+   "word": "you",
+   "start": 252.34,
+   "end": 252.682
+  },
+  {
+   "word": "what's",
+   "start": 252.72,
+   "end": 253.116
+  },
+  {
+   "word": "been",
+   "start": 253.16,
+   "end": 253.52
+  },
+  {
+   "word": "reported,",
+   "start": 253.56,
+   "end": 254.01
+  },
+  {
+   "word": "and",
+   "start": 254.06,
+   "end": 254.402
+  },
+  {
+   "word": "where",
+   "start": 254.44,
+   "end": 254.818
+  },
+  {
+   "word": "it",
+   "start": 254.86,
+   "end": 255.184
+  },
+  {
+   "word": "was",
+   "start": 255.22,
+   "end": 255.562
+  },
+  {
+   "word": "reported.",
+   "start": 255.6,
+   "end": 256.05
+  },
+  {
+   "word": "Now",
+   "start": 257.55,
+   "end": 257.892
+  },
+  {
+   "word": "the",
+   "start": 257.93,
+   "end": 258.272
+  },
+  {
+   "word": "biggest",
+   "start": 258.31,
+   "end": 258.724
+  },
+  {
+   "word": "number",
+   "start": 258.77,
+   "end": 259.166
+  },
+  {
+   "word": "of",
+   "start": 259.21,
+   "end": 259.534
+  },
+  {
+   "word": "all.",
+   "start": 259.57,
+   "end": 259.93
+  },
+  {
+   "word": "OpenAI",
+   "start": 260.22,
+   "end": 260.616
+  },
+  {
+   "word": "originally",
+   "start": 260.66,
+   "end": 261.128
+  },
+  {
+   "word": "talked",
+   "start": 261.18,
+   "end": 261.576
+  },
+  {
+   "word": "about",
+   "start": 261.62,
+   "end": 261.998
+  },
+  {
+   "word": "around",
+   "start": 262.04,
+   "end": 262.436
+  },
+  {
+   "word": "1.4",
+   "start": 262.48,
+   "end": 262.822
+  },
+  {
+   "word": "trillion",
+   "start": 262.86,
+   "end": 263.292
+  },
+  {
+   "word": "dollars",
+   "start": 263.34,
+   "end": 263.754
+  },
+  {
+   "word": "of",
+   "start": 263.8,
+   "end": 264.124
+  },
+  {
+   "word": "compute",
+   "start": 264.16,
+   "end": 264.574
+  },
+  {
+   "word": "commitments.",
+   "start": 264.62,
+   "end": 265.124
+  },
+  {
+   "word": "Reportedly,",
+   "start": 265.43,
+   "end": 265.916
+  },
+  {
+   "word": "it's",
+   "start": 265.97,
+   "end": 266.33
+  },
+  {
+   "word": "now",
+   "start": 266.37,
+   "end": 266.712
+  },
+  {
+   "word": "telling",
+   "start": 266.75,
+   "end": 267.164
+  },
+  {
+   "word": "investors",
+   "start": 267.21,
+   "end": 267.66
+  },
+  {
+   "word": "it's",
+   "start": 267.71,
+   "end": 268.07
+  },
+  {
+   "word": "targeting",
+   "start": 268.11,
+   "end": 268.56
+  },
+  {
+   "word": "about",
+   "start": 268.61,
+   "end": 268.988
+  },
+  {
+   "word": "600",
+   "start": 269.03,
+   "end": 269.372
+  },
+  {
+   "word": "billion",
+   "start": 269.41,
+   "end": 269.824
+  },
+  {
+   "word": "in",
+   "start": 269.87,
+   "end": 270.194
+  },
+  {
+   "word": "total",
+   "start": 270.23,
+   "end": 270.608
+  },
+  {
+   "word": "compute",
+   "start": 270.65,
+   "end": 271.064
+  },
+  {
+   "word": "spend.",
+   "start": 271.11,
+   "end": 271.506
+  },
+  {
+   "word": "That's",
+   "start": 271.8,
+   "end": 272.196
+  },
+  {
+   "word": "a",
+   "start": 272.24,
+   "end": 272.546
+  },
+  {
+   "word": "big",
+   "start": 272.58,
+   "end": 272.922
+  },
+  {
+   "word": "cut.",
+   "start": 272.96,
+   "end": 273.32
+  },
+  {
+   "word": "Is",
+   "start": 273.61,
+   "end": 273.934
+  },
+  {
+   "word": "it",
+   "start": 273.97,
+   "end": 274.294
+  },
+  {
+   "word": "good",
+   "start": 274.33,
+   "end": 274.69
+  },
+  {
+   "word": "news",
+   "start": 274.73,
+   "end": 275.09
+  },
+  {
+   "word": "or",
+   "start": 275.13,
+   "end": 275.454
+  },
+  {
+   "word": "bad",
+   "start": 275.49,
+   "end": 275.832
+  },
+  {
+   "word": "news?",
+   "start": 275.87,
+   "end": 276.248
+  },
+  {
+   "word": "Both,",
+   "start": 276.54,
+   "end": 276.918
+  },
+  {
+   "word": "honestly.",
+   "start": 276.96,
+   "end": 277.41
+  },
+  {
+   "word": "It's",
+   "start": 277.71,
+   "end": 278.07
+  },
+  {
+   "word": "less",
+   "start": 278.11,
+   "end": 278.47
+  },
+  {
+   "word": "risk.",
+   "start": 278.51,
+   "end": 278.888
+  },
+  {
+   "word": "It's",
+   "start": 279.18,
+   "end": 279.54
+  },
+  {
+   "word": "also",
+   "start": 279.58,
+   "end": 279.94
+  },
+  {
+   "word": "an",
+   "start": 279.98,
+   "end": 280.304
+  },
+  {
+   "word": "admission",
+   "start": 280.34,
+   "end": 280.79
+  },
+  {
+   "word": "that",
+   "start": 280.84,
+   "end": 281.2
+  },
+  {
+   "word": "the",
+   "start": 281.24,
+   "end": 281.582
+  },
+  {
+   "word": "first",
+   "start": 281.62,
+   "end": 281.998
+  },
+  {
+   "word": "plan",
+   "start": 282.04,
+   "end": 282.4
+  },
+  {
+   "word": "was",
+   "start": 282.44,
+   "end": 282.782
+  },
+  {
+   "word": "too",
+   "start": 282.82,
+   "end": 283.162
+  },
+  {
+   "word": "big.",
+   "start": 283.2,
+   "end": 283.56
+  },
+  {
+   "word": "So",
+   "start": 283.85,
+   "end": 284.174
+  },
+  {
+   "word": "this",
+   "start": 284.21,
+   "end": 284.57
+  },
+  {
+   "word": "is",
+   "start": 284.61,
+   "end": 284.934
+  },
+  {
+   "word": "how",
+   "start": 284.97,
+   "end": 285.312
+  },
+  {
+   "word": "I",
+   "start": 285.35,
+   "end": 285.656
+  },
+  {
+   "word": "look",
+   "start": 285.69,
+   "end": 286.05
+  },
+  {
+   "word": "at",
+   "start": 286.09,
+   "end": 286.414
+  },
+  {
+   "word": "it.",
+   "start": 286.45,
+   "end": 286.792
+  },
+  {
+   "word": "When",
+   "start": 287.08,
+   "end": 287.44
+  },
+  {
+   "word": "a",
+   "start": 287.48,
+   "end": 287.786
+  },
+  {
+   "word": "company",
+   "start": 287.82,
+   "end": 288.234
+  },
+  {
+   "word": "walks",
+   "start": 288.28,
+   "end": 288.658
+  },
+  {
+   "word": "back",
+   "start": 288.7,
+   "end": 289.06
+  },
+  {
+   "word": "a",
+   "start": 289.1,
+   "end": 289.406
+  },
+  {
+   "word": "number",
+   "start": 289.44,
+   "end": 289.836
+  },
+  {
+   "word": "that",
+   "start": 289.88,
+   "end": 290.24
+  },
+  {
+   "word": "size,",
+   "start": 290.28,
+   "end": 290.658
+  },
+  {
+   "word": "you",
+   "start": 290.7,
+   "end": 291.042
+  },
+  {
+   "word": "don't",
+   "start": 291.08,
+   "end": 291.458
+  },
+  {
+   "word": "panic.",
+   "start": 291.5,
+   "end": 291.896
+  },
+  {
+   "word": "But",
+   "start": 292.19,
+   "end": 292.532
+  },
+  {
+   "word": "you",
+   "start": 292.57,
+   "end": 292.912
+  },
+  {
+   "word": "do",
+   "start": 292.95,
+   "end": 293.274
+  },
+  {
+   "word": "ask",
+   "start": 293.31,
+   "end": 293.652
+  },
+  {
+   "word": "what",
+   "start": 293.69,
+   "end": 294.05
+  },
+  {
+   "word": "changed.",
+   "start": 294.09,
+   "end": 294.522
+  },
+  {
+   "word": "Now",
+   "start": 296.02,
+   "end": 296.362
+  },
+  {
+   "word": "why",
+   "start": 296.4,
+   "end": 296.742
+  },
+  {
+   "word": "should",
+   "start": 296.78,
+   "end": 297.176
+  },
+  {
+   "word": "a",
+   "start": 297.22,
+   "end": 297.526
+  },
+  {
+   "word": "35-year-old",
+   "start": 297.56,
+   "end": 298.046
+  },
+  {
+   "word": "with",
+   "start": 298.1,
+   "end": 298.46
+  },
+  {
+   "word": "a",
+   "start": 298.5,
+   "end": 298.806
+  },
+  {
+   "word": "decent",
+   "start": 298.84,
+   "end": 299.236
+  },
+  {
+   "word": "portfolio",
+   "start": 299.28,
+   "end": 299.73
+  },
+  {
+   "word": "care?",
+   "start": 299.78,
+   "end": 300.158
+  },
+  {
+   "word": "OpenAI",
+   "start": 300.45,
+   "end": 300.846
+  },
+  {
+   "word": "isn't",
+   "start": 300.89,
+   "end": 301.268
+  },
+  {
+   "word": "listed.",
+   "start": 301.31,
+   "end": 301.724
+  },
+  {
+   "word": "Reportedly,",
+   "start": 302.02,
+   "end": 302.506
+  },
+  {
+   "word": "an",
+   "start": 302.56,
+   "end": 302.884
+  },
+  {
+   "word": "IPO",
+   "start": 302.92,
+   "end": 303.262
+  },
+  {
+   "word": "has",
+   "start": 303.3,
+   "end": 303.642
+  },
+  {
+   "word": "been",
+   "start": 303.68,
+   "end": 304.04
+  },
+  {
+   "word": "pushed",
+   "start": 304.08,
+   "end": 304.476
+  },
+  {
+   "word": "to",
+   "start": 304.52,
+   "end": 304.844
+  },
+  {
+   "word": "the",
+   "start": 304.88,
+   "end": 305.222
+  },
+  {
+   "word": "first",
+   "start": 305.26,
+   "end": 305.638
+  },
+  {
+   "word": "half",
+   "start": 305.68,
+   "end": 306.04
+  },
+  {
+   "word": "of",
+   "start": 306.08,
+   "end": 306.404
+  },
+  {
+   "word": "2027.",
+   "start": 306.44,
+   "end": 306.818
+  },
+  {
+   "word": "But",
+   "start": 307.11,
+   "end": 307.452
+  },
+  {
+   "word": "if",
+   "start": 307.49,
+   "end": 307.814
+  },
+  {
+   "word": "it",
+   "start": 307.85,
+   "end": 308.174
+  },
+  {
+   "word": "lists,",
+   "start": 308.21,
+   "end": 308.606
+  },
+  {
+   "word": "index",
+   "start": 308.65,
+   "end": 309.028
+  },
+  {
+   "word": "providers",
+   "start": 309.07,
+   "end": 309.52
+  },
+  {
+   "word": "are",
+   "start": 309.57,
+   "end": 309.912
+  },
+  {
+   "word": "changing",
+   "start": 309.95,
+   "end": 310.382
+  },
+  {
+   "word": "their",
+   "start": 310.43,
+   "end": 310.808
+  },
+  {
+   "word": "rules",
+   "start": 310.85,
+   "end": 311.228
+  },
+  {
+   "word": "so",
+   "start": 311.27,
+   "end": 311.594
+  },
+  {
+   "word": "mega-IPOs",
+   "start": 311.63,
+   "end": 312.08
+  },
+  {
+   "word": "can",
+   "start": 312.13,
+   "end": 312.472
+  },
+  {
+   "word": "join",
+   "start": 312.51,
+   "end": 312.87
+  },
+  {
+   "word": "indexes",
+   "start": 312.91,
+   "end": 313.324
+  },
+  {
+   "word": "faster.",
+   "start": 313.37,
+   "end": 313.784
+  },
+  {
+   "word": "Nasdaq",
+   "start": 314.08,
+   "end": 314.476
+  },
+  {
+   "word": "has",
+   "start": 314.52,
+   "end": 314.862
+  },
+  {
+   "word": "a",
+   "start": 314.9,
+   "end": 315.206
+  },
+  {
+   "word": "fast-entry",
+   "start": 315.24,
+   "end": 315.708
+  },
+  {
+   "word": "rule",
+   "start": 315.76,
+   "end": 316.12
+  },
+  {
+   "word": "for",
+   "start": 316.16,
+   "end": 316.502
+  },
+  {
+   "word": "the",
+   "start": 316.54,
+   "end": 316.882
+  },
+  {
+   "word": "very",
+   "start": 316.92,
+   "end": 317.28
+  },
+  {
+   "word": "largest",
+   "start": 317.32,
+   "end": 317.734
+  },
+  {
+   "word": "listings.",
+   "start": 317.78,
+   "end": 318.23
+  },
+  {
+   "word": "CRSP's",
+   "start": 318.53,
+   "end": 318.926
+  },
+  {
+   "word": "rules",
+   "start": 318.97,
+   "end": 319.348
+  },
+  {
+   "word": "would",
+   "start": 319.39,
+   "end": 319.768
+  },
+  {
+   "word": "add",
+   "start": 319.81,
+   "end": 320.152
+  },
+  {
+   "word": "some",
+   "start": 320.19,
+   "end": 320.55
+  },
+  {
+   "word": "mega-IPOs",
+   "start": 320.59,
+   "end": 321.04
+  },
+  {
+   "word": "within",
+   "start": 321.09,
+   "end": 321.486
+  },
+  {
+   "word": "days.",
+   "start": 321.53,
+   "end": 321.908
+  },
+  {
+   "word": "Providers",
+   "start": 322.2,
+   "end": 322.65
+  },
+  {
+   "word": "also",
+   "start": 322.7,
+   "end": 323.06
+  },
+  {
+   "word": "limit",
+   "start": 323.1,
+   "end": 323.478
+  },
+  {
+   "word": "the",
+   "start": 323.52,
+   "end": 323.862
+  },
+  {
+   "word": "starting",
+   "start": 323.9,
+   "end": 324.332
+  },
+  {
+   "word": "weight.",
+   "start": 324.38,
+   "end": 324.794
+  },
+  {
+   "word": "So",
+   "start": 325.09,
+   "end": 325.414
+  },
+  {
+   "word": "here's",
+   "start": 325.45,
+   "end": 325.846
+  },
+  {
+   "word": "my",
+   "start": 325.89,
+   "end": 326.214
+  },
+  {
+   "word": "inference,",
+   "start": 326.25,
+   "end": 326.718
+  },
+  {
+   "word": "and",
+   "start": 326.77,
+   "end": 327.112
+  },
+  {
+   "word": "I'm",
+   "start": 327.15,
+   "end": 327.492
+  },
+  {
+   "word": "flagging",
+   "start": 327.53,
+   "end": 327.962
+  },
+  {
+   "word": "it",
+   "start": 328.01,
+   "end": 328.334
+  },
+  {
+   "word": "as",
+   "start": 328.37,
+   "end": 328.694
+  },
+  {
+   "word": "mine:",
+   "start": 328.73,
+   "end": 329.108
+  },
+  {
+   "word": "if",
+   "start": 329.4,
+   "end": 329.724
+  },
+  {
+   "word": "you",
+   "start": 329.76,
+   "end": 330.102
+  },
+  {
+   "word": "hold",
+   "start": 330.14,
+   "end": 330.5
+  },
+  {
+   "word": "broad",
+   "start": 330.54,
+   "end": 330.918
+  },
+  {
+   "word": "index",
+   "start": 330.96,
+   "end": 331.338
+  },
+  {
+   "word": "funds,",
+   "start": 331.38,
+   "end": 331.776
+  },
+  {
+   "word": "which",
+   "start": 331.82,
+   "end": 332.198
+  },
+  {
+   "word": "a",
+   "start": 332.24,
+   "end": 332.546
+  },
+  {
+   "word": "lot",
+   "start": 332.58,
+   "end": 332.922
+  },
+  {
+   "word": "of",
+   "start": 332.96,
+   "end": 333.284
+  },
+  {
+   "word": "retirement",
+   "start": 333.32,
+   "end": 333.788
+  },
+  {
+   "word": "accounts",
+   "start": 333.84,
+   "end": 334.272
+  },
+  {
+   "word": "do,",
+   "start": 334.32,
+   "end": 334.662
+  },
+  {
+   "word": "you",
+   "start": 334.7,
+   "end": 335.042
+  },
+  {
+   "word": "could",
+   "start": 335.08,
+   "end": 335.458
+  },
+  {
+   "word": "end",
+   "start": 335.5,
+   "end": 335.842
+  },
+  {
+   "word": "up",
+   "start": 335.88,
+   "end": 336.204
+  },
+  {
+   "word": "owning",
+   "start": 336.24,
+   "end": 336.636
+  },
+  {
+   "word": "a",
+   "start": 336.68,
+   "end": 336.986
+  },
+  {
+   "word": "slice",
+   "start": 337.02,
+   "end": 337.398
+  },
+  {
+   "word": "of",
+   "start": 337.44,
+   "end": 337.764
+  },
+  {
+   "word": "it.",
+   "start": 337.8,
+   "end": 338.142
+  },
+  {
+   "word": "Not",
+   "start": 338.43,
+   "end": 338.772
+  },
+  {
+   "word": "automatically.",
+   "start": 338.81,
+   "end": 339.35
+  },
+  {
+   "word": "It",
+   "start": 339.66,
+   "end": 339.984
+  },
+  {
+   "word": "depends",
+   "start": 340.02,
+   "end": 340.434
+  },
+  {
+   "word": "on",
+   "start": 340.48,
+   "end": 340.804
+  },
+  {
+   "word": "the",
+   "start": 340.84,
+   "end": 341.182
+  },
+  {
+   "word": "index",
+   "start": 341.22,
+   "end": 341.598
+  },
+  {
+   "word": "and",
+   "start": 341.64,
+   "end": 341.982
+  },
+  {
+   "word": "where",
+   "start": 342.02,
+   "end": 342.398
+  },
+  {
+   "word": "the",
+   "start": 342.44,
+   "end": 342.782
+  },
+  {
+   "word": "company",
+   "start": 342.82,
+   "end": 343.234
+  },
+  {
+   "word": "lists.",
+   "start": 343.28,
+   "end": 343.676
+  },
+  {
+   "word": "I'm",
+   "start": 343.97,
+   "end": 344.312
+  },
+  {
+   "word": "not",
+   "start": 344.35,
+   "end": 344.692
+  },
+  {
+   "word": "telling",
+   "start": 344.73,
+   "end": 345.144
+  },
+  {
+   "word": "you",
+   "start": 345.19,
+   "end": 345.532
+  },
+  {
+   "word": "that's",
+   "start": 345.57,
+   "end": 345.966
+  },
+  {
+   "word": "good",
+   "start": 346.01,
+   "end": 346.37
+  },
+  {
+   "word": "or",
+   "start": 346.41,
+   "end": 346.734
+  },
+  {
+   "word": "bad.",
+   "start": 346.77,
+   "end": 347.13
+  },
+  {
+   "word": "I'm",
+   "start": 347.42,
+   "end": 347.762
+  },
+  {
+   "word": "telling",
+   "start": 347.8,
+   "end": 348.214
+  },
+  {
+   "word": "you",
+   "start": 348.26,
+   "end": 348.602
+  },
+  {
+   "word": "to",
+   "start": 348.64,
+   "end": 348.964
+  },
+  {
+   "word": "check.",
+   "start": 349.0,
+   "end": 349.396
+  }
+ ]
+}

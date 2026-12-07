@@ -1,0 +1,38 @@
+[
+ {
+  "id": "money_gap",
+  "title": "The money gap",
+  "start": 0.0,
+  "end": 71.39
+ },
+ {
+  "id": "raise",
+  "title": "The raise and the haircut",
+  "start": 71.39,
+  "end": 130.1
+ },
+ {
+  "id": "target",
+  "title": "The missed target",
+  "start": 130.1,
+  "end": 168.94
+ },
+ {
+  "id": "lenders",
+  "title": "When the banks get picky",
+  "start": 168.94,
+  "end": 257.4
+ },
+ {
+  "id": "compute",
+  "title": "The compute bill",
+  "start": 257.4,
+  "end": 295.87
+ },
+ {
+  "id": "ipo",
+  "title": "The IPO and your pension",
+  "start": 295.87,
+  "end": 350.896
+ }
+]
