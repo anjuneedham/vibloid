@@ -3,7 +3,7 @@
  "aspect": "16:9",
  "resolution": "1080p",
  "fps": 24,
- "style": "emerald",
+ "style": "ember",
  "voiceover": "input/voiceover.wav",
  "script": "input/script.txt",
  "duration": 349.4,
