@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI funding video: script and publish pack</title>
+<meta name="claude:search" content="A review page for a 12-minute YouTube video script about OpenAI's funding, with the script split into on-camera and voiceover sections, a source table, a draft thumbnail, and copyable title, description and tags blocks. Each item has a Confirm button to mark it approved. Dark editorial look. Also called a video script viewer or YouTube upload checklist.">
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--panel2:#0f1628;--line:#243153;--text:#e8edf8;--mute:#9aa8c7;--accent:#ffd23f;--ok:#2ee59d;--warn:#ff9f43;--cam:#6ea8ff;--vo:#b48cff;--red:#ff2e63}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cam)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+h1{font-size:18px;margin:0;letter-spacing:.2px}
+.tabs{display:flex;gap:6px}
+.tab{background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);color:#1b1500;border-color:var(--accent);font-weight:700}
+main{padding:22px 0 80px}
+.note{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:10px;padding:12px 16px;color:var(--mute);font-size:14px;margin:0 0 20px}
+.note b{color:var(--text)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;font-size:13px;color:var(--mute)}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;letter-spacing:.4px}
+.pill.cam{background:rgba(110,168,255,.16);color:var(--cam)}
+.pill.vo{background:rgba(180,140,255,.16);color:var(--vo)}
+.seg{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px 6px;margin:0 0 16px}
+.seg.cam{border-left:4px solid var(--cam)}
+.seg.vo{border-left:4px solid var(--vo)}
+.seg h2{font-size:17px;margin:0 0 2px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;margin:0 0 12px}
+.say{margin:0 0 12px;font-size:17px}
+.vis{margin:0 0 12px;padding:8px 12px;background:var(--panel2);border:1px dashed var(--line);border-radius:8px;color:var(--mute);font-size:14px}
+.vis::before{content:"VISUAL  ";font-weight:800;color:var(--accent);font-size:11px;letter-spacing:.6px}
+.src{display:inline-block;background:rgba(46,229,157,.14);color:var(--ok);border-radius:6px;padding:0 6px;font-size:12px;font-weight:700;text-decoration:none;vertical-align:1px}
+.you{background:rgba(255,159,67,.18);color:var(--warn);border-radius:6px;padding:0 6px;font-weight:700;font-size:14px}
+h3{font-size:16px;margin:30px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.tbl{overflow-x:auto}
+.rules{padding-left:18px;color:var(--mute);font-size:14px}
+/* publish pack */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 18px}
+.card.done{border-color:var(--ok)}
+.card h2{font-size:17px;margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.status{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:rgba(255,159,67,.16);color:var(--warn)}
+.card.done .status{background:rgba(46,229,157,.16);color:var(--ok)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button.btn{font:inherit;font-size:14px;font-weight:700;border-radius:10px;padding:9px 16px;border:1px solid var(--line);background:#1a2545;color:var(--text);cursor:pointer}
+button.btn:hover{border-color:var(--mute)}
+button.btn.primary{background:var(--accent);color:#1b1500;border-color:var(--accent)}
+button.btn.ok{background:var(--ok);color:#04210f;border-color:var(--ok)}
+button.btn:focus-visible,.tab:focus-visible,.opt:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.copybox{margin-top:12px;background:#080d1b;border:1px solid var(--line);border-radius:10px;padding:12px 14px;white-space:pre-wrap;word-break:break-word;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;max-height:420px;overflow:auto;user-select:all}
+.meta{color:var(--mute);font-size:13px;margin-top:8px}
+.meta.over{color:var(--red);font-weight:700}
+.thumbbtn{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:none;cursor:zoom-in;margin-top:12px}
+.thumbbtn svg{display:block;width:100%;height:auto}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-top:8px;cursor:pointer;background:var(--panel2)}
+.opt input{margin-top:5px;accent-color:#ffd23f}
+.opt small{display:block;color:var(--mute)}
+.summary{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px}
+.summary b{font-size:18px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#e8edf8;color:#0b1020;padding:9px 16px;border-radius:10px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60}
+.toast.on{opacity:1}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(3,6,14,.88);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}
+.modal.on{display:flex}
+.modal .box{max-width:1100px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px}
+.modal .box svg{width:100%;height:auto;display:block;border-radius:10px}
+.modal .row{justify-content:space-between;align-items:center}
+.modal p{margin:10px 2px 0;color:var(--mute);font-size:13px}
+[hidden]{display:none!important}
+@media (max-width:560px){.say{font-size:16px}h1{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="bar">
+  <h1>OpenAI funding video</h1>
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" id="tab-script" aria-selected="true" aria-controls="view-script" data-view="script">Script</button>
+    <button class="tab" role="tab" id="tab-publish" aria-selected="false" aria-controls="view-publish" data-view="publish">Publish pack</button>
+  </div>
+</div></div></header>
+
+<main class="wrap">
+<section id="view-script" role="tabpanel" aria-labelledby="tab-script">
+  <p class="note"><b>Draft v1. Do not record yet.</b> Every figure comes from search summaries of news reports, not the original documents. Open each source in the table at the bottom and check it before you record or publish.</p>
+  <div class="legend">
+    <span><span class="pill cam">ON CAMERA</span> you, iPhone, Yeti running</span>
+    <span><span class="pill vo">VOICEOVER</span> animated scenes</span>
+    <span><span class="src">SRC 1</span> on-screen source</span>
+    <span><span class="you">YOURS</span> gap only you can fill</span>
+  </div>
+  <div id="script"></div>
+  <h3>Rules for this video</h3>
+  <ul class="rules">
+    <li>No crash dates. No telling anyone to sell. No calling anyone a liar. No attacking named people.</li>
+    <li>Every figure is "reportedly" and carries a named source on screen.</li>
+    <li>The disclaimer is on screen at the end and in the description.</li>
+  </ul>
+  <h3>Sources and how solid each is</h3>
+  <div class="tbl"><table id="srctbl"><thead><tr><th>#</th><th>Claim</th><th>Where it was reported</th><th>Confidence</th></tr></thead><tbody></tbody></table></div>
+  <p class="meta">Left out because sources disagreed: quarterly and 2025 loss figures. Left out because no source linked it to OpenAI: the stalled Nvidia chip loan (that deal is Zankore's). The pension point is my inference from index-fund rules, and the script says so.</p>
+</section>
+
+<section id="view-publish" role="tabpanel" aria-labelledby="tab-publish" hidden>
+  <p class="note"><b>This page publishes nothing.</b> Confirm means "I've reviewed this and it's ready". Copy each block into YouTube Studio yourself, and only after you've checked the sources. Your confirmations are saved in this browser only.</p>
+  <div class="summary"><div><b id="count">0 of 4</b> confirmed</div><button class="btn" id="resetAll">Reset all</button></div>
+
+  <div class="card" id="c-thumb">
+    <h2>Thumbnail <span class="status" id="s-thumb">Needs review</span></h2>
+    <button class="thumbbtn" id="openThumb" aria-label="Open the thumbnail full size"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Thumbnail draft: OpenAI spends more than it makes. Could your fund own it?">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#16264a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="burn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5a4f"/><stop offset="1" stop-color="#ff2e63"/>
+    </linearGradient>
+    <linearGradient id="rev" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ee59d"/><stop offset="1" stop-color="#19c37d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <g font-family="Impact, 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900">
+    <text x="56" y="150" font-size="124" fill="#ffffff" letter-spacing="2">OPENAI</text>
+    <text x="56" y="252" font-size="86" fill="#ffd23f">SPENDS MORE</text>
+    <text x="56" y="344" font-size="86" fill="#ffffff">THAN IT MAKES</text>
+  </g>
+
+  <g font-family="'Helvetica Neue', Arial, sans-serif" font-weight="800">
+    <rect x="56" y="420" width="360" height="62" rx="10" fill="url(#rev)"/>
+    <text x="76" y="462" font-size="30" fill="#04210f">REVENUE  ~$35B</text>
+    <rect x="56" y="510" width="470" height="62" rx="10" fill="url(#burn)"/>
+    <text x="76" y="552" font-size="30" fill="#ffffff">CASH BURN  ~$45B</text>
+    <text x="56" y="612" font-size="20" font-weight="600" fill="#9fb0d0">2026, reported / expected. Not audited.</text>
+  </g>
+
+  <g>
+    <rect x="800" y="56" width="424" height="500" rx="22" fill="#0d1730" stroke="#4d6aa8" stroke-width="3" stroke-dasharray="14 10"/>
+    <circle cx="1012" cy="236" r="78" fill="#1d2d55"/>
+    <path d="M862 520 C 862 380, 1162 380, 1162 520 Z" fill="#1d2d55"/>
+    <g font-family="'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+      <text x="1012" y="460" font-size="26" font-weight="800" fill="#9fb0d0">YOUR PHOTO HERE</text>
+      <text x="1012" y="494" font-size="19" font-weight="600" fill="#6f84ad">iPhone still, serious face</text>
+    </g>
+  </g>
+
+  <g font-family="Impact, 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" text-anchor="middle">
+    <rect x="776" y="584" width="472" height="92" rx="14" fill="#ff2e63"/>
+    <text x="1012" y="642" font-size="40" fill="#ffffff" textLength="430" lengthAdjust="spacingAndGlyphs">COULD YOUR FUND OWN IT?</text>
+  </g>
+</svg></button>
+    <div class="meta">Draft. The "your photo" panel is a placeholder: after you shoot, I'll swap in a still of you. The two bars show reported or expected 2026 figures and are labelled that way on the image. PNG file: <code>projects/openai-funding/thumbnail.png</code> in the repo.</div>
+    <div class="row"><button class="btn primary" id="viewThumb">View full size</button><button class="btn ok" data-confirm="thumb">Confirm thumbnail</button></div>
+  </div>
+
+  <div class="card" id="c-title">
+    <h2>Title <span class="status" id="s-title">Needs review</span></h2>
+    <div id="titleOpts"></div>
+    <div class="copybox" id="titleBox"></div>
+    <div class="meta" id="titleMeta"></div>
+    <div class="row"><button class="btn primary" data-copy="titleBox">Copy title</button><button class="btn ok" data-confirm="title">Confirm title</button></div>
+  </div>
+
+  <div class="card" id="c-desc">
+    <h2>Description <span class="status" id="s-desc">Needs review</span></h2>
+    <div class="copybox" id="descBox"></div>
+    <div class="meta" id="descMeta"></div>
+    <div class="meta">Chapter times are from the script plan. Update them after the final edit. The disclaimer is the last block and must stay.</div>
+    <div class="row"><button class="btn primary" data-copy="descBox">Copy description</button><button class="btn ok" data-confirm="desc">Confirm description</button></div>
+  </div>
+
+  <div class="card" id="c-tags">
+    <h2>Tags <span class="status" id="s-tags">Needs review</span></h2>
+    <div class="copybox" id="tagsBox"></div>
+    <div class="meta" id="tagsMeta"></div>
+    <div class="row"><button class="btn primary" data-copy="tagsBox">Copy tags</button><button class="btn ok" data-confirm="tags">Confirm tags</button></div>
+  </div>
+</section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Thumbnail full size">
+  <div class="box">
+    <div id="modalSvg"></div>
+    <div class="row"><button class="btn" id="closeThumb">Close</button><button class="btn ok" id="confirmThumb">Confirm thumbnail</button></div>
+    <p>Close just hides this view. Confirm marks the thumbnail as approved on the Publish pack tab.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+/* ---------- script data ---------- */
+var SCRIPT=[
+{k:'cam',t:'1. On camera: hook',time:'0:00 to 0:25',l:[
+ ['vis','Lower-third "Your name, trader and entrepreneur". Quote card: "OpenAI is spending more than it makes."'],
+ ['say','"OpenAI is spending way more than it makes. It isn\'t even on the stock market yet. But if it lists, your pension or your index fund could end up holding it. So this is how I look at it.'],
+ ['say','I\'ve invested in crypto and stocks. I use AI every day. And I don\'t hold a single position in any company in this video. Let\'s go."']]},
+{k:'vo',t:'2. The money gap',time:'0:25 to 2:45',l:[
+ ['vis','Stick figure at a desk, a bucket labelled "revenue" with a bigger bucket labelled "spending" beside it.'],
+ ['say','"Let\'s start with the numbers, because that\'s how my brain works.'],
+ ['say','OpenAI expects about 35 billion dollars of revenue this year. [SRC 1] That\'s a real business. Man, that\'s a lot of money.'],
+ ['say','But the same reporting says it expects to burn around 45 billion dollars in cash this year. [SRC 2] So it spends more than it earns, and it plans to keep doing that.'],
+ ['vis','Animated bar chart: "Revenue about $35B" against "Cash burn about $45B". Label: "reported / expected, not audited".'],
+ ['say','Now, look. Losing money isn\'t a crime. Lots of great companies lose money early. Well, if you think about it, that\'s the whole venture-capital model.'],
+ ['vis','YouTube-channel analogy. Title card: "Hypothetical numbers, for illustration only".'],
+ ['say','Here\'s how I\'d explain it. Imagine a YouTube channel where every million views costs more to produce than it earns in RPM. [YOURS: say it in your own CPM/RPM numbers.] That channel only survives if someone keeps wiring it cash. And the question is: how long will they keep doing it?'],
+ ['say','So that\'s the real question, not \'is the tech good?\' The tech is good. I use it daily. The question is: who pays for the gap, and for how long?"']]},
+{k:'vo',t:'3. How much they\'ve raised, and the haircut',time:'2:45 to 4:15',l:[
+ ['vis','Money pouring into a funnel, then a smaller funnel.'],
+ ['say','"OpenAI closed a huge round earlier this year: 122 billion dollars at an 852 billion dollar valuation. [SRC 3]'],
+ ['say','Now it\'s reportedly trying to raise up to 20 billion at a 1.25 trillion dollar valuation. [SRC 4] That sounds bigger, but the earlier plan was reportedly 30 billion at a valuation of at least 1.4 trillion. [SRC 4] So the target got cut.'],
+ ['vis','Two bars: "Plan in September: $30B" and "Now: up to $20B". Source tag.'],
+ ['say','The same reporting quotes one adviser who said not one of their wealthy clients wanted in on this round. [SRC 4] One adviser. That\'s an anecdote, not data. But it\'s the kind of thing I notice.'],
+ ['say','Why would anyone invest in this? Honestly, plenty of people still would. Revenue is growing. OpenAI tells investors it expects about 105 billion dollars in 2027. [SRC 1] But that\'s a forecast. And a forecast is a story the company tells."']]},
+{k:'vo',t:'4. The missed target',time:'4:15 to 5:30',l:[
+ ['vis','A speedometer with a target line.'],
+ ['say','"Here\'s one that stood out. Bloomberg reported OpenAI ended November at about 50 billion dollars in annualized revenue, roughly 20 percent below an internal target for the fourth quarter. [SRC 5]'],
+ ['say','Annualized means: take a recent month, multiply by twelve. It\'s a run rate, not money in the bank. Careful with those, bro.'],
+ ['say','So even on the company\'s own measure, it reportedly fell short of the plan. Man, I don\'t know about that.'],
+ ['say','And remember: the people lending and investing priced things based on the plan."']]},
+{k:'cam',t:'5. On camera: midpoint',time:'5:30 to 6:15',l:[
+ ['vis','Chapter title "When the banks get picky". Keep the quote card off screen.'],
+ ['say','"Hold on. This is the part that matters.'],
+ ['say','I\'ve seen hype before. I put money into some rubbish crypto coins early on. [YOURS: one specific, honest detail, e.g. what it was, what you lost, what you learned.] So I know what it looks like when the story is carrying the price.'],
+ ['say','I\'m not saying OpenAI is that. It isn\'t. It makes real revenue and real products. But there\'s one thing I watch every time. When the banks stop lending, the question changes. It stops being \'is the tech good?\' and becomes \'who\'s going to pay for this?\'"']]},
+{k:'vo',t:'6. The lenders',time:'6:15 to 8:45',l:[
+ ['vis','A bank vault door half closed. Do NOT show OpenAI branding on loans it isn\'t part of.'],
+ ['say','"So what are the banks actually doing? Let me be careful here, because some of the claims going around aren\'t accurate.'],
+ ['say','Fact one. SoftBank, one of OpenAI\'s big backers, reportedly tried to borrow against its OpenAI stake. Bloomberg reported that loan was cut from 10 billion to as little as 6 billion because creditors balked at the valuation. [SRC 6] Later reporting said talks to raise at least 6 billion stalled. [SRC 6]'],
+ ['say','Fact two. The Information reported OpenAI couldn\'t close about 18 billion dollars of financing tied to its Broadcom custom chip partnership. [SRC 7]'],
+ ['vis','Three cards, each with outlet name and date.'],
+ ['say','And a correction, because you might have seen this one. Bloomberg reported a stalled 3.1 billion dollar loan for Nvidia chips. That deal is for a company in Indonesia called Zankore. It\'s not OpenAI\'s loan. [SRC 8] I\'m saying that because it\'s easy to blur those together, and I don\'t want to put words in anyone\'s mouth.'],
+ ['say','But look at the pattern. Lenders seem pickier about AI financing than they were a year ago. That\'s a pattern, not a verdict.'],
+ ['say','Also: some of this comes from \'people familiar with the matter\'. So these are reports, not confirmed facts. I\'m telling you what\'s been reported, and where it was reported."']]},
+{k:'vo',t:'7. The compute bill',time:'8:45 to 10:00',l:[
+ ['vis','A huge receipt unrolling, then shrinking.'],
+ ['say','"Now the biggest number of all. OpenAI originally talked about around 1.4 trillion dollars of compute commitments. Reportedly, it\'s now telling investors it\'s targeting about 600 billion in total compute spend. [SRC 2]'],
+ ['say','That\'s a big cut. Is it good news or bad news? Both, honestly. It\'s less risk. It\'s also an admission that the first plan was too big.'],
+ ['say','So this is how I look at it. When a company walks back a number that size, you don\'t panic. But you do ask what changed."']]},
+{k:'vo',t:'8. The IPO and your pension',time:'10:00 to 11:15',l:[
+ ['vis','A conveyor belt of index funds, a new logo dropping onto it.'],
+ ['say','"Now why should a 35-year-old with a decent portfolio care?'],
+ ['say','OpenAI isn\'t listed. Reportedly, an IPO has been pushed to the first half of 2027. [SRC 4] But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster. Nasdaq has a fast-entry rule for the very largest listings. [SRC 9] CRSP\'s rules would add some mega-IPOs within days. [SRC 9] Providers also limit the starting weight. [SRC 9]'],
+ ['say','So here\'s my inference, and I\'m flagging it as mine: if you hold broad index funds, which a lot of retirement accounts do, you could end up owning a slice of it. Not automatically. It depends on the index and where the company lists. [SRC 9]'],
+ ['say','I\'m not telling you that\'s good or bad. I\'m telling you to check."']]},
+{k:'cam',t:'9. On camera: close',time:'11:15 to 12:00',l:[
+ ['vis','End card with disclaimer text: "Not financial advice. For information and discussion only. Do your own research."'],
+ ['say','"So that\'s where I land. AI is extremely useful. It\'s also oversold, and when it\'s oversold, real people get hurt. And a lot of money is riding on it working out.'],
+ ['say','I won\'t give you a date for anything, and I won\'t tell you what to do with your money. I\'m not qualified to, and nobody should do it off a YouTube video. But do your own research before you invest. Look at what your pension fund holds. Check how much of your portfolio is big tech. Look at who\'s funding what.'],
+ ['say','If I got something wrong, tell me in the comments and I\'ll correct it. I\'ll see you in the next one."']]}
+];
+var SOURCES=[
+['1','About $35B revenue expected in 2026, $105B in 2027','Financial Times and other outlets, relayed by CoinDesk, 1 Dec 2026','Medium: forecasts'],
+['2','About $45B cash burn in 2026; compute spend target about $600B vs $1.4T','The Information, relayed by secondary outlets','Medium: secondary'],
+['3','$122B round closed 31 Mar 2026 at $852B post-money','Company announcement as reported by several outlets','Medium: check the announcement'],
+['4','Raising up to $20B at $1.25T; earlier $30B at $1.4T+; IPO pushed to H1 2027; adviser anecdote','Financial Times, relayed by CoinDesk','Medium'],
+['5','Ended November at about $50B annualized revenue, about 20% under internal target','Bloomberg, relayed by secondary outlets','Medium'],
+['6','SoftBank margin loan cut from $10B to about $6B, later stalled','Bloomberg','Medium'],
+['7','About $18B Broadcom chip financing not closed','The Information','Medium'],
+['8','$3.1B Nvidia-backed loan is for Zankore, not OpenAI','Bloomberg','Higher: corrects the inspiration video'],
+['9','Index fast-entry rules (Nasdaq-100, CRSP); limited initial weights; S&P status unclear','Nasdaq, Morningstar and others','Low to medium: rules change, check provider sites']
+];
+/* ---------- helpers ---------- */
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(s){
+  return esc(s)
+   .replace(/\[SRC (\d)\]/g,'<a class="src" href="#src-$1" data-src="$1">SRC $1</a>')
+   .replace(/\[YOURS:?([^\]]*)\]/g,function(m,x){return '<span class="you">YOURS'+(x.trim()?': '+x.trim():'')+'</span>'});
+}
+function $(id){return document.getElementById(id)}
+/* ---------- render script ---------- */
+var out='';
+SCRIPT.forEach(function(s){
+  out+='<article class="seg '+s.k+'"><h2><span class="pill '+s.k+'">'+(s.k==='cam'?'ON CAMERA':'VOICEOVER')+'</span>'+esc(s.t)+'</h2><p class="time">'+esc(s.time)+'</p>';
+  s.l.forEach(function(x){out+='<p class="'+x[0]+'">'+fmt(x[1])+'</p>'});
+  out+='</article>';
+});
+$('script').innerHTML=out;
+$('srctbl').tBodies[0].innerHTML=SOURCES.map(function(r){return '<tr id="src-'+r[0]+'"><td>'+r[0]+'</td><td>'+esc(r[1])+'</td><td>'+esc(r[2])+'</td><td>'+esc(r[3])+'</td></tr>'}).join('');
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[data-src]');
+  if(a){e.preventDefault();var t=$('src-'+a.getAttribute('data-src'));if(t){t.scrollIntoView({behavior:'smooth',block:'center'});t.style.outline='2px solid #ffd23f';setTimeout(function(){t.style.outline=''},1600)}}
+});
+/* ---------- publish pack data ---------- */
+var TITLES=[
+ {t:'OpenAI Spends More Than It Makes. Could Your Fund End Up Owning It?',n:'Recommended. Matches the thumbnail. Asks a question and does not claim your money is at risk.'},
+ {t:"OpenAI's Funding Round Got Cut. Here's What the Numbers Say",n:'Calmer and more literal. Good if you want less curiosity-gap.'},
+ {t:'Why Banks Are Getting Picky About AI Money (OpenAI Funding Explained)',n:'Leans on your midpoint. Narrower audience.'}
+];
+var DESC=[
+"OpenAI is reportedly spending more than it earns. It isn't listed on the stock market yet, but if it lists, funds that hold the market could end up owning a slice. Here is what has been reported, where it was reported, and what I would check.",
+"",
+"I've invested in crypto and stocks, I'm an entrepreneur, and I use AI every day. I don't hold any positions in the companies in this video.",
+"",
+"CHAPTERS (times will be updated after the final edit)",
+"0:00 The hook",
+"0:25 The money gap",
+"2:45 The raise, and the haircut",
+"4:15 The missed target",
+"5:30 When the banks get picky",
+"6:15 What the lenders are doing",
+"8:45 The compute bill",
+"10:00 The IPO and your pension",
+"11:15 Where I land",
+"",
+"SOURCES (reported or forecast figures, not audited. Check the originals.)",
+"- CoinDesk, OpenAI cuts funding target and delays IPO: https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+"- Quartz, OpenAI's revenue goals and spending deals face new doubts: https://qz.com/how-openai-revenue-targets-spending-and-doubts-built-up-in-a-timeline",
+"- Bloomberg via Stock Analysis, the stalled Zankore chip loan (not an OpenAI loan): https://stockanalysis.com/news/nvidia-backed-zankore-chip-loan-stalls/",
+"- The Decoder, SoftBank cuts its OpenAI-backed loan: https://the-decoder.com/softbank-reportedly-slashes-openai-backed-loan-from-10-billion-to-6-billion-as-lenders-balk-at-private-ai-valuations/",
+"- Yahoo Finance, OpenAI's $18 billion chip financing trouble: https://finance.yahoo.com/sectors/technology/articles/openai-18-billion-chip-financing-190457172.html",
+"- Nasdaq, mega-IPOs and index funds: https://nasdaq.com/articles/spacex-quickly-entering-index-funds-will-openai-and-anthropic-do-same-after-their-ipos",
+"- TD, mega-cap IPOs and passive portfolios: https://www.td.com/ca/en/global-investment-solutions/insights/articles/mega-cap-ipos-passive-investing",
+"",
+"NOT FINANCIAL ADVICE. This video is for information and discussion only. It is not financial, investment, tax or legal advice, and it does not tell you to buy, sell or hold anything. Figures are reported or forecast numbers, not guarantees, and may be wrong or out of date. I don't hold positions in the companies mentioned. Do your own research and speak to a licensed adviser before you invest."
+].join('\n');
+var TAGS='openai, openai funding, openai investors, openai ipo, ai bubble, ai investing, ai stocks, index funds, pension funds, softbank, nvidia, stock market, investing news, finance explained, tech stocks';
+/* ---------- state ---------- */
+var KEYS=['thumb','title','desc','tags'];
+var state={thumb:false,title:false,desc:false,tags:false,pick:0};
+try{var saved=JSON.parse(localStorage.getItem('oai-pack-v1')||'null');if(saved&&typeof saved==='object'){KEYS.forEach(function(k){state[k]=!!saved[k]});if(typeof saved.pick==='number'&&saved.pick>=0&&saved.pick<TITLES.length)state.pick=saved.pick}}catch(e){}
+function persist(){try{localStorage.setItem('oai-pack-v1',JSON.stringify(state))}catch(e){}}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('on')},1600)}
+function paint(){
+  var n=0;
+  KEYS.forEach(function(k){
+    var c=$('c-'+(k==='thumb'?'thumb':k)),s=$('s-'+k);
+    c.classList.toggle('done',state[k]);s.textContent=state[k]?'Confirmed':'Needs review';
+    var b=document.querySelector('[data-confirm="'+k+'"]');if(b)b.textContent=state[k]?'Confirmed. Undo':'Confirm '+({thumb:'thumbnail',title:'title',desc:'description',tags:'tags'})[k];
+    if(state[k])n++;
+  });
+  $('count').textContent=n+' of 4';
+  var cb=$('confirmThumb');cb.textContent=state.thumb?'Confirmed. Undo':'Confirm thumbnail';
+}
+function limit(el,len,max,label){el.textContent=len+' / '+max+' characters'+(label?' · '+label:'');el.classList.toggle('over',len>max)}
+function paintTitle(){
+  $('titleOpts').innerHTML=TITLES.map(function(o,i){return '<label class="opt"><input type="radio" name="title" value="'+i+'"'+(i===state.pick?' checked':'')+'><span>'+esc(o.t)+'<small>'+esc(o.n)+'</small></span></label>'}).join('');
+  var t=TITLES[state.pick].t;$('titleBox').textContent=t;limit($('titleMeta'),t.length,100,'about 60 show before cutoff on most screens');
+}
+paintTitle();
+$('descBox').textContent=DESC;limit($('descMeta'),DESC.length,5000);
+$('tagsBox').textContent=TAGS;limit($('tagsMeta'),TAGS.length,500);
+$('titleOpts').addEventListener('change',function(e){if(e.target.name==='title'){state.pick=+e.target.value;state.title=false;persist();paintTitle();paint()}});
+/* ---------- thumbnail ---------- */
+var thumbSvg=document.querySelector('#openThumb svg');
+function openModal(){$('modalSvg').innerHTML=thumbSvg.outerHTML;$('modal').classList.add('on');$('closeThumb').focus()}
+function closeModal(){$('modal').classList.remove('on');$('openThumb').focus()}
+$('openThumb').addEventListener('click',openModal);$('viewThumb').addEventListener('click',openModal);
+$('closeThumb').addEventListener('click',closeModal);
+$('modal').addEventListener('click',function(e){if(e.target===this)closeModal()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('modal').classList.contains('on'))closeModal()});
+$('confirmThumb').addEventListener('click',function(){state.thumb=!state.thumb;persist();paint();toast(state.thumb?'Thumbnail confirmed':'Confirmation removed');if(state.thumb)closeModal()});
+/* ---------- confirm + copy ---------- */
+document.addEventListener('click',function(e){
+  var c=e.target.closest('[data-confirm]');
+  if(c){var k=c.getAttribute('data-confirm');state[k]=!state[k];persist();paint();toast(state[k]?'Confirmed':'Confirmation removed');return}
+  var p=e.target.closest('[data-copy]');
+  if(p){
+    var box=$(p.getAttribute('data-copy')),txt=box.textContent;
+    var fallback=function(){var r=document.createRange();r.selectNodeContents(box);var s=getSelection();s.removeAllRanges();s.addRange(r);toast('Selected. Press Ctrl/Cmd+C to copy')};
+    try{navigator.clipboard.writeText(txt).then(function(){toast('Copied')},fallback)}catch(err){fallback()}
+  }
+});
+$('resetAll').addEventListener('click',function(){KEYS.forEach(function(k){state[k]=false});persist();paint();toast('All confirmations cleared')});
+/* ---------- tabs ---------- */
+function show(v){
+  if(v!=='publish')v='script';
+  ['script','publish'].forEach(function(n){
+    $('view-'+n).hidden=(n!==v);$('tab-'+n).setAttribute('aria-selected',n===v?'true':'false');
+  });
+  window.scrollTo(0,0);
+}
+document.querySelector('.tabs').addEventListener('click',function(e){var b=e.target.closest('[data-view]');if(b){var v=b.getAttribute('data-view');if(location.hash!=='#'+v)location.hash=v;else show(v)}});
+window.addEventListener('hashchange',function(){show(location.hash.replace('#',''))});
+if(location.hash==='#publish')show('publish');
+paint();
+})();
+</script>
+</body>
+</html>
