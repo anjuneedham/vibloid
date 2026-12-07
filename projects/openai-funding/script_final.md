@@ -1,4 +1,4 @@
-# OpenAI funding video: final script (record after the two [YOURS] gaps are filled and the sources are checked)
+# OpenAI funding video: final script (record after the sources are checked)
 
 Target: about 7:45 at a calm pace (1,037 spoken words). Times below are estimates and will be re-timed to your real recording.
 Voice: dry, calm, numbers first, a bit of over-explaining trimmed down.
@@ -44,7 +44,7 @@ Now, look. Losing money isn't a crime. Lots of great companies lose money early.
 
 [VISUAL: YouTube-channel analogy. Title card: "Hypothetical numbers, for illustration only"]
 
-Here's how I'd explain it. Imagine a YouTube channel where every million views costs more to produce than it earns in RPM. [YOURS: say it in your own CPM/RPM numbers.] That channel only survives if someone keeps wiring it cash. And the question is: how long will they keep doing it?
+Here's how I'd explain it. Imagine a YouTube channel that earns an RPM of four dollars, so about four thousand dollars per million views, but costs six thousand dollars to produce each million. Numbers made up, just for illustration. That channel only survives if someone keeps wiring it cash. And the question is: how long will they keep doing it?
 
 So that's the real question, not 'is the tech good?' The tech is good. I use it daily. The question is: who pays for the gap, and for how long?"
 
@@ -86,7 +86,7 @@ And remember: the people lending and investing priced things based on the plan."
 
 "Hold on. This is the part that matters.
 
-I've seen hype before. I put money into some rubbish crypto coins early on. [YOURS: one specific, honest detail, e.g. what it was, what you lost, what you learned.] So I know what it looks like when the story is carrying the price.
+I've seen hype before. Meme coins were trending, and like every other self-proclaimed entrepreneur, I thought I'd won. So I know what it looks like when the story is carrying the price.
 
 I'm not saying OpenAI is that. It isn't. It makes real revenue and real products. But there's one thing I watch every time. When the banks stop lending, the question changes. It stops being 'is the tech good?' and becomes 'who's going to pay for this?'"
 
