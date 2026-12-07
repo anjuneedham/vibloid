@@ -21,6 +21,18 @@ def b(l, k, **kw): return dict(l=l, k=k, **kw)
 
 
 SECTIONS = [
+ dict(id='hook', title='Hook', music=('mystery', 0.3), beats=[
+  b("OpenAI is spending way more than it makes.", 'card', str=['OPENAI SPENDS', 'MORE THAN IT MAKES'], color='cream', bg='street', mood='night'),
+  b("It isn't even on the stock market yet.", 'scene', set='street', mood='night', cam='left', cast=[WALK(0.1, 0.5), INV(0.72, 'stand', 'thinking', -1)]),
+  b("But if it lists, your pension or your index fund could end up holding it.", 'flow', br='none',
+    nodes=[dict(l='YOU', ic='person', c='blue'), dict(l='YOUR INDEX FUND', ic='fund', c='gold'), dict(l='A NEW LISTING?', ic='question', c='red')],
+    edges=[dict(a=0, b=1, label='HOLD', c='blue'), dict(a=1, b=2, label='COULD OWN', c='gold')]),
+  b("So this is how I look at it.", 'face', w='HOST', set='office', expr='smirk'),
+  b("I've invested in crypto and stocks.", 'scene', set='office', chart='up', cam='left', cast=[H(0.42, [[0, 'stand'], [0.8, 'explain']], 'smile')]),
+  b("I use AI every day.", 'scene', set='office', chart='up', cam='right', cast=[H(0.45, [[0, 'stand'], [0.6, 'think']], 'smile')]),
+  b("And I don't hold a single position in any company in this video.", 'card', str='NO POSITIONS', sub='IN ANY COMPANY IN THIS VIDEO', color='gold', bg='void'),
+  b("Let's go.", 'card', str="LET'S GO", color='cream', bg='street', mood='dusk'),
+ ]),
  dict(id='money_gap', title='The money gap', music=('mystery', 0.35), beats=[
   b("Let's start with the numbers, because that's how my brain works.", 'scene', set='office', chart='up', cast=[H(0.42, [[0, 'stand'], [1.2, 'explain']], 'smile')]),
   b("OpenAI expects about 35 billion dollars of revenue this year.", 'stat', val=35, pre='$', suf='B', label='EXPECTED REVENUE · 2026', color='good', at=['35', 'thirty'], src=FT, br='none'),
@@ -82,6 +94,17 @@ SECTIONS = [
   b("And remember: the people lending and investing priced things based on the plan.", 'flow', br='none',
     nodes=[dict(l='THE PLAN', ic='chart', c='gold'), dict(l='THE PRICE', ic='money', c='gold'), dict(l='INVESTORS & LENDERS', ic='bank', c='blue')]),
  ]),
+ dict(id='midpoint', title='Hold on', music=('tension', 0.35), beats=[
+  b("Hold on. This is the part that matters.", 'card', str=['HOLD ON.', 'THIS PART MATTERS.'], color='gold', bg='void'),
+  b("I've seen hype before.", 'face', w='HOST', set='street', expr='smirk', mood='night'),
+  b("I put money into some rubbish crypto coins early on.", 'scene', set='office', chart='down', cam='left', cast=[H(0.42, [[0, 'stand'], [0.8, 'think']], 'worried')]),
+  b("So I know what it looks like when the story is carrying the price.", 'card', str=['THE STORY IS', 'CARRYING THE PRICE'], color='red', bg='street', mood='night'),
+  b("I'm not saying OpenAI is that. It isn't.", 'card', str="I'M NOT SAYING OPENAI IS THAT", color='cream', bg='void'),
+  b("It makes real revenue and real products.", 'stat', val=35, pre='$', suf='B', label='EXPECTED REVENUE · 2026', color='good', src=FT, br='none'),
+  b("But there's one thing I watch every time.", 'face', w='HOST', set='bank', expr='thinking'),
+  b("When the banks stop lending, the question changes.", 'scene', set='bank', door=0.8, cam='left', cast=[BNK(0.62, 'stand', 'neutral', -1), H(0.3, 'stand', 'worried')]),
+  b("It stops being, is the tech good, and becomes, who's going to pay for this?", 'card', str='WHO PAYS FOR THIS?', sub='NOT: IS THE TECH GOOD?', color='gold', bg='street', mood='dusk'),
+ ]),
  dict(id='lenders', title='When the banks get picky', music=('dark', 0.45), beats=[
   b("So what are the banks actually doing?", 'scene', set='bank', door=0.3, cast=[BNK(0.34, [[0, 'stand'], [0.8, 'shrug']], 'neutral', 1), H(0.7, 'stand', 'thinking', -1)]),
   b("Let me be careful here, because some of the claims going around aren't accurate.", 'face', w='HOST', set='bank', expr='worried'),
@@ -142,5 +165,21 @@ SECTIONS = [
   b("It depends on the index and where the company lists.", 'card', str=['DEPENDS ON THE INDEX', 'AND WHERE IT LISTS'], color='cream', bg='void'),
   b("I'm not telling you that's good or bad.", 'face', w='HOST', set='office', expr='neutral'),
   b("I'm telling you to check.", 'card', str='CHECK WHAT YOU OWN', color='gold', bg='street', mood='dusk'),
+ ]),
+ dict(id='close', title='Where I land', music=('calm', 0.35), beats=[
+  b("So that's where I land.", 'face', w='HOST', set='office', expr='neutral'),
+  b("AI is extremely useful.", 'scene', set='office', chart='up', cam='right', cast=[H(0.45, [[0, 'stand'], [0.6, 'explain']], 'smile')]),
+  b("It's also oversold, and when it's oversold, real people get hurt.", 'card', str='OVERSOLD', sub='REAL PEOPLE GET HURT', color='red', bg='street', mood='night'),
+  b("And a lot of money is riding on it working out.", 'bars', head='A LOT IS RIDING ON IT', max=10, br='none',
+    rows=[dict(label='MONEY INVESTED', val=9, color='gold', text='', t=0.4), dict(label='PROVEN PROFITS', val=2, color='good', text='', t=1.2)], stamp=dict(str='ILLUSTRATION', color='gold', y=0.88, size=56, at=0.6)),
+  b("I won't give you a date for anything, and I won't tell you what to do with your money.", 'card', str=['NO DATES.', 'NO SELL ORDERS.'], color='cream', bg='void'),
+  b("I'm not qualified to, and nobody should do it off a YouTube video.", 'face', w='HOST', set='office', expr='smirk'),
+  b("But do your own research before you invest.", 'card', str='DO YOUR OWN RESEARCH', color='gold', bg='street', mood='dusk'),
+  b("Look at what your pension fund holds.", 'card', str='WHAT DOES YOUR PENSION HOLD?', color='blue', bg='bank'),
+  b("Check how much of your portfolio is big tech.", 'card', str='HOW MUCH IS BIG TECH?', color='blue', bg='void'),
+  b("Look at who's funding what.", 'flow', br='none',
+    nodes=[dict(l='FUNDERS', ic='money', c='good'), dict(l='COMPANIES', ic='tower', c='gold'), dict(l='YOUR MONEY', ic='person', c='blue')]),
+  b("If I got something wrong, tell me in the comments and I'll correct it.", 'face', w='HOST', set='office', expr='smile'),
+  b("I'll see you in the next one.", 'card', str=['NOT FINANCIAL ADVICE'], sub='FOR INFORMATION AND DISCUSSION ONLY · DO YOUR OWN RESEARCH', color='cream', bg='street', mood='night'),
  ]),
 ]

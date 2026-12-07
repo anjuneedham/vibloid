@@ -1,38 +1,56 @@
 [
  {
+  "id": "hook",
+  "title": "Hook",
+  "start": 0.0,
+  "end": 28.87
+ },
+ {
   "id": "money_gap",
   "title": "The money gap",
-  "start": 0.0,
-  "end": 71.39
+  "start": 28.87,
+  "end": 100.41
  },
  {
   "id": "raise",
   "title": "The raise and the haircut",
-  "start": 71.39,
-  "end": 130.1
+  "start": 100.41,
+  "end": 159.12
  },
  {
   "id": "target",
   "title": "The missed target",
-  "start": 130.1,
-  "end": 168.94
+  "start": 159.12,
+  "end": 197.96
+ },
+ {
+  "id": "midpoint",
+  "title": "Hold on",
+  "start": 197.96,
+  "end": 235.19
  },
  {
   "id": "lenders",
   "title": "When the banks get picky",
-  "start": 168.94,
-  "end": 257.4
+  "start": 235.19,
+  "end": 323.65
  },
  {
   "id": "compute",
   "title": "The compute bill",
-  "start": 257.4,
-  "end": 295.87
+  "start": 323.65,
+  "end": 362.12
  },
  {
   "id": "ipo",
   "title": "The IPO and your pension",
-  "start": 295.87,
-  "end": 350.896
+  "start": 362.12,
+  "end": 416.99
+ },
+ {
+  "id": "close",
+  "title": "Where I land",
+  "start": 416.99,
+  "end": 466.71
  }
 ]

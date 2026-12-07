@@ -1,17 +1,307 @@
 {
  "title": "OpenAI Spends More Than It Makes (animated sections)",
- "duration": 350.896,
+ "duration": 466.71,
  "shots": [
   {
    "id": "s001",
    "start": 0.0,
-   "end": 4.7,
-   "line": "Let's start with the numbers, because that's how my brain works.",
+   "end": 3.36,
+   "line": "OpenAI is spending way more than it makes.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "OPENAI SPENDS",
+     "MORE THAN IT MAKES"
+    ],
+    "color": "cream",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.36,
+   "end": 6.79,
+   "line": "It isn't even on the stock market yet.",
+   "scene": "scene",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "street",
+    "mood": "night",
+    "cam": "left",
+    "cast": [
+     {
+      "w": "EXTRA",
+      "x": 0.1,
+      "walk": [
+       0.1,
+       0.5
+      ]
+     },
+     {
+      "w": "INVESTOR",
+      "x": 0.72,
+      "pose": "stand",
+      "e": "thinking",
+      "f": -1
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.79,
+   "end": 13.02,
+   "line": "But if it lists, your pension or your index fund could end up holding it.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "nodes": [
+     {
+      "l": "YOU",
+      "ic": "person",
+      "c": "blue"
+     },
+     {
+      "l": "YOUR INDEX FUND",
+      "ic": "fund",
+      "c": "gold"
+     },
+     {
+      "l": "A NEW LISTING?",
+      "ic": "question",
+      "c": "red"
+     }
+    ],
+    "edges": [
+     {
+      "a": 0,
+      "b": 1,
+      "label": "HOLD",
+      "c": "blue"
+     },
+     {
+      "a": 1,
+      "b": 2,
+      "label": "COULD OWN",
+      "c": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s004",
+   "start": 13.02,
+   "end": 16.25,
+   "line": "So this is how I look at it.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "smirk"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 16.25,
+   "end": 19.02,
+   "line": "I've invested in crypto and stocks.",
    "scene": "scene",
    "set": "office",
    "bars": "wide",
    "in": {
     "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cam": "left",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.42,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.8,
+        "explain"
+       ]
+      ],
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 19.02,
+   "end": 21.17,
+   "line": "I use AI every day.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cam": "right",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.45,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.6,
+        "think"
+       ]
+      ],
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s007",
+   "start": 21.17,
+   "end": 26.62,
+   "line": "And I don't hold a single position in any company in this video.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "NO POSITIONS",
+    "sub": "IN ANY COMPANY IN THIS VIDEO",
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 26.62,
+   "end": 28.87,
+   "line": "Let's go.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "LET'S GO",
+    "color": "cream",
+    "bg": "street",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 28.87,
+   "end": 33.72,
+   "line": "Let's start with the numbers, because that's how my brain works.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
    },
    "sfx": [],
    "notes": "",
@@ -44,9 +334,9 @@
    }
   },
   {
-   "id": "s002",
-   "start": 4.7,
-   "end": 9.19,
+   "id": "s010",
+   "start": 33.72,
+   "end": 38.21,
    "line": "OpenAI expects about 35 billion dollars of revenue this year.",
    "scene": "stat",
    "set": null,
@@ -77,9 +367,9 @@
    }
   },
   {
-   "id": "s003",
-   "start": 9.19,
-   "end": 13.73,
+   "id": "s011",
+   "start": 38.21,
+   "end": 42.75,
    "line": "That's a real business. Man, that's a lot of money.",
    "scene": "face",
    "set": "office",
@@ -102,9 +392,9 @@
    }
   },
   {
-   "id": "s004",
-   "start": 13.73,
-   "end": 17.42,
+   "id": "s012",
+   "start": 42.75,
+   "end": 46.44,
    "line": "But the same reporting says it expects to burn around 45 billion dollars in cash this year.",
    "scene": "bars",
    "set": null,
@@ -142,9 +432,9 @@
    }
   },
   {
-   "id": "s005",
-   "start": 17.42,
-   "end": 20.92,
+   "id": "s013",
+   "start": 46.44,
+   "end": 49.94,
    "line": "But the same reporting says it expects to burn around 45 billion dollars in cash this year.",
    "scene": "face",
    "set": "office",
@@ -166,9 +456,9 @@
    }
   },
   {
-   "id": "s006",
-   "start": 20.92,
-   "end": 26.69,
+   "id": "s014",
+   "start": 49.94,
+   "end": 55.71,
    "line": "So it spends more than it earns, and it plans to keep doing that.",
    "scene": "flow",
    "set": null,
@@ -214,9 +504,9 @@
    }
   },
   {
-   "id": "s007",
-   "start": 26.69,
-   "end": 30.07,
+   "id": "s015",
+   "start": 55.71,
+   "end": 59.09,
    "line": "Now, look. Losing money isn't a crime.",
    "scene": "face",
    "set": "street",
@@ -240,9 +530,9 @@
    }
   },
   {
-   "id": "s008",
-   "start": 30.07,
-   "end": 33.26,
+   "id": "s016",
+   "start": 59.09,
+   "end": 62.28,
    "line": "Lots of great companies lose money early.",
    "scene": "scene",
    "set": "street",
@@ -289,9 +579,9 @@
    }
   },
   {
-   "id": "s009",
-   "start": 33.26,
-   "end": 38.19,
+   "id": "s017",
+   "start": 62.28,
+   "end": 67.21,
    "line": "Well, if you think about it, that's the whole venture-capital model.",
    "scene": "flow",
    "set": null,
@@ -328,9 +618,9 @@
    }
   },
   {
-   "id": "s010",
-   "start": 38.19,
-   "end": 40.48,
+   "id": "s018",
+   "start": 67.21,
+   "end": 69.5,
    "line": "Here's how I'd explain it.",
    "scene": "scene",
    "set": "office",
@@ -370,9 +660,9 @@
    }
   },
   {
-   "id": "s011",
-   "start": 40.48,
-   "end": 47.75,
+   "id": "s019",
+   "start": 69.5,
+   "end": 76.77,
    "line": "Imagine a YouTube channel where every million views costs more to produce than it earns in RPM.",
    "scene": "bars",
    "set": null,
@@ -421,9 +711,9 @@
    }
   },
   {
-   "id": "s012",
-   "start": 47.75,
-   "end": 52.2,
+   "id": "s020",
+   "start": 76.77,
+   "end": 81.22,
    "line": "That channel only survives if someone keeps wiring it cash.",
    "scene": "flow",
    "set": null,
@@ -471,9 +761,9 @@
    }
   },
   {
-   "id": "s013",
-   "start": 52.2,
-   "end": 57.1,
+   "id": "s021",
+   "start": 81.22,
+   "end": 86.12,
    "line": "And the question is: how long will they keep doing it?",
    "scene": "face",
    "set": "office",
@@ -496,9 +786,9 @@
    }
   },
   {
-   "id": "s014",
-   "start": 57.1,
-   "end": 61.37,
+   "id": "s022",
+   "start": 86.12,
+   "end": 90.39,
    "line": "So that's the real question, not is the tech good?",
    "scene": "card",
    "set": "street",
@@ -531,9 +821,9 @@
    }
   },
   {
-   "id": "s015",
-   "start": 61.37,
-   "end": 64.95,
+   "id": "s023",
+   "start": 90.39,
+   "end": 93.97,
    "line": "The tech is good. I use it daily.",
    "scene": "scene",
    "set": "office",
@@ -573,9 +863,9 @@
    }
   },
   {
-   "id": "s016",
-   "start": 64.95,
-   "end": 71.39,
+   "id": "s024",
+   "start": 93.97,
+   "end": 100.41,
    "line": "The question is: who pays for the gap, and for how long?",
    "scene": "card",
    "set": "street",
@@ -605,9 +895,9 @@
    }
   },
   {
-   "id": "s017",
-   "start": 71.39,
-   "end": 79.03,
+   "id": "s025",
+   "start": 100.41,
+   "end": 108.05,
    "line": "OpenAI closed a huge round earlier this year: 122 billion dollars at an 852 billion dollar valuation.",
    "scene": "stat2",
    "set": null,
@@ -651,9 +941,9 @@
    }
   },
   {
-   "id": "s018",
-   "start": 79.03,
-   "end": 85.88,
+   "id": "s026",
+   "start": 108.05,
+   "end": 114.9,
    "line": "Now it's reportedly trying to raise up to 20 billion at a 1.25 trillion dollar valuation.",
    "scene": "stat2",
    "set": null,
@@ -691,9 +981,9 @@
    }
   },
   {
-   "id": "s019",
-   "start": 85.88,
-   "end": 90.11,
+   "id": "s027",
+   "start": 114.9,
+   "end": 119.13,
    "line": "That sounds bigger, but the earlier plan was reportedly 30 billion at a valuation of at least 1.4 trillion.",
    "scene": "bars",
    "set": null,
@@ -727,9 +1017,9 @@
    }
   },
   {
-   "id": "s020",
-   "start": 90.11,
-   "end": 93.99,
+   "id": "s028",
+   "start": 119.13,
+   "end": 123.01,
    "line": "That sounds bigger, but the earlier plan was reportedly 30 billion at a valuation of at least 1.4 trillion.",
    "scene": "face",
    "set": "bank",
@@ -751,9 +1041,9 @@
    }
   },
   {
-   "id": "s021",
-   "start": 93.99,
-   "end": 96.2,
+   "id": "s029",
+   "start": 123.01,
+   "end": 125.22,
    "line": "So the target got cut.",
    "scene": "bars",
    "set": null,
@@ -804,9 +1094,9 @@
    }
   },
   {
-   "id": "s022",
-   "start": 96.2,
-   "end": 104.25,
+   "id": "s030",
+   "start": 125.22,
+   "end": 133.27,
    "line": "The same reporting quotes one adviser who said not one of their wealthy clients wanted in on this round.",
    "scene": "scene",
    "set": "bank",
@@ -872,9 +1162,9 @@
    }
   },
   {
-   "id": "s023",
-   "start": 104.25,
-   "end": 107.71,
+   "id": "s031",
+   "start": 133.27,
+   "end": 136.73,
    "line": "One adviser. That's an anecdote, not data.",
    "scene": "card",
    "set": "void",
@@ -898,9 +1188,9 @@
    }
   },
   {
-   "id": "s024",
-   "start": 107.71,
-   "end": 111.1,
+   "id": "s032",
+   "start": 136.73,
+   "end": 140.12,
    "line": "But it's the kind of thing I notice.",
    "scene": "face",
    "set": "office",
@@ -922,9 +1212,9 @@
    }
   },
   {
-   "id": "s025",
-   "start": 111.1,
-   "end": 113.81,
+   "id": "s033",
+   "start": 140.12,
+   "end": 142.83,
    "line": "Why would anyone invest in this?",
    "scene": "face",
    "set": "street",
@@ -947,9 +1237,9 @@
    }
   },
   {
-   "id": "s026",
-   "start": 113.81,
-   "end": 116.66,
+   "id": "s034",
+   "start": 142.83,
+   "end": 145.68,
    "line": "Honestly, plenty of people still would.",
    "scene": "scene",
    "set": "street",
@@ -1004,9 +1294,9 @@
    }
   },
   {
-   "id": "s027",
-   "start": 116.66,
-   "end": 118.21,
+   "id": "s035",
+   "start": 145.68,
+   "end": 147.23,
    "line": "Revenue is growing.",
    "scene": "scene",
    "set": "office",
@@ -1036,9 +1326,9 @@
    }
   },
   {
-   "id": "s028",
-   "start": 118.21,
-   "end": 123.14,
+   "id": "s036",
+   "start": 147.23,
+   "end": 152.16,
    "line": "OpenAI tells investors it expects about 105 billion dollars in 2027.",
    "scene": "bars",
    "set": null,
@@ -1075,9 +1365,9 @@
    }
   },
   {
-   "id": "s029",
-   "start": 123.14,
-   "end": 125.05,
+   "id": "s037",
+   "start": 152.16,
+   "end": 154.07,
    "line": "But that's a forecast.",
    "scene": "card",
    "set": "void",
@@ -1102,9 +1392,9 @@
    }
   },
   {
-   "id": "s030",
-   "start": 125.05,
-   "end": 130.1,
+   "id": "s038",
+   "start": 154.07,
+   "end": 159.12,
    "line": "And a forecast is a story the company tells.",
    "scene": "face",
    "set": "street",
@@ -1127,9 +1417,9 @@
    }
   },
   {
-   "id": "s031",
-   "start": 130.1,
-   "end": 132.39,
+   "id": "s039",
+   "start": 159.12,
+   "end": 161.41,
    "line": "Here's one that stood out.",
    "scene": "scene",
    "set": "office",
@@ -1169,9 +1459,9 @@
    }
   },
   {
-   "id": "s032",
-   "start": 132.39,
-   "end": 138.13,
+   "id": "s040",
+   "start": 161.41,
+   "end": 167.15,
    "line": "Bloomberg reported OpenAI ended November at about 50 billion dollars in annualized revenue,",
    "scene": "stat",
    "set": null,
@@ -1202,9 +1492,9 @@
    }
   },
   {
-   "id": "s033",
-   "start": 138.13,
-   "end": 143.04,
+   "id": "s041",
+   "start": 167.15,
+   "end": 172.06,
    "line": "roughly 20 percent below an internal target for the fourth quarter.",
    "scene": "gauge",
    "set": null,
@@ -1227,9 +1517,9 @@
    }
   },
   {
-   "id": "s034",
-   "start": 143.04,
-   "end": 147.42,
+   "id": "s042",
+   "start": 172.06,
+   "end": 176.44,
    "line": "Annualized means: take a recent month, multiply by twelve.",
    "scene": "formula",
    "set": null,
@@ -1265,9 +1555,9 @@
    }
   },
   {
-   "id": "s035",
-   "start": 147.42,
-   "end": 151.17,
+   "id": "s043",
+   "start": 176.44,
+   "end": 180.19,
    "line": "It's a run rate, not money in the bank.",
    "scene": "card",
    "set": "void",
@@ -1294,9 +1584,9 @@
    }
   },
   {
-   "id": "s036",
-   "start": 151.17,
-   "end": 153.12,
+   "id": "s044",
+   "start": 180.19,
+   "end": 182.14,
    "line": "Careful with those, bro.",
    "scene": "face",
    "set": "office",
@@ -1318,9 +1608,9 @@
    }
   },
   {
-   "id": "s037",
-   "start": 153.12,
-   "end": 159.09,
+   "id": "s045",
+   "start": 182.14,
+   "end": 188.11,
    "line": "So even on the company's own measure, it reportedly fell short of the plan.",
    "scene": "scene",
    "set": "office",
@@ -1363,9 +1653,9 @@
    }
   },
   {
-   "id": "s038",
-   "start": 159.09,
-   "end": 161.74,
+   "id": "s046",
+   "start": 188.11,
+   "end": 190.76,
    "line": "Man, I don't know about that.",
    "scene": "face",
    "set": "street",
@@ -1388,9 +1678,9 @@
    }
   },
   {
-   "id": "s039",
-   "start": 161.74,
-   "end": 168.94,
+   "id": "s047",
+   "start": 190.76,
+   "end": 197.96,
    "line": "And remember: the people lending and investing priced things based on the plan.",
    "scene": "flow",
    "set": null,
@@ -1422,9 +1712,291 @@
    }
   },
   {
-   "id": "s040",
-   "start": 168.94,
-   "end": 172.05,
+   "id": "s048",
+   "start": 197.96,
+   "end": 201.66,
+   "line": "Hold on. This is the part that matters.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "HOLD ON.",
+     "THIS PART MATTERS."
+    ],
+    "color": "gold",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s049",
+   "start": 201.66,
+   "end": 203.57,
+   "line": "I've seen hype before.",
+   "scene": "face",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "street",
+    "expr": "smirk",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s050",
+   "start": 203.57,
+   "end": 207.88,
+   "line": "I put money into some rubbish crypto coins early on.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "down",
+    "cam": "left",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.42,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.8,
+        "think"
+       ]
+      ],
+      "e": "worried",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s051",
+   "start": 207.88,
+   "end": 213.67,
+   "line": "So I know what it looks like when the story is carrying the price.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "THE STORY IS",
+     "CARRYING THE PRICE"
+    ],
+    "color": "red",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s052",
+   "start": 213.67,
+   "end": 217.39,
+   "line": "I'm not saying OpenAI is that. It isn't.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "I'M NOT SAYING OPENAI IS THAT",
+    "color": "cream",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s053",
+   "start": 217.39,
+   "end": 220.56,
+   "line": "It makes real revenue and real products.",
+   "scene": "stat",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "stat",
+    "val": 35,
+    "pre": "$",
+    "suf": "B",
+    "label": "EXPECTED REVENUE · 2026",
+    "color": "good",
+    "src": "Source: FT, via CoinDesk (1 Dec 2026)"
+   }
+  },
+  {
+   "id": "s054",
+   "start": 220.56,
+   "end": 224.05,
+   "line": "But there's one thing I watch every time.",
+   "scene": "face",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "bank",
+    "expr": "thinking"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s055",
+   "start": 224.05,
+   "end": 227.72,
+   "line": "When the banks stop lending, the question changes.",
+   "scene": "scene",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "bank",
+    "door": 0.8,
+    "cam": "left",
+    "cast": [
+     {
+      "w": "BANKER",
+      "x": 0.62,
+      "pose": "stand",
+      "e": "neutral",
+      "f": -1
+     },
+     {
+      "w": "HOST",
+      "x": 0.3,
+      "pose": "stand",
+      "e": "worried",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s056",
+   "start": 227.72,
+   "end": 235.19,
+   "line": "It stops being, is the tech good, and becomes, who's going to pay for this?",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "WHO PAYS FOR THIS?",
+    "sub": "NOT: IS THE TECH GOOD?",
+    "color": "gold",
+    "bg": "street",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s057",
+   "start": 235.19,
+   "end": 238.3,
    "line": "So what are the banks actually doing?",
    "scene": "scene",
    "set": "bank",
@@ -1471,9 +2043,9 @@
    }
   },
   {
-   "id": "s041",
-   "start": 172.05,
-   "end": 178.12,
+   "id": "s058",
+   "start": 238.3,
+   "end": 244.37,
    "line": "Let me be careful here, because some of the claims going around aren't accurate.",
    "scene": "face",
    "set": "bank",
@@ -1495,9 +2067,9 @@
    }
   },
   {
-   "id": "s042",
-   "start": 178.12,
-   "end": 179.17,
+   "id": "s059",
+   "start": 244.37,
+   "end": 245.42,
    "line": "Fact one.",
    "scene": "card",
    "set": "bank",
@@ -1525,9 +2097,9 @@
    }
   },
   {
-   "id": "s043",
-   "start": 179.17,
-   "end": 185.46,
+   "id": "s060",
+   "start": 245.42,
+   "end": 251.71,
    "line": "SoftBank, one of OpenAI's big backers, reportedly tried to borrow against its OpenAI stake.",
    "scene": "flow",
    "set": null,
@@ -1574,9 +2146,9 @@
    }
   },
   {
-   "id": "s044",
-   "start": 185.46,
-   "end": 194.45,
+   "id": "s061",
+   "start": 251.71,
+   "end": 260.7,
    "line": "Bloomberg reported that loan was cut from 10 billion to as little as 6 billion because creditors balked at the valuation.",
    "scene": "bars",
    "set": null,
@@ -1618,9 +2190,9 @@
    }
   },
   {
-   "id": "s045",
-   "start": 194.45,
-   "end": 199.28,
+   "id": "s062",
+   "start": 260.7,
+   "end": 265.53,
    "line": "Later reporting said talks to raise at least 6 billion stalled.",
    "scene": "reports",
    "set": null,
@@ -1658,9 +2230,9 @@
    }
   },
   {
-   "id": "s046",
-   "start": 199.28,
-   "end": 200.33,
+   "id": "s063",
+   "start": 265.53,
+   "end": 266.58,
    "line": "Fact two.",
    "scene": "card",
    "set": "bank",
@@ -1688,9 +2260,9 @@
    }
   },
   {
-   "id": "s047",
-   "start": 200.33,
-   "end": 204.82,
+   "id": "s064",
+   "start": 266.58,
+   "end": 271.07,
    "line": "The Information reported OpenAI couldn't close about 18 billion dollars of financing tied to its Broadcom custom chip partnership.",
    "scene": "flow",
    "set": null,
@@ -1727,9 +2299,9 @@
    }
   },
   {
-   "id": "s048",
-   "start": 204.82,
-   "end": 208.9,
+   "id": "s065",
+   "start": 271.07,
+   "end": 275.15,
    "line": "The Information reported OpenAI couldn't close about 18 billion dollars of financing tied to its Broadcom custom chip partnership.",
    "scene": "face",
    "set": "bank",
@@ -1751,9 +2323,9 @@
    }
   },
   {
-   "id": "s049",
-   "start": 208.9,
-   "end": 213.27,
+   "id": "s066",
+   "start": 275.15,
+   "end": 279.52,
    "line": "And a correction, because you might have seen this one.",
    "scene": "card",
    "set": "street",
@@ -1782,9 +2354,9 @@
    }
   },
   {
-   "id": "s050",
-   "start": 213.27,
-   "end": 218.24,
+   "id": "s067",
+   "start": 279.52,
+   "end": 284.49,
    "line": "Bloomberg reported a stalled 3.1 billion dollar loan for Nvidia chips.",
    "scene": "stat",
    "set": null,
@@ -1816,9 +2388,9 @@
    }
   },
   {
-   "id": "s051",
-   "start": 218.24,
-   "end": 222.61,
+   "id": "s068",
+   "start": 284.49,
+   "end": 288.86,
    "line": "That deal is for a company in Indonesia called Zankore.",
    "scene": "flow",
    "set": null,
@@ -1855,9 +2427,9 @@
    }
   },
   {
-   "id": "s052",
-   "start": 222.61,
-   "end": 224.54,
+   "id": "s069",
+   "start": 288.86,
+   "end": 290.79,
    "line": "It's not OpenAI's loan.",
    "scene": "card",
    "set": "street",
@@ -1889,9 +2461,9 @@
    }
   },
   {
-   "id": "s053",
-   "start": 224.54,
-   "end": 232.93,
+   "id": "s070",
+   "start": 290.79,
+   "end": 299.18,
    "line": "I'm saying that because it's easy to blur those together, and I don't want to put words in anyone's mouth.",
    "scene": "face",
    "set": "bank",
@@ -1914,9 +2486,9 @@
    }
   },
   {
-   "id": "s054",
-   "start": 232.93,
-   "end": 235.18,
+   "id": "s071",
+   "start": 299.18,
+   "end": 301.43,
    "line": "But look at the pattern.",
    "scene": "scene",
    "set": "bank",
@@ -1956,9 +2528,9 @@
    }
   },
   {
-   "id": "s055",
-   "start": 235.18,
-   "end": 240.37,
+   "id": "s072",
+   "start": 301.43,
+   "end": 306.62,
    "line": "Lenders seem pickier about AI financing than they were a year ago.",
    "scene": "reports",
    "set": null,
@@ -1991,9 +2563,9 @@
    }
   },
   {
-   "id": "s056",
-   "start": 240.37,
-   "end": 243.08,
+   "id": "s073",
+   "start": 306.62,
+   "end": 309.33,
    "line": "That's a pattern, not a verdict.",
    "scene": "card",
    "set": "void",
@@ -2020,9 +2592,9 @@
    }
   },
   {
-   "id": "s057",
-   "start": 243.08,
-   "end": 248.14,
+   "id": "s074",
+   "start": 309.33,
+   "end": 314.39,
    "line": "Also: some of this comes from people familiar with the matter.",
    "scene": "card",
    "set": "void",
@@ -2047,9 +2619,9 @@
    }
   },
   {
-   "id": "s058",
-   "start": 248.14,
-   "end": 251.35,
+   "id": "s075",
+   "start": 314.39,
+   "end": 317.6,
    "line": "So these are reports, not confirmed facts.",
    "scene": "card",
    "set": "void",
@@ -2076,9 +2648,9 @@
    }
   },
   {
-   "id": "s059",
-   "start": 251.35,
-   "end": 257.4,
+   "id": "s076",
+   "start": 317.6,
+   "end": 323.65,
    "line": "I'm telling you what's been reported, and where it was reported.",
    "scene": "scene",
    "set": "office",
@@ -2108,9 +2680,9 @@
    }
   },
   {
-   "id": "s060",
-   "start": 257.4,
-   "end": 260.07,
+   "id": "s077",
+   "start": 323.65,
+   "end": 326.32,
    "line": "Now the biggest number of all.",
    "scene": "scene",
    "set": "street",
@@ -2142,9 +2714,9 @@
    }
   },
   {
-   "id": "s061",
-   "start": 260.07,
-   "end": 265.28,
+   "id": "s078",
+   "start": 326.32,
+   "end": 331.53,
    "line": "OpenAI originally talked about around 1.4 trillion dollars of compute commitments.",
    "scene": "receipt",
    "set": null,
@@ -2169,9 +2741,9 @@
    }
   },
   {
-   "id": "s062",
-   "start": 265.28,
-   "end": 271.65,
+   "id": "s079",
+   "start": 331.53,
+   "end": 337.9,
    "line": "Reportedly, it's now telling investors it's targeting about 600 billion in total compute spend.",
    "scene": "receipt",
    "set": null,
@@ -2210,9 +2782,9 @@
    }
   },
   {
-   "id": "s063",
-   "start": 271.65,
-   "end": 273.46,
+   "id": "s080",
+   "start": 337.9,
+   "end": 339.71,
    "line": "That's a big cut.",
    "scene": "card",
    "set": "void",
@@ -2236,9 +2808,9 @@
    }
   },
   {
-   "id": "s064",
-   "start": 273.46,
-   "end": 277.56,
+   "id": "s081",
+   "start": 339.71,
+   "end": 343.81,
    "line": "Is it good news or bad news? Both, honestly.",
    "scene": "face",
    "set": "bank",
@@ -2261,9 +2833,9 @@
    }
   },
   {
-   "id": "s065",
-   "start": 277.56,
-   "end": 279.03,
+   "id": "s082",
+   "start": 343.81,
+   "end": 345.28,
    "line": "It's less risk.",
    "scene": "card",
    "set": "void",
@@ -2287,9 +2859,9 @@
    }
   },
   {
-   "id": "s066",
-   "start": 279.03,
-   "end": 283.7,
+   "id": "s083",
+   "start": 345.28,
+   "end": 349.95,
    "line": "It's also an admission that the first plan was too big.",
    "scene": "card",
    "set": "void",
@@ -2316,9 +2888,9 @@
    }
   },
   {
-   "id": "s067",
-   "start": 283.7,
-   "end": 286.93,
+   "id": "s084",
+   "start": 349.95,
+   "end": 353.18,
    "line": "So this is how I look at it.",
    "scene": "face",
    "set": "street",
@@ -2341,9 +2913,9 @@
    }
   },
   {
-   "id": "s068",
-   "start": 286.93,
-   "end": 292.04,
+   "id": "s085",
+   "start": 353.18,
+   "end": 358.29,
    "line": "When a company walks back a number that size, you don't panic.",
    "scene": "scene",
    "set": "office",
@@ -2373,9 +2945,9 @@
    }
   },
   {
-   "id": "s069",
-   "start": 292.04,
-   "end": 295.87,
+   "id": "s086",
+   "start": 358.29,
+   "end": 362.12,
    "line": "But you do ask what changed.",
    "scene": "card",
    "set": "street",
@@ -2404,9 +2976,9 @@
    }
   },
   {
-   "id": "s070",
-   "start": 295.87,
-   "end": 300.3,
+   "id": "s087",
+   "start": 362.12,
+   "end": 366.55,
    "line": "Now why should a 35-year-old with a decent portfolio care?",
    "scene": "scene",
    "set": "office",
@@ -2446,9 +3018,9 @@
    }
   },
   {
-   "id": "s071",
-   "start": 300.3,
-   "end": 301.87,
+   "id": "s088",
+   "start": 366.55,
+   "end": 368.12,
    "line": "OpenAI isn't listed.",
    "scene": "card",
    "set": "void",
@@ -2472,9 +3044,9 @@
    }
   },
   {
-   "id": "s072",
-   "start": 301.87,
-   "end": 306.96,
+   "id": "s089",
+   "start": 368.12,
+   "end": 373.21,
    "line": "Reportedly, an IPO has been pushed to the first half of 2027.",
    "scene": "card",
    "set": "void",
@@ -2500,9 +3072,9 @@
    }
   },
   {
-   "id": "s073",
-   "start": 306.96,
-   "end": 310.33,
+   "id": "s090",
+   "start": 373.21,
+   "end": 376.58,
    "line": "But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.",
    "scene": "conv",
    "set": null,
@@ -2521,9 +3093,9 @@
    }
   },
   {
-   "id": "s074",
-   "start": 310.33,
-   "end": 313.93,
+   "id": "s091",
+   "start": 376.58,
+   "end": 380.18,
    "line": "But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.",
    "scene": "card",
    "set": "void",
@@ -2548,9 +3120,9 @@
    }
   },
   {
-   "id": "s075",
-   "start": 313.93,
-   "end": 318.38,
+   "id": "s092",
+   "start": 380.18,
+   "end": 384.63,
    "line": "Nasdaq has a fast-entry rule for the very largest listings.",
    "scene": "card",
    "set": "void",
@@ -2576,9 +3148,9 @@
    }
   },
   {
-   "id": "s076",
-   "start": 318.38,
-   "end": 322.05,
+   "id": "s093",
+   "start": 384.63,
+   "end": 388.3,
    "line": "CRSP's rules would add some mega-IPOs within days.",
    "scene": "card",
    "set": "void",
@@ -2604,9 +3176,9 @@
    }
   },
   {
-   "id": "s077",
-   "start": 322.05,
-   "end": 324.94,
+   "id": "s094",
+   "start": 388.3,
+   "end": 391.19,
    "line": "Providers also limit the starting weight.",
    "scene": "conv",
    "set": null,
@@ -2624,9 +3196,9 @@
    }
   },
   {
-   "id": "s078",
-   "start": 324.94,
-   "end": 329.25,
+   "id": "s095",
+   "start": 391.19,
+   "end": 395.5,
    "line": "So here's my inference, and I'm flagging it as mine:",
    "scene": "card",
    "set": "bank",
@@ -2655,9 +3227,9 @@
    }
   },
   {
-   "id": "s079",
-   "start": 329.25,
-   "end": 338.28,
+   "id": "s096",
+   "start": 395.5,
+   "end": 404.53,
    "line": "if you hold broad index funds, which a lot of retirement accounts do, you could end up owning a slice of it.",
    "scene": "flow",
    "set": null,
@@ -2703,9 +3275,9 @@
    }
   },
   {
-   "id": "s080",
-   "start": 338.28,
-   "end": 339.51,
+   "id": "s097",
+   "start": 404.53,
+   "end": 405.76,
    "line": "Not automatically.",
    "scene": "card",
    "set": "void",
@@ -2729,9 +3301,9 @@
    }
   },
   {
-   "id": "s081",
-   "start": 339.51,
-   "end": 343.82,
+   "id": "s098",
+   "start": 405.76,
+   "end": 410.07,
    "line": "It depends on the index and where the company lists.",
    "scene": "card",
    "set": "void",
@@ -2758,9 +3330,9 @@
    }
   },
   {
-   "id": "s082",
-   "start": 343.82,
-   "end": 347.27,
+   "id": "s099",
+   "start": 410.07,
+   "end": 413.52,
    "line": "I'm not telling you that's good or bad.",
    "scene": "face",
    "set": "office",
@@ -2782,9 +3354,9 @@
    }
   },
   {
-   "id": "s083",
-   "start": 347.27,
-   "end": 350.896,
+   "id": "s100",
+   "start": 413.52,
+   "end": 416.99,
    "line": "I'm telling you to check.",
    "scene": "card",
    "set": "street",
@@ -2811,44 +3383,441 @@
     "name": "city",
     "gain": -28
    }
+  },
+  {
+   "id": "s101",
+   "start": 416.99,
+   "end": 419.22,
+   "line": "So that's where I land.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "neutral"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s102",
+   "start": 419.22,
+   "end": 421.15,
+   "line": "AI is extremely useful.",
+   "scene": "scene",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "scene",
+    "set": "office",
+    "chart": "up",
+    "cam": "right",
+    "cast": [
+     {
+      "w": "HOST",
+      "x": 0.45,
+      "pose": [
+       [
+        0,
+        "stand"
+       ],
+       [
+        0.6,
+        "explain"
+       ]
+      ],
+      "e": "smile",
+      "f": 1
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s103",
+   "start": 421.15,
+   "end": 426.02,
+   "line": "It's also oversold, and when it's oversold, real people get hurt.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "OVERSOLD",
+    "sub": "REAL PEOPLE GET HURT",
+    "color": "red",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s104",
+   "start": 426.02,
+   "end": 430.53,
+   "line": "And a lot of money is riding on it working out.",
+   "scene": "bars",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "bars",
+    "head": "A LOT IS RIDING ON IT",
+    "max": 10,
+    "rows": [
+     {
+      "label": "MONEY INVESTED",
+      "val": 9,
+      "color": "gold",
+      "text": "",
+      "t": 0.4
+     },
+     {
+      "label": "PROVEN PROFITS",
+      "val": 2,
+      "color": "good",
+      "text": "",
+      "t": 1.2
+     }
+    ],
+    "stamp": {
+     "str": "ILLUSTRATION",
+     "color": "gold",
+     "y": 0.88,
+     "size": 56,
+     "at": 0.6
+    }
+   }
+  },
+  {
+   "id": "s105",
+   "start": 430.53,
+   "end": 438.22,
+   "line": "I won't give you a date for anything, and I won't tell you what to do with your money.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "NO DATES.",
+     "NO SELL ORDERS."
+    ],
+    "color": "cream",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s106",
+   "start": 438.22,
+   "end": 443.71,
+   "line": "I'm not qualified to, and nobody should do it off a YouTube video.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "smirk"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s107",
+   "start": 443.71,
+   "end": 447.24,
+   "line": "But do your own research before you invest.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "DO YOUR OWN RESEARCH",
+    "color": "gold",
+    "bg": "street",
+    "mood": "dusk"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s108",
+   "start": 447.24,
+   "end": 450.35,
+   "line": "Look at what your pension fund holds.",
+   "scene": "card",
+   "set": "bank",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "WHAT DOES YOUR PENSION HOLD?",
+    "color": "blue",
+    "bg": "bank"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s109",
+   "start": 450.35,
+   "end": 454.22,
+   "line": "Check how much of your portfolio is big tech.",
+   "scene": "card",
+   "set": "void",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": "HOW MUCH IS BIG TECH?",
+    "color": "blue",
+    "bg": "void"
+   }
+  },
+  {
+   "id": "s110",
+   "start": 454.22,
+   "end": 456.53,
+   "line": "Look at who's funding what.",
+   "scene": "flow",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "flow",
+    "nodes": [
+     {
+      "l": "FUNDERS",
+      "ic": "money",
+      "c": "good"
+     },
+     {
+      "l": "COMPANIES",
+      "ic": "tower",
+      "c": "gold"
+     },
+     {
+      "l": "YOUR MONEY",
+      "ic": "person",
+      "c": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s111",
+   "start": 456.53,
+   "end": 462.4,
+   "line": "If I got something wrong, tell me in the comments and I'll correct it.",
+   "scene": "face",
+   "set": "office",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "k": "face",
+    "w": "HOST",
+    "set": "office",
+    "expr": "smile"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s112",
+   "start": 462.4,
+   "end": 466.71,
+   "line": "I'll see you in the next one.",
+   "scene": "card",
+   "set": "street",
+   "bars": "wide",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": "",
+   "params": {
+    "k": "card",
+    "str": [
+     "NOT FINANCIAL ADVICE"
+    ],
+    "sub": "FOR INFORMATION AND DISCUSSION ONLY · DO YOUR OWN RESEARCH",
+    "color": "cream",
+    "bg": "street",
+    "mood": "night"
+   },
+   "amb": {
+    "name": "city",
+    "gain": -28
+   }
   }
  ],
  "music": [
   {
    "start": 0.0,
-   "end": 71.39,
+   "end": 28.87,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 28.87,
+   "end": 100.41,
    "mood": "mystery",
    "intensity": 0.35
   },
   {
-   "start": 71.39,
-   "end": 130.1,
+   "start": 100.41,
+   "end": 159.12,
    "mood": "calm",
    "intensity": 0.35
   },
   {
-   "start": 130.1,
-   "end": 168.94,
+   "start": 159.12,
+   "end": 197.96,
    "mood": "tension",
    "intensity": 0.4
   },
   {
-   "start": 168.94,
-   "end": 257.4,
+   "start": 197.96,
+   "end": 235.19,
+   "mood": "tension",
+   "intensity": 0.35
+  },
+  {
+   "start": 235.19,
+   "end": 323.65,
    "mood": "dark",
    "intensity": 0.45
   },
   {
-   "start": 257.4,
-   "end": 295.87,
+   "start": 323.65,
+   "end": 362.12,
    "mood": "mystery",
    "intensity": 0.35
   },
   {
-   "start": 295.87,
-   "end": 350.896,
+   "start": 362.12,
+   "end": 416.99,
    "mood": "calm",
    "intensity": 0.4
+  },
+  {
+   "start": 416.99,
+   "end": 466.71,
+   "mood": "calm",
+   "intensity": 0.35
   }
  ]
 }
