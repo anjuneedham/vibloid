@@ -2,3 +2,4 @@ node_modules/
 projects/*/build/
 projects/*/out/
 __pycache__/
+projects/*/input/*.wav

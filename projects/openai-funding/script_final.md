@@ -18,7 +18,7 @@ Hard rules for this video
 
 ---
 
-## 1. ON CAMERA: HOOK (0:00 to 0:29)
+## 1. ON CAMERA: HOOK (0:00 to 0:25)
 
 [VISUAL: lower-third "Your name, trader and entrepreneur". Quote card: "OpenAI is spending more than it makes."]
 
@@ -28,7 +28,7 @@ I've invested in crypto and stocks. I use AI every day. And I don't hold a singl
 
 ---
 
-## 2. THE MONEY GAP (0:29 to 1:40) [VO]
+## 2. THE MONEY GAP (0:25 to 1:35) [VO]
 
 [VISUAL: stick figure at a desk, a bucket labelled "revenue" with a bigger bucket labelled "spending" beside it]
 
@@ -50,7 +50,7 @@ So that's the real question, not 'is the tech good?' The tech is good. I use it 
 
 ---
 
-## 3. HOW MUCH THEY'VE RAISED, AND THE HAIRCUT (1:40 to 2:39) [VO]
+## 3. HOW MUCH THEY'VE RAISED, AND THE HAIRCUT (1:35 to 2:43) [VO]
 
 [VISUAL: money pouring into a funnel, then a smaller funnel]
 
@@ -66,7 +66,7 @@ Why would anyone invest in this? Honestly, plenty of people still would. Revenue
 
 ---
 
-## 4. THE MISSED TARGET (2:39 to 3:18) [VO]
+## 4. THE MISSED TARGET (2:43 to 3:23) [VO]
 
 [VISUAL: a speedometer with a target line]
 
@@ -80,7 +80,7 @@ And remember: the people lending and investing priced things based on the plan."
 
 ---
 
-## 5. ON CAMERA: MIDPOINT (3:18 to 3:55)
+## 5. ON CAMERA: MIDPOINT (3:23 to 3:55)
 
 [VISUAL: chapter title "When the banks get picky". Keep the quote card off screen.]
 
@@ -92,7 +92,7 @@ I'm not saying OpenAI is that. It isn't. It makes real revenue and real products
 
 ---
 
-## 6. THE LENDERS (3:55 to 5:24) [VO]
+## 6. THE LENDERS (3:55 to 5:25) [VO]
 
 [VISUAL: a bank vault door half closed. Do NOT show OpenAI branding on loans it isn't part of.]
 
@@ -112,7 +112,7 @@ Also: some of this comes from 'people familiar with the matter'. So these are re
 
 ---
 
-## 7. THE COMPUTE BILL (5:24 to 6:02) [VO]
+## 7. THE COMPUTE BILL (5:25 to 6:01) [VO]
 
 [VISUAL: a huge receipt unrolling, then shrinking]
 
@@ -124,7 +124,7 @@ So this is how I look at it. When a company walks back a number that size, you d
 
 ---
 
-## 8. THE IPO AND YOUR PENSION (6:02 to 6:57) [VO]
+## 8. THE IPO AND YOUR PENSION (6:01 to 7:04) [VO]
 
 [VISUAL: a conveyor belt of index funds, a new logo dropping onto it]
 
@@ -138,7 +138,7 @@ I'm not telling you that's good or bad. I'm telling you to check."
 
 ---
 
-## 9. ON CAMERA: CLOSE (6:57 to 7:47)
+## 9. ON CAMERA: CLOSE (7:04 to 7:43)
 
 [VISUAL: end card with disclaimer text: "Not financial advice. For information and discussion only. Do your own research."]
 
