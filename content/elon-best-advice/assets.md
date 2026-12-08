@@ -19,3 +19,6 @@ CHECK: confirm the licence on each file page before download. Licences below are
 Avoid: Getty/AP/Reuters photos, magazine covers, other YouTubers' footage, and the thumbnail style of the reference channel (don't copy their layout).
 
 Thumbnail idea (original): black-and-white portrait (V3 or V8), serif text "The first principle." on an off-white background. It's in the same genre as the reference but with our own wording and image.
+
+## Downloaded (Dec 8, 2026)
+See `media/CREDITS.md`: 15 public-domain NASA images. Use `media/V3_V8_elon_1.jpg` (2005, Elon at NASA HQ, NASA/Renee Bouchard) **as V1**, cropped to Elon on the right. It replaces the CNN clip, so no fair-use risk. Commons files (V3, V6, V8) and Pexels b-roll (V2) are still to fetch: Wikimedia returns 429 to this cloud IP.
