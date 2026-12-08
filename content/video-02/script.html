@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Next Greece Script</title>
+<meta name="claude:search" content="A recording script and teleprompter for a YouTube video on which European country is closest to a debt crisis. Read the full spoken script section by section, with on-screen chart and B-roll cues, an auto-scroll prompter and adjustable text size. Works like a teleprompter or a shooting script.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm shooting script, built for reading aloud
+   IDEA: a teleprompter roll with a director's margin
+   PICTURE: the script itself, big and readable, with cue chips
+   COLOUR and TYPE: deep green #00463c header, white page, coral cues; Inter Tight + Inter
+   LAYOUT: header with controls, one reading column, cues in small blocks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1714);--ink:light-dark(#14201c,#eef3ef);--mut:light-dark(#5b6b65,#9fb1aa);--g:#00463c;--lime:#e6f5c8;--cor:#ff6f59;--cue:light-dark(#f3f7f1,#1a2622);--fs:26px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--g);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 20px}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter Tight",sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;color:var(--lime);max-width:70ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(5vw,16px);border-top:1px solid #ffffff22}
+.bar button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #ffffff55;background:transparent;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.bar button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.bar button.on{background:var(--lime);color:var(--g)}
+.bar label{display:flex;gap:6px;align-items:center;font-size:14px}
+.bar input{accent-color:var(--lime);width:110px}
+.bar .t{margin-left:auto;font-size:14px;color:var(--lime)}
+main{max-width:900px;margin:0 auto;padding:24px max(5vw,16px) 60vh}
+section{padding:28px 0;border-bottom:1px solid light-dark(#e3e9e5,#25332e)}
+h2{font:700 15px Inter,sans-serif;color:var(--cor);margin:0 0 14px;letter-spacing:0}
+h2 span{color:var(--mut);font-weight:400}
+.say p{font-size:var(--fs);line-height:1.45;margin:0 0 .7em}
+.say b{color:light-dark(var(--g),var(--lime))}
+.cue{background:var(--cue);border-left:3px solid var(--cor);padding:8px 12px;margin:6px 0 16px;font-size:14px;color:var(--mut);border-radius:0 6px 6px 0}
+.cue strong{color:var(--ink)}
+.note{font-size:14px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media(max-width:600px){:root{--fs:22px}.bar .t{margin-left:0;width:100%}}
+</style></head><body>
+<header><h1>The Next Greece Isn't Greece</h1>
+<p>Video 2 · full script · about 1,350 words, roughly 8½–9 min at a natural pace. Lines in green are the numbers to hit. Coral boxes are editor cues: don't read them.</p></header>
+<div class="bar">
+<button id="play">Start auto-scroll</button>
+<label>Speed <input id="spd" type="range" min="1" max="10" value="3"></label>
+<label>Text <input id="sz" type="range" min="18" max="44" value="26"></label>
+<button id="cues" class="on">Cues shown</button>
+<span class="t" id="t">0:00</span>
+</div>
+<main id="m"></main>
+<script>
+{
+const S=[
+["Cold open · hook","0:00",[
+"In 2012, Greece had to pay <b>33.7%</b> a year to borrow money.",
+"For context, that's worse than most credit cards. The whole world thought the euro was finished.",
+"Today? Greece borrows money <b>cheaper than France.</b>",
+"Let that sink in. The country that nearly broke Europe is now seen as a safer bet than Europe's second-biggest economy.",
+"So if Greece isn't next… who is?",
+"I went through the numbers on every major country in Europe, and I've ranked the five most likely to hit a debt crisis. And number one is not the country you're thinking of."],
+"<strong>Chart:</strong> “What Greece pays to borrow”: 2012 bar grows to 33.7%, then the tiny “today” bar with a highlighted value. Cut back to you on “who is?”"],
+["Why I care","0:35",[
+"Here's why I'm making this video. Most of us think “a country going bankrupt” is something that happens somewhere far away, on the news, to other people.",
+"But when a big European country wobbles, it hits everyone: your pension, the price of your mortgage, the value of the money in your account. 2012 proved that. And honestly, the warning signs right now look more familiar than I'd like."],
+"Stay on camera. Slow push-in if you can."],
+["What “bankrupt” really means","1:10",[
+"Quick reality check first. Countries don't go bankrupt the way you or I would. There's no shutting the doors and handing back the keys.",
+"What actually happens is that <b>lenders stop trusting them.</b> Interest rates spike, the government can't afford to roll over its old debts, and suddenly it's asking the IMF or the EU for a rescue. That's what happened to Greece.",
+"So I'm watching three numbers. <b>Debt</b>: how much they owe. <b>Deficit</b>: how much more they borrow every single year. And <b>yield</b>: what lenders are charging them right now.",
+"Think of it like a friend who keeps asking to borrow money. The debt is what they already owe you. The deficit is how much more they ask for every month. And the yield is how nervous you feel lending to them. When that nervousness jumps, that's the danger sign, because it's the market voting with real money."],
+"<strong>Animation:</strong> three labels pop in one at a time: Debt / Deficit / Yield."],
+["The Greece comeback","2:20",[
+"Let's start with the country everyone remembers.",
+"At its worst, Greece's debt was close to <b>200% of its entire economy.</b> Borrowing costs hit 33.7%. Three bailouts. Years of brutal austerity. Pensions cut, unemployment above 25%.",
+"Today Greece's ten-year borrowing cost is down around <b>3.5 to 4%.</b> It's running a surplus before interest payments, and it's paying back its bailout loans <i>early</i>.",
+"Its debt is still the highest in the eurozone. So here's lesson number one: <b>high debt alone doesn't sink you. Losing control of the direction does.</b> Keep that in mind, because it's the key to number one on this list."],
+"<strong>B-roll:</strong> Athens and the Acropolis (Pexels). Archive-style protest photo from Wikimedia Commons (credit it). <strong>Chart:</strong> Greek debt-to-GDP line peaking, then falling."],
+["#5 · Spain","3:25",[
+"Number five: Spain.",
+"Spain was right there on the danger list in 2012, with a housing crash, a banking bailout and huge youth unemployment.",
+"Now its debt is around <b>100% of GDP</b> and falling, and Spain has been one of the fastest-growing big economies in Europe.",
+"I've put it on the list as a reminder of how fast things can flip in either direction. If you'd told me in 2012 that Spain would be the success story, I'd never have believed you. So treat any prediction, including mine, with a little humility."],
+"<strong>B-roll:</strong> Madrid skyline. Small “#5” rank card in the corner."],
+["#4 · The UK","4:15",[
+"Number four is a bit of a wildcard: the UK. It's not in the euro, but it deserves a spot.",
+"Remember the 2022 mini-budget? Within <b>days</b>, borrowing costs shot up, the pound crashed, pension funds nearly blew up, and the Bank of England had to step in. The prime minister was gone in 49 days.",
+"Debt is around <b>100% of GDP</b>. The big difference is that Britain has its own currency and its own central bank, which is a safety net eurozone countries simply don't have.",
+"What 2022 taught me is that it's not slow. A country can look fine on a Monday and be in a full-blown market panic by Friday."],
+"<strong>Chart:</strong> UK 10-year yield, Sept to Oct 2022, with a sharp spike. <strong>B-roll:</strong> London, Bank of England."],
+["#3 · Italy","5:05",[
+"Number three: Italy. This is everyone's default answer.",
+"And on paper, it's scary. Debt is about <b>140% of GDP</b>, second only to Greece in the whole eurozone.",
+"But here's the twist. Italy's ten-year borrowing cost is around <b>4.6%</b>, which is now <b>lower than France's.</b>",
+"Why? Most Italian debt is owned by Italians themselves, the government has been unusually stable, and the market has calmed down.",
+"My honest take: I don't fully buy the “Italy is fixed” story. Its economy barely grows, and debt that high only stays safe while everyone stays calm. But right now, the market is more worried about somebody else."],
+"<strong>B-roll:</strong> Rome, Milan Borsa. Rank card “#3”."],
+["#2 · Belgium","6:05",[
+"Number two is the one nobody talks about: Belgium.",
+"Debt is around <b>110% of GDP</b>. Its deficit, about <b>5.2%</b>, is actually <i>worse</i> than France's. And S&amp;P just downgraded it to AA-minus.",
+"Belgium is now paying roughly <b>4.3%</b> to borrow, which is basically Greek levels.",
+"It's a small country with a very fractured government, it's home to the EU's own headquarters, and almost nobody is watching it. And that's the kind of thing that worries me most: the risk nobody's pricing in."],
+"<strong>Chart:</strong> “Europe's debt map flipped”: horizontal bars of 10-year yields, France / Italy / Belgium / Greece / Spain / Germany, sorted. Highlight France and Greece. <strong>B-roll:</strong> Brussels Grand-Place, EU Commission building."],
+["#1 · France","7:00",[
+"And number one: <b>France.</b>",
+"France's debt is around <b>119% of GDP</b> and climbing. Before Covid it was under 100%.",
+"Its deficit has been over <b>5%</b> for years, more than the EU's own rules allow.",
+"And in October, France's ten-year borrowing cost briefly went above <b>5%</b> for the first time since 2002. France now pays more to borrow than Italy. That would have sounded insane ten years ago.",
+"But the numbers aren't even the real problem. The politics are. There's no stable majority in parliament. Governments keep falling over budgets. And there's a presidential election in <b>April 2027.</b>",
+"Remember lesson one: it's not the size of the debt, it's losing control of the direction. France has big debt, a deficit that isn't shrinking, and nobody with the power to fix it. That's exactly the setup markets hate.",
+"Now, to be fair, France is <b>not</b> Greece. It's the second-biggest economy in the eurozone, and the European Central Bank has an emergency tool built to stop exactly this kind of spiral.",
+"But that's also what makes it dangerous. Greece was small enough to rescue. France might be too big to fail… and too big to save."],
+"<strong>Chart:</strong> France debt-to-GDP line 2019 to 2026, climbing. Then a yield ticker counting up to “5.0%” with a coral flash. <strong>B-roll:</strong> Paris skyline, the Assemblée nationale (Wikimedia, credit it)."],
+["My prediction","8:20",[
+"So here's my actual prediction. I don't think France goes bankrupt in 2027. Not like Greece. It's too big, and Europe can't afford to let it.",
+"But I do think 2027 could be the year France gets its <b>“Greece moment”</b> in the markets: a scary spike in borrowing costs around the election, and forced cuts that nobody voted for.",
+"And if one domino in Europe tips, my money says it's in <b>Paris, not Rome.</b>"],
+"<strong>Graphic:</strong> scorecard of all five countries × Debt / Deficit / Yield / Politics, with traffic-light dots. Hold for 4 seconds."],
+["What this means for you","8:50",[
+"So what does this mean for normal people like us? I'm not going to tell you what to buy or sell. That's not what this channel is.",
+"But understand this: when a big country's borrowing costs jump, it ripples out into interest rates, into the euro, into pensions and into markets everywhere. The people who get hurt most are the ones who never saw it coming. Now you've seen it coming."],
+"Back to you on camera, tight."],
+["Outro","9:20",[
+"So that's my ranking. But I want to hear yours. Who would <i>you</i> put at number one? Tell me in the comments, and tell me if you think I'm wrong about France.",
+"If this was useful, subscribe, because I'll be tracking this through the election. I'll see you in the next one."],
+"End screen: subscribe plus the next-video card. <strong>Description must include the disclaimer below.</strong>"]
+];
+const m=document.getElementById('m');
+m.innerHTML=S.map(([h,ts,ps,c])=>`<section><h2>${h} <span>· ${ts}</span></h2><div class="say">${ps.map(p=>`<p>${p}</p>`).join('')}</div><div class="cue">${c}</div></section>`).join('')+
+`<section><h2>Description disclaimer <span>· paste into YouTube</span></h2><p class="note">This video is for education and entertainment only and is not financial advice. Figures are from public sources (Eurostat, ECB, Euronews, S&amp;P) as of December 2026 and may have changed. Do your own research or speak to a licensed adviser before making financial decisions.</p>
+<p class="note">Before recording, re-check today's 10-year yields for France, Italy, Belgium and Greece on a live quotes site. They move daily, so update the green numbers if they've shifted.</p></section>`;
+const words=m.querySelectorAll('.say').length&&[...m.querySelectorAll('.say')].map(e=>e.textContent).join(' ').split(/\s+/).length;
+const tEl=document.getElementById('t');tEl.textContent=`${words} words · ≈${Math.round(words/150)} min`;
+const r=document.documentElement;
+document.getElementById('sz').oninput=e=>r.style.setProperty('--fs',e.target.value+'px');
+const cb=document.getElementById('cues');cb.onclick=()=>{const on=cb.classList.toggle('on');cb.textContent=on?'Cues shown':'Cues hidden';m.querySelectorAll('.cue').forEach(c=>c.style.display=on?'':'none')};
+let run=false,last=0,acc=0;const pb=document.getElementById('play'),spd=document.getElementById('spd');
+const step=ts=>{if(!run)return;if(last){acc+=(ts-last)*spd.value*0.012;const n=Math.floor(acc);if(n){window.scrollBy(0,n);acc-=n}}last=ts;requestAnimationFrame(step)};
+pb.onclick=()=>{run=!run;last=0;pb.textContent=run?'Pause':'Start auto-scroll';pb.classList.toggle('on',run);if(run)requestAnimationFrame(step)};
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target===document.body){e.preventDefault();pb.click()}});
+}
+</script>
+</body></html>
