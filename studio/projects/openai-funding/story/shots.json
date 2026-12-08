@@ -1,6 +1,6 @@
 {
  "title": "OpenAI Spends More Than It Makes (animated sections)",
- "duration": 473.49,
+ "duration": 474.23,
  "shots": [
   {
    "id": "s001",
@@ -2980,8 +2980,8 @@
   {
    "id": "s087",
    "start": 368.9,
-   "end": 373.33,
-   "line": "Now why should a 35-year-old with a decent portfolio care?",
+   "end": 374.07,
+   "line": "Now why would you, the viewer, with such a great portfolio, care?",
    "scene": "scene",
    "set": "office",
    "bars": "wide",
@@ -3021,8 +3021,8 @@
   },
   {
    "id": "s088",
-   "start": 373.33,
-   "end": 374.9,
+   "start": 374.07,
+   "end": 375.64,
    "line": "OpenAI isn't listed.",
    "scene": "card",
    "set": "void",
@@ -3047,8 +3047,8 @@
   },
   {
    "id": "s089",
-   "start": 374.9,
-   "end": 379.99,
+   "start": 375.64,
+   "end": 380.73,
    "line": "Reportedly, an IPO has been pushed to the first half of 2027.",
    "scene": "card",
    "set": "void",
@@ -3075,8 +3075,8 @@
   },
   {
    "id": "s090",
-   "start": 379.99,
-   "end": 383.36,
+   "start": 380.73,
+   "end": 384.1,
    "line": "But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.",
    "scene": "conv",
    "set": null,
@@ -3096,8 +3096,8 @@
   },
   {
    "id": "s091",
-   "start": 383.36,
-   "end": 386.96,
+   "start": 384.1,
+   "end": 387.7,
    "line": "But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.",
    "scene": "card",
    "set": "void",
@@ -3123,8 +3123,8 @@
   },
   {
    "id": "s092",
-   "start": 386.96,
-   "end": 391.41,
+   "start": 387.7,
+   "end": 392.15,
    "line": "Nasdaq has a fast-entry rule for the very largest listings.",
    "scene": "card",
    "set": "void",
@@ -3151,8 +3151,8 @@
   },
   {
    "id": "s093",
-   "start": 391.41,
-   "end": 395.08,
+   "start": 392.15,
+   "end": 395.82,
    "line": "CRSP's rules would add some mega-IPOs within days.",
    "scene": "card",
    "set": "void",
@@ -3179,8 +3179,8 @@
   },
   {
    "id": "s094",
-   "start": 395.08,
-   "end": 397.97,
+   "start": 395.82,
+   "end": 398.71,
    "line": "Providers also limit the starting weight.",
    "scene": "conv",
    "set": null,
@@ -3199,8 +3199,8 @@
   },
   {
    "id": "s095",
-   "start": 397.97,
-   "end": 402.28,
+   "start": 398.71,
+   "end": 403.02,
    "line": "So here's my inference, and I'm flagging it as mine:",
    "scene": "card",
    "set": "bank",
@@ -3230,8 +3230,8 @@
   },
   {
    "id": "s096",
-   "start": 402.28,
-   "end": 411.31,
+   "start": 403.02,
+   "end": 412.05,
    "line": "if you hold broad index funds, which a lot of retirement accounts do, you could end up owning a slice of it.",
    "scene": "flow",
    "set": null,
@@ -3278,8 +3278,8 @@
   },
   {
    "id": "s097",
-   "start": 411.31,
-   "end": 412.54,
+   "start": 412.05,
+   "end": 413.28,
    "line": "Not automatically.",
    "scene": "card",
    "set": "void",
@@ -3304,8 +3304,8 @@
   },
   {
    "id": "s098",
-   "start": 412.54,
-   "end": 416.85,
+   "start": 413.28,
+   "end": 417.59,
    "line": "It depends on the index and where the company lists.",
    "scene": "card",
    "set": "void",
@@ -3333,8 +3333,8 @@
   },
   {
    "id": "s099",
-   "start": 416.85,
-   "end": 420.3,
+   "start": 417.59,
+   "end": 421.04,
    "line": "I'm not telling you that's good or bad.",
    "scene": "face",
    "set": "office",
@@ -3357,8 +3357,8 @@
   },
   {
    "id": "s100",
-   "start": 420.3,
-   "end": 423.77,
+   "start": 421.04,
+   "end": 424.51,
    "line": "I'm telling you to check.",
    "scene": "card",
    "set": "street",
@@ -3388,8 +3388,8 @@
   },
   {
    "id": "s101",
-   "start": 423.77,
-   "end": 426.0,
+   "start": 424.51,
+   "end": 426.74,
    "line": "So that's where I land.",
    "scene": "face",
    "set": "office",
@@ -3413,8 +3413,8 @@
   },
   {
    "id": "s102",
-   "start": 426.0,
-   "end": 427.93,
+   "start": 426.74,
+   "end": 428.67,
    "line": "AI is extremely useful.",
    "scene": "scene",
    "set": "office",
@@ -3455,8 +3455,8 @@
   },
   {
    "id": "s103",
-   "start": 427.93,
-   "end": 432.8,
+   "start": 428.67,
+   "end": 433.54,
    "line": "It's also oversold, and when it's oversold, real people get hurt.",
    "scene": "card",
    "set": "street",
@@ -3487,8 +3487,8 @@
   },
   {
    "id": "s104",
-   "start": 432.8,
-   "end": 437.31,
+   "start": 433.54,
+   "end": 438.05,
    "line": "And a lot of money is riding on it working out.",
    "scene": "bars",
    "set": null,
@@ -3535,8 +3535,8 @@
   },
   {
    "id": "s105",
-   "start": 437.31,
-   "end": 445.0,
+   "start": 438.05,
+   "end": 445.74,
    "line": "I won't give you a date for anything, and I won't tell you what to do with your money.",
    "scene": "card",
    "set": "void",
@@ -3564,8 +3564,8 @@
   },
   {
    "id": "s106",
-   "start": 445.0,
-   "end": 450.49,
+   "start": 445.74,
+   "end": 451.23,
    "line": "I'm not qualified to, and nobody should do it off a YouTube video.",
    "scene": "face",
    "set": "office",
@@ -3588,8 +3588,8 @@
   },
   {
    "id": "s107",
-   "start": 450.49,
-   "end": 454.02,
+   "start": 451.23,
+   "end": 454.76,
    "line": "But do your own research before you invest.",
    "scene": "card",
    "set": "street",
@@ -3619,8 +3619,8 @@
   },
   {
    "id": "s108",
-   "start": 454.02,
-   "end": 457.13,
+   "start": 454.76,
+   "end": 457.87,
    "line": "Look at what your pension fund holds.",
    "scene": "card",
    "set": "bank",
@@ -3649,8 +3649,8 @@
   },
   {
    "id": "s109",
-   "start": 457.13,
-   "end": 461.0,
+   "start": 457.87,
+   "end": 461.74,
    "line": "Check how much of your portfolio is big tech.",
    "scene": "card",
    "set": "void",
@@ -3675,8 +3675,8 @@
   },
   {
    "id": "s110",
-   "start": 461.0,
-   "end": 463.31,
+   "start": 461.74,
+   "end": 464.05,
    "line": "Look at who's funding what.",
    "scene": "flow",
    "set": null,
@@ -3709,8 +3709,8 @@
   },
   {
    "id": "s111",
-   "start": 463.31,
-   "end": 469.18,
+   "start": 464.05,
+   "end": 469.92,
    "line": "If I got something wrong, tell me in the comments and I'll correct it.",
    "scene": "face",
    "set": "office",
@@ -3733,8 +3733,8 @@
   },
   {
    "id": "s112",
-   "start": 469.18,
-   "end": 473.49,
+   "start": 469.92,
+   "end": 474.23,
    "line": "I'll see you in the next one.",
    "scene": "card",
    "set": "street",
@@ -3811,13 +3811,13 @@
   },
   {
    "start": 368.9,
-   "end": 423.77,
+   "end": 424.51,
    "mood": "calm",
    "intensity": 0.4
   },
   {
-   "start": 423.77,
-   "end": 473.49,
+   "start": 424.51,
+   "end": 474.23,
    "mood": "calm",
    "intensity": 0.35
   }

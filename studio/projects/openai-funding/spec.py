@@ -149,7 +149,7 @@ SECTIONS = [
   b("But you do ask what changed.", 'card', str='WHAT CHANGED?', color='gold', bg='street', mood='dusk'),
  ]),
  dict(id='ipo', title='The IPO and your pension', music=('calm', 0.4), beats=[
-  b("Now why should a 35-year-old with a decent portfolio care?", 'scene', set='office', chart='up', cast=[INV(0.45, [[0, 'stand'], [0.8, 'think']], 'thinking')]),
+  b("Now why would you, the viewer, with such a great portfolio, care?", 'scene', set='office', chart='up', cast=[INV(0.45, [[0, 'stand'], [0.8, 'think']], 'thinking')]),
   b("OpenAI isn't listed.", 'card', str='NOT LISTED YET', color='gold', bg='void'),
   b("Reportedly, an IPO has been pushed to the first half of 2027.", 'card', str='IPO: FIRST HALF OF 2027', sub='REPORTEDLY PUSHED BACK', color='gold', bg='void', src=FT),
   b("But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster.", 'conv', br='none', at=['lists'], src=NAS,

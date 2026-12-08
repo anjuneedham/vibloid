@@ -128,7 +128,7 @@ So this is how I look at it. When a company walks back a number that size, you d
 
 [VISUAL: a conveyor belt of index funds, a new logo dropping onto it]
 
-"Now why should a 35-year-old with a decent portfolio care?
+"Now why would you, the viewer, with such a great portfolio, care?
 
 OpenAI isn't listed. Reportedly, an IPO has been pushed to the first half of 2027. [SRC 4] But if it lists, index providers are changing their rules so mega-IPOs can join indexes faster. Nasdaq has a fast-entry rule for the very largest listings. [SRC 9] CRSP's rules would add some mega-IPOs within days. [SRC 9] Providers also limit the starting weight. [SRC 9]
 
