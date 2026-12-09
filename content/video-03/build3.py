@@ -4,21 +4,22 @@ U='/home/user/vibloid/content/video-03/clips-raw/'
 import glob
 def src(k):
     if k.startswith('a_'):return SP+'v3/'+k+'.mp4'
+    if k.startswith('n'):return glob.glob('/root/.claude/uploads/b4d601fa-05e1-5403-92b3-5fc9c149de56/*_20261209_'+k[1:]+'_YouTube.mp4')[0]
     if k.startswith('c'):return glob.glob(U+k+'_*.mp4')[0]
     return SP+'drive3/d_'+k+'.mp4'
 CR={'c01':'Spacevidcast','c02':'Spacevidcast','c03':'Spacevidcast','c04':'YouTube (channel TBC)','c05':'YouTube (channel TBC)','c06':'60 Minutes / CBS News','c07':'YouTube: "SpaceX Falcon 1 first successful launch"','c08':'YouTube (channel TBC)','c09':'Yahoo Finance',
-'203905':'NBC News NOW','204651':'Associated Press','204754':'CNN (1999)','205052':'60 Minutes Overtime / CBS News','205151':'CNBC (2008)','205404':"Jay Leno's Garage",'205545':'YouTube (channel TBC)','205654':'YouTube (channel TBC)','205823':'SpaceX','205923':'Reuters','210246':'CNBC','210411':'ABC News','210559':'YouTube (channel TBC)','210711':'Ellie in Space'}
+'203905':'NBC News NOW','204651':'Associated Press','204754':'CNN (1999)','205052':'60 Minutes Overtime / CBS News','205151':'CNBC (2008)','205404':"Jay Leno's Garage",'205545':'YouTube (channel TBC)','205654':'YouTube (channel TBC)','205823':'SpaceX','205923':'Reuters','210246':'CNBC','210411':'ABC News','210559':'YouTube (channel TBC)','210711':'Ellie in Space','n133617':'SpaceX','n133946':'M3 Motivation','n134111':'SpaceX','n134133':'NBC News NOW'}
 SEC=[
-[('a_dec2008',0,3),('c01',12,6),('205545',41,4),('205151',15,5),('a_jun2026',0,3),('a_trillion',0,5),('203905',14,6),('a_minus25',0,4),('210411',35,5)],
-[('c04',1,8),('205052',0,7),('a_timeline',0,9),('204754',0,8),('a_22m',0,3),('204754',6,8),('204754',12,7),('204651',22,8),('a_180m',0,3),('204651',15,8),('205052',8,8),('c05',2,9),('204754',18,6)],
-[('205052',15,8),('a_10pct',0,3),('c01',15,10),('a_rockets',0,8),('c02',5,10),('205404',12,10),('205151',0,10),('205151',20,9),('c04',6,8),('205052',21,9)],
-[('c07',0,14),('205545',13,10),('205545',27,8),('a_nasa',0,4),('205404',30,10),('c05',3,12)],
-[('205654',0,10),('205823',2,14),('205654',20,8),('210246',0,8),('205052',10,8),('205404',40,8),('204651',0,8),('205823',30,8)],
+[('a_dec2008',0,3),('n133617',6,6),('205545',41,4),('205151',15,5),('a_jun2026',0,3),('a_trillion',0,5),('n134133',1,6),('a_minus25',0,4),('210411',35,5)],
+[('n133946',2,9),('205052',0,7),('a_timeline',0,9),('204754',0,8),('a_22m',0,3),('204754',6,8),('204754',12,7),('204651',22,8),('a_180m',0,3),('204651',15,8),('205052',8,8),('204754',0,9),('204754',18,6)],
+[('205052',15,8),('a_10pct',0,3),('n133617',2,10),('a_rockets',0,8),('n133617',5,10),('205404',12,10),('205151',0,10),('205151',20,9),('c04',6,8),('205052',21,9)],
+[('c07',0,14),('205545',13,10),('205545',27,8),('a_nasa',0,4),('205404',30,10),('205654',30,12)],
+[('205654',0,10),('n134111',2,14),('205823',10,8),('210246',0,8),('205052',10,8),('205404',40,8),('204651',0,8),('205823',30,8)],
 [('205923',0,10),('205923',18,10),('c09',3,14),('c09',15,10),('c08',0,6),('210246',10,8),('a_merger',0,7),('203905',30,8)],
-[('210411',37,8),('a_minus25',0,4),('210246',22,8),('c09',20,6),('205151',25,5),('210411',42,5),('203905',45,8),('c05',5,8),('210246',28,4),('a_trillion',0,4)],
+[('210411',37,8),('a_minus25',0,4),('210246',22,8),('c09',20,6),('205151',25,5),('210411',42,5),('203905',45,8),('n133946',5,8),('210246',28,4),('a_trillion',0,4)],
 [('210559',12,10),('210711',20,10),('205823',20,10),('210711',35,9)],
-[('a_l1',0,5),('c07',2,8),('a_l2',0,5),('210246',24,8),('a_l3',0,5),('c05',0,8),('a_l4',0,5),('210559',20,10),('205823',36,12)],
-[('203905',20,6),('c07',9,7),('205545',35,7)]]
+[('a_l1',0,5),('c07',2,8),('a_l2',0,5),('210246',24,8),('a_l3',0,5),('n134111',4,8),('a_l4',0,5),('210559',20,10),('205823',36,12)],
+[('203905',20,6),('c07',9,7),('n134111',8,7)]]
 os.makedirs('seg',exist_ok=True)
 crops={}
 def crop(k):
@@ -63,4 +64,4 @@ Style: D,Inter Black,58,&H00FFFFFF,&H00000000,&H80000000,1,1,4,0,2,120,120,70
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 '''+'\n'.join(ev)+'\n')
 print('total',T,secstart)
-subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','list.txt','-stream_loop','-1','-i',SP+'music.wav','-filter_complex',f'[0:v]ass=cap.ass[v];[1:a]volume=0.35,afade=t=out:st={T-4}:d=4[a]','-map','[v]','-map','[a]','-t',str(T),'-c:v','libx264','-preset','medium','-crf','21','-c:a','aac','-b:a','160k','-movflags','+faststart',SP+'video-03-picturelock.mp4'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i','list.txt','-stream_loop','-1','-i',SP+'music.wav','-filter_complex',f'[0:v]ass=cap.ass[v];[1:a]volume=0.35,afade=t=out:st={T-4}:d=4[a]','-map','[v]','-map','[a]','-t',str(T),'-c:v','libx264','-preset','medium','-crf','21','-c:a','aac','-b:a','160k','-movflags','+faststart',SP+'video-03-final-v1.mp4'],check=True)
