@@ -9,3 +9,4 @@ next-env.d.ts
 .venv-tts
 models/
 output/
+content/video-03/clips-raw/*.mp4
