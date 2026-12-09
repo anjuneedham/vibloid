@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elon Musk Script</title>
+<meta name="claude:search" content="A line-by-line voiceover script and teleprompter for a faceless YouTube video on Elon Musk's story, from near-bankruptcy in 2008 to the first trillionaire. Read one line at a time with pacing marks, visual and clip cues, an auto-scroll prompter and adjustable text size.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm shooting script, built for reading aloud
+   IDEA: a teleprompter roll with a director's margin
+   PICTURE: the script itself, big and readable, with cue chips
+   COLOUR and TYPE: deep green #00463c header, white page, coral cues; Inter Tight + Inter
+   LAYOUT: header with controls, one reading column, cues in small blocks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1714);--ink:light-dark(#14201c,#eef3ef);--mut:light-dark(#5b6b65,#9fb1aa);--g:#00463c;--lime:#e6f5c8;--cor:#ff6f59;--cue:light-dark(#f3f7f1,#1a2622);--fs:26px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--g);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 20px}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter Tight",sans-serif;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;color:var(--lime);max-width:70ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(5vw,16px);border-top:1px solid #ffffff22}
+.bar button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #ffffff55;background:transparent;color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.bar button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.bar button.on{background:var(--lime);color:var(--g)}
+.bar label{display:flex;gap:6px;align-items:center;font-size:14px}
+.bar input{accent-color:var(--lime);width:110px}
+.bar .t{margin-left:auto;font-size:14px;color:var(--lime)}
+main{max-width:900px;margin:0 auto;padding:24px max(5vw,16px) 60vh}
+section{padding:28px 0;border-bottom:1px solid light-dark(#e3e9e5,#25332e)}
+h2{font:700 15px Inter,sans-serif;color:var(--cor);margin:0 0 14px;letter-spacing:0}
+h2 span{color:var(--mut);font-weight:400}
+.say p{font-size:var(--fs);line-height:1.35;margin:0 0 .55em;padding-left:2.2em;text-indent:-2.2em}.say p::before{content:counter(l);counter-increment:l;display:inline-block;width:2.2em;text-indent:0;color:var(--mut);font-size:.5em;vertical-align:middle}main{counter-reset:l}.p{color:var(--cor);font-size:.6em}
+.say b{color:light-dark(var(--g),var(--lime))}
+.cue{background:var(--cue);border-left:3px solid var(--cor);padding:8px 12px;margin:6px 0 16px;font-size:14px;color:var(--mut);border-radius:0 6px 6px 0}
+.cue strong{color:var(--ink)}
+.note{font-size:14px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media(max-width:600px){:root{--fs:22px}.bar .t{margin-left:0;width:100%}}
+</style></head><body>
+<header><h1>Elon Musk: Broke to First Trillionaire</h1>
+<p>Video 3 · voiceover script · one line at a time · about 1,250 words, roughly 9½–10 min at a slow, clear pace. ⏸ = take a full breath. Green numbers are the ones to hit. Coral boxes are visual and clip cues: don't read them.</p></header><div class="bar">
+<button id="play">Start auto-scroll</button>
+<label>Speed <input id="spd" type="range" min="1" max="10" value="3"></label>
+<label>Text <input id="sz" type="range" min="18" max="44" value="26"></label>
+<button id="cues" class="on">Cues shown</button>
+<span class="t" id="t">0:00</span>
+</div>
+<main id="m"></main>
+<script>
+{
+const S=[
+["Cold open","0:00",[
+"December 2008.",
+"Elon Musk is so broke, he says he's borrowing money from friends <b>to pay rent.</b>",
+"<span class=p>⏸</span>",
+"His rocket company has failed <b>three times in a row.</b>",
+"His car company is <b>weeks</b> from running out of cash.",
+"<span class=p>⏸</span>",
+"June 2026.",
+"He becomes the <b>first trillionaire in history.</b>",
+"<span class=p>⏸</span>",
+"And this week?",
+"He lost about <b>twenty-five billion dollars</b>… in a single day.",
+"<span class=p>⏸</span>",
+"So how did one man go from borrowing rent money… to a trillion dollars?",
+"And why is it suddenly falling apart?",
+"Let's break it down."],
+"<strong>Visual:</strong> black screen, typewriter date “DEC 2008”. Rocket failure clip (NASA/SpaceX). Then “JUNE 2026” + net-worth counter rolling to $1.1T. Then red “−$25B” flash. <strong>Clip:</strong> Falcon 1 failure footage."],
+["Act 1 · The seed money","0:41",[
+"Before the rockets, Musk was just a guy with a website.",
+"Born in South Africa in 1971.",
+"He moves to Canada at seventeen, then to the United States for university.",
+"He gets into a PhD program at Stanford…",
+"and quits after about <b>two days.</b>",
+"<span class=p>⏸</span>",
+"In 1995, he and his brother start <b>Zip2</b>.",
+"An online city guide for newspapers.",
+"Think early Google Maps meets the Yellow Pages.",
+"The story goes, they couldn't afford an apartment, so they lived in the office and showered at the YMCA.",
+"<span class=p>⏸</span>",
+"Four years later, Compaq buys it for about <b>three hundred million dollars.</b>",
+"Musk walks away with around <b>twenty-two million.</b>",
+"<span class=p>⏸</span>",
+"Most people would retire.",
+"He puts most of it straight into an online bank called <b>X.com.</b>",
+"That company merges and becomes <b>PayPal.</b>",
+"Inside the company, it's chaos.",
+"In 2000, while Musk is on a plane for his honeymoon, the board <b>removes him as CEO.</b>",
+"He stays on as the biggest shareholder anyway.",
+"<span class=p>⏸</span>",
+"In 2002, eBay buys PayPal for <b>one and a half billion dollars.</b>",
+"Musk's cut? Roughly <b>one hundred and eighty million.</b>",
+"<span class=p>⏸</span>",
+"And here's the part that matters.",
+"He doesn't protect it.",
+"He bets almost <b>all of it.</b>"],
+"<strong>Animation:</strong> timeline 1995 → 1999 → 2002 with money stacking: $22M → $180M. <strong>Clip:</strong> 1999 CNN interview of Musk receiving his McLaren (search “Elon Musk 1999 CNN McLaren”)."],
+["Act 2 · All in","2:13",[
+"He splits that money across three companies.",
+"<b>SpaceX.</b> <b>Tesla.</b> And SolarCity.",
+"Rockets. Electric cars. Solar panels.",
+"Three of the hardest businesses on Earth.",
+"Experts told him all three were a waste of money.",
+"Even his friends told him he'd probably lose everything.",
+"He said he thought SpaceX had maybe a <b>ten percent</b> chance of success.",
+"He did it anyway.",
+"<span class=p>⏸</span>",
+"2006. SpaceX's first rocket, Falcon 1, launches.",
+"It fails.",
+"2007. Second launch.",
+"It fails.",
+"August 2008. Third launch.",
+"<b>It fails.</b>",
+"<span class=p>⏸</span>",
+"At the same time, Tesla is burning cash.",
+"The Roadster is late. It costs more to build than it sells for.",
+"The 2008 financial crisis hits.",
+"Banks stop lending. Markets crash.",
+"Car companies with a hundred years of history are asking the government for bailouts.",
+"Nobody wants to invest in an electric car company.",
+"<span class=p>⏸</span>",
+"Musk later called 2008 <b>the worst year of his life.</b>",
+"He had money left for <b>one more launch.</b>",
+"He had to choose.",
+"Put his last money into SpaceX, or into Tesla.",
+"He split it between both.",
+"If either one failed, he'd likely lose <b>both.</b>",
+"One."],
+"<strong>Animation:</strong> three rocket icons, each getting a red ✕. Cash bar draining. <strong>Clips:</strong> Falcon 1 flights 1–3 (NASA / SpaceX webcast), 2008 crash news (CNBC/Bloomberg). <strong>Clip:</strong> Musk 60 Minutes 2014 “worst year” moment."],
+["Act 3 · The week everything changed","3:38",[
+"September 28th, 2008.",
+"Falcon 1, flight four.",
+"<span class=p>⏸</span>",
+"It reaches orbit.",
+"<b>The first privately built liquid-fuel rocket to do it.</b>",
+"The engineers in the control room go absolutely crazy.",
+"Six years. Three failures. And finally, it works.",
+"Musk later said if that launch had failed, SpaceX would have been <b>dead.</b>",
+"<span class=p>⏸</span>",
+"But Tesla was still dying.",
+"Then, just before Christmas, two things happen.",
+"NASA gives SpaceX a <b>one point six billion dollar</b> contract to resupply the space station.",
+"And Tesla closes a last-minute funding round… <b>days</b> before it would have gone bankrupt.",
+"<span class=p>⏸</span>",
+"He didn't win because he was safe.",
+"He won because he survived <b>one more round</b> than everyone expected.",
+"And that pattern?",
+"Betting everything, nearly losing it, and surviving?",
+"It keeps repeating for the next seventeen years."],
+"<strong>Visual:</strong> slow build, countdown audio. <strong>Clip:</strong> Falcon 1 Flight 4 reaching orbit + SpaceX staff cheering. NASA logo + “$1.6B” stamp. Tesla Roadster B-roll. Calendar flipping to Dec 23."],
+["Act 4 · The money machine","4:36",[
+"What came next made him the richest person alive.",
+"SpaceX learns to <b>land</b> its rockets and fly them again.",
+"That makes launches dramatically cheaper than anyone else's.",
+"Then it builds <b>Starlink.</b>",
+"Thousands of satellites, selling internet from space.",
+"Ships at sea, planes, war zones, villages with no cables.",
+"Starlink becomes the cash machine that pays for the rockets.",
+"<span class=p>⏸</span>",
+"Meanwhile, Tesla launches the Model S, then the Model 3, then the Model Y.",
+"For a while, the Model Y is the <b>best-selling car in the world.</b>",
+"<span class=p>⏸</span>",
+"Tesla goes from almost dead… to the most valuable car company in the world.",
+"And here's the key.",
+"Musk's wealth was never cash in a bank.",
+"It's <b>shares.</b>",
+"When Tesla's stock goes up, he gets richer.",
+"When it falls… <b>he gets poorer, fast.</b>",
+"Remember that. It's the whole story.",
+"<span class=p>⏸</span>",
+"In 2021, Tesla's stock explodes.",
+"The company becomes worth more than <b>a trillion dollars.</b>",
+"And Musk passes Jeff Bezos to become the richest person on the planet."],
+"<strong>Clips:</strong> Falcon 9 booster landing (2015 first landing), Starlink launch (NASA/SpaceX). <strong>Animation:</strong> net-worth line chart 2012 → 2021 tied to Tesla share price."],
+["Act 5 · The bets get bigger","5:48",[
+"In 2022, Musk buys Twitter for <b>forty-four billion dollars.</b>",
+"He renames it <b>X.</b>",
+"Advertisers leave. Revenue falls. Critics say he massively overpaid.",
+"To help pay for it, he sells billions of dollars of Tesla stock.",
+"<span class=p>⏸</span>",
+"He starts an AI company called <b>xAI.</b>",
+"In 2025, he takes a role in the US government, cutting federal spending.",
+"It's hugely controversial.",
+"There are protests at Tesla showrooms, and Tesla's sales fall in key markets.",
+"Even some Tesla investors start asking: is he still focused on the company?",
+"<span class=p>⏸</span>",
+"And yet…",
+"In 2025, Tesla shareholders approve a pay package that could be worth around <b>a trillion dollars</b> if he hits huge targets.",
+"<span class=p>⏸</span>",
+"Then, in February 2026, SpaceX merges with xAI and X.",
+"Rockets, satellites, AI and a social network.",
+"All under one roof.",
+"<span class=p>⏸</span>",
+"June 2026. SpaceX goes public.",
+"It's the <b>biggest IPO in history.</b>",
+"Valued at around <b>one point eight trillion dollars.</b>",
+"Days later, Musk becomes the <b>first trillionaire.</b>"],
+"<strong>Clips:</strong> Twitter HQ sign change (news), Tesla 2025 shareholder meeting, Nasdaq bell / SPCX ticker (news). <strong>Animation:</strong> merger diagram SpaceX + xAI + X → one logo; net worth counter crossing $1,000,000,000,000."],
+["Act 6 · Why it's falling","7:01",[
+"But remember what we said.",
+"His fortune is <b>shares.</b>",
+"<span class=p>⏸</span>",
+"Since June, his net worth has dropped from around <b>one point three trillion</b>…",
+"to roughly <b>eight hundred and sixty billion.</b>",
+"<span class=p>⏸</span>",
+"And this week, it got worse.",
+"Tesla and SpaceX had been talking about merging.",
+"The biggest deal of all time.",
+"On Monday, Tesla confirmed the talks are <b>over.</b>",
+"They couldn't agree on what the companies are worth.",
+"Tesla's stock fell about <b>ten percent</b> that day.",
+"Musk's net worth dropped by around <b>twenty-five billion dollars.</b>",
+"In one day.",
+"<span class=p>⏸</span>",
+"Now, to be clear, he's still the richest person on Earth by a mile.",
+"He's not broke. He's not even close.",
+"But for the first time in years, the story isn't “up and to the right.”",
+"It's a question."],
+"<strong>Animation:</strong> net-worth line from June peak sliding down; Dec 7 red candle −10%. <strong>Clips:</strong> news coverage of merger talks ending (CNBC, Bloomberg, NBC). On-screen source: Tesla SEC filing."],
+["What happens next","8:01",[
+"So where does it go from here?",
+"<span class=p>⏸</span>",
+"Without the merger, Tesla has to prove itself on its own.",
+"Musk has promised robotaxis and humanoid robots for years.",
+"Investors want to see them actually <b>make money.</b>",
+"<span class=p>⏸</span>",
+"SpaceX is now a public company too.",
+"That means every launch, every delay, every quarter is under a microscope.",
+"<span class=p>⏸</span>",
+"And Musk is running all of it at the same time.",
+"Rockets. Cars. Satellites. AI. A social network.",
+"Some people call that genius.",
+"Others call it a single point of failure."],
+"<strong>Clips:</strong> Tesla Optimus robot demo, Cybercab/robotaxi event, Starship launch (NASA/SpaceX). <strong>Animation:</strong> five company icons orbiting one Musk silhouette, then one icon cracks."],
+["The breakdown","8:40",[
+"So what's the real lesson here?",
+"<span class=p>⏸</span>",
+"One. Musk got rich by taking risks most people never would.",
+"But we only hear about him because he <b>survived.</b>",
+"Thousands of founders made the same bets and lost everything.",
+"<span class=p>⏸</span>",
+"Two. Being worth a trillion dollars on paper isn't the same as <b>having</b> a trillion dollars.",
+"Paper wealth can disappear in a day. We just watched it happen.",
+"<span class=p>⏸</span>",
+"Three. Almost everything he owns is tied to a handful of companies.",
+"That's how you get the biggest fortune in history.",
+"It's also how you lose twenty-five billion before lunch.",
+"<span class=p>⏸</span>",
+"And four. The thing that made him also threatens him.",
+"His biggest strength has always been betting big.",
+"Rockets, cars, Twitter, AI, and now merging it all together.",
+"The question in 2027 is whether the next bet pays off…",
+"or whether this is the one that finally doesn't."],
+"<strong>Animation:</strong> four numbered cards (1 Survivorship, 2 Paper wealth, 3 Concentration, 4 The next bet)."],
+["Outro","9:46",[
+"So is Elon Musk a genius, a gambler, or both?",
+"Tell me in the comments.",
+"And if you want the story nobody predicted…",
+"next video, I'm breaking down <b>the Covid crash</b>: what caused it, and whether it's really over.",
+"I'll see you there."],
+"End screen: subscribe + next video card. <strong>Description must include the disclaimer.</strong>"]
+];const m=document.getElementById('m');
+m.innerHTML=S.map(([h,ts,ps,c])=>`<section><h2>${h} <span>· ${ts}</span></h2><div class="say">${ps.map(p=>`<p>${p}</p>`).join('')}</div><div class="cue">${c}</div></section>`).join('')+
+`<section><h2>Description disclaimer <span>· paste into YouTube</span></h2><p class="note">This video is for education and entertainment only and is not financial advice. Figures are from public sources (Bloomberg, Forbes, NBC News, CNBC, Tesla SEC filings) as of December 2026 and may have changed. Do your own research or speak to a licensed adviser before making financial decisions.</p>
+<p class="note">How to record: read each line, then pause one full second. ⏸ means a longer breath. If you stumble, stop, pause, and re-read the WHOLE line from the start. I'll keep the last clean take. Aim for slow and clear, about 130 words a minute: slower than feels natural.</p></section>`;
+const words=m.querySelectorAll('.say').length&&[...m.querySelectorAll('.say')].map(e=>e.textContent).join(' ').split(/\s+/).length;
+const tEl=document.getElementById('t');tEl.textContent=`${words} words · ≈${Math.round(words/130)} min`;
+const r=document.documentElement;
+document.getElementById('sz').oninput=e=>r.style.setProperty('--fs',e.target.value+'px');
+const cb=document.getElementById('cues');cb.onclick=()=>{const on=cb.classList.toggle('on');cb.textContent=on?'Cues shown':'Cues hidden';m.querySelectorAll('.cue').forEach(c=>c.style.display=on?'':'none')};
+let run=false,last=0,acc=0;const pb=document.getElementById('play'),spd=document.getElementById('spd');
+const step=ts=>{if(!run)return;if(last){acc+=(ts-last)*spd.value*0.012;const n=Math.floor(acc);if(n){window.scrollBy(0,n);acc-=n}}last=ts;requestAnimationFrame(step)};
+pb.onclick=()=>{run=!run;last=0;pb.textContent=run?'Pause':'Start auto-scroll';pb.classList.toggle('on',run);if(run)requestAnimationFrame(step)};
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&e.target===document.body){e.preventDefault();pb.click()}});
+}
+</script>
+</body></html>
