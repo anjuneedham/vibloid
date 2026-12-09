@@ -10,3 +10,4 @@ next-env.d.ts
 models/
 output/
 content/video-03/clips-raw/*.mp4
+content/video-03/*.mp4
