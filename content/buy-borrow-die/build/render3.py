@@ -85,6 +85,10 @@ TRIG={
 HL={"zero","legal.","buy.","borrow.","die.","3%.","$0","margin","call.","resets.","weakness.","collateral,","$11","billion","$13.9","$455"}
 def build_ass(key, mp3, d):
     tw=words_for(mp3, open(f"{W}/{key}.txt").read())
+    fixed=[]; last=0.0
+    for tok,(a,b) in tw:
+        a=max(a,last); b=max(b,a+0.08); fixed.append((tok,(a,b))); last=b
+    tw=fixed
     ev=particles(d, seed=hash(key)%1000)
     # caption groups of up to 4 words, break at punctuation; each word gets its own highlighted event
     groups=[]; g=[]
@@ -102,7 +106,7 @@ def build_ass(key, mp3, d):
                 elif t2.lower() in HL: parts.append(f"{{\\1c{GOLD}}}{t2.upper()}{{\\1c{WHITE}}}")
                 else: parts.append(t2.upper())
             pop="\\fscx90\\fscy90\\t(0,90,\\fscx100\\fscy100)" if wi==0 else ""
-            ev.append(f"Dialogue: 2,{ts(s if wi else s-0.05)},{ts(we)},Cap,,0,0,0,,{{\\an5\\pos(900,860){pop}}}"+" ".join(parts))
+            ev.append(f"Dialogue: 2,{ts(s)},{ts(we)},Cap,,0,0,0,,{{\\an5\\pos(900,860){pop}}}"+" ".join(parts))
     ev+=chars.narrator([(s,e,t) for t,(s,e) in tw], d)
     # hero graphics
     hits=[]

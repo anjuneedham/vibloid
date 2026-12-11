@@ -53,8 +53,8 @@ def scene_die(a,b):
     ev+=stick(a,b,0,0,1.0,"down",hat=True,extra="\\frz-20\\alpha&H60&")[0:0]  # placeholder (no ghost)
     ev+=rect(a,b,630,330,80,50,"&H00101010&",layer=6,border=3)  # top hat on stone
     ev+=stick(a+0.4,b,0,0,1.6,"up",bag=False,move=(1700,640,1200,640,0,1200))
-    ev.append(f"Dialogue: 9,{_ts(a+1.6)},{_ts(b)},Hero,,0,0,0,,{{\\an5\\pos(1200,330)\\fs110\\1c{GOLD}\\fscx0\\fscy0\\t(0,300,\\fscx100\\fscy100)}}$$$")
-    ev+=label(a+1.6,b,1200,420,"HEIRS · TAX CLOCK RESETS",40,"&H00D0D0D0&",extra="\\fad(300,0)")
+    ev.append(f"Dialogue: 9,{_ts(a+1.6)},{_ts(b)},Hero,,0,0,0,,{{\\an5\\pos(1200,250)\\fs110\\1c{GOLD}\\fscx0\\fscy0\\t(0,300,\\fscx100\\fscy100)}}$$$")
+    ev+=label(a+1.6,b,1200,700,"HEIRS · TAX CLOCK RESETS",40,"&H00D0D0D0&",extra="\\fad(300,0)")
     ev+=label(a,b,960,150,"STEP 3: DIE",90,RED,extra="\\fad(150,0)")
     return ev
 def scene_margin(a,b):
