@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f3c"/><stop offset="1" stop-color="#1b2a8a"/></linearGradient></defs>
+<rect width="1280" height="720" fill="url(#g)"/>
+<polygon points="0,720 520,0 640,0 120,720" fill="#ffffff" opacity="0.06"/>
+<text x="60" y="150" font-family="Impact, Arial Black, sans-serif" font-size="120" fill="#ffd400">5-3?!</text>
+<text x="60" y="250" font-family="Impact, Arial Black, sans-serif" font-size="70" fill="#fff">BAYERN STUNNED</text>
+<rect x="60" y="300" width="560" height="110" rx="14" fill="#e10600"/>
+<text x="85" y="380" font-family="Impact, Arial Black, sans-serif" font-size="72" fill="#fff">MADRID 4-2</text>
+<text x="60" y="500" font-family="Impact, Arial Black, sans-serif" font-size="60" fill="#fff">BARÇA TOP • LIVERPOOL LOSE</text>
+<circle cx="1010" cy="380" r="210" fill="#ffffff" opacity="0.08"/>
+<text x="1010" y="350" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="90" fill="#fff">CHAOS</text>
+<text x="1010" y="450" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="80" fill="#ffd400">NIGHT</text>
+<text x="1220" y="690" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#ffffffaa">MATCHDAY 6</text>
+</svg>
