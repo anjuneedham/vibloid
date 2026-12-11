@@ -14,3 +14,8 @@ Hard rules
 5. Jobs are idempotent, resumable, and log cost to `job_costs`.
 6. Secrets only in env vars. Never commit keys.
 7. Auth is app-level (single owner, `OWNER_PASSWORD` + signed cookie). Neon has no RLS-per-user; never expose the DB to the browser.
+
+Faceless video defaults (every faceless video, any channel, unless the owner says otherwise)
+- Background music under the voiceover throughout: royalty-free or generated, with license recorded, ducked so the voice stays clear (around -20 to -24 dB under VO).
+- Sound effects on visual beats: whooshes on transitions, pops or dings on stat and text pop-ups, impacts on big reveals. Keep them subtle.
+- Music and sound effects must be rights-cleared (own, generated, or licensed). Never rip audio from YouTube or other creators.
