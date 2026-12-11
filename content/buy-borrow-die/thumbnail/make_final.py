@@ -1,0 +1,13 @@
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+F="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"; f=lambda s:ImageFont.truetype(F,s)
+img=Image.open("art.png").convert("RGBA")
+glow=Image.new("RGBA",img.size,(0,0,0,0)); g=ImageDraw.Draw(glow)
+g.text((1010,250),"$0",font=f(330),fill=(60,230,110,170),anchor="mm"); glow=glow.filter(ImageFilter.GaussianBlur(28))
+img=Image.alpha_composite(img,glow); d=ImageDraw.Draw(img)
+d.text((1010,250),"$0",font=f(330),fill=(70,235,115),stroke_width=18,stroke_fill="black",anchor="mm")
+d.text((1010,490),"TAX",font=f(165),fill="white",stroke_width=14,stroke_fill="black",anchor="mm")
+tag=Image.new("RGBA",(400,120),(0,0,0,0)); t=ImageDraw.Draw(tag)
+t.rounded_rectangle([0,0,399,119],26,fill=(232,40,40),outline="black",width=6); t.text((200,62),"LEGAL?",font=f(78),fill="white",anchor="mm")
+tag=tag.rotate(7,expand=True,resample=Image.BICUBIC); img.alpha_composite(tag,(815,570))
+img.convert("RGB").save("thumbnail_final.png")
+img.convert("RGB").resize((320,180),Image.LANCZOS).save("thumbnail_final_phone_size.png")
