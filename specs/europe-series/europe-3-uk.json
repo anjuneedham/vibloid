@@ -23,7 +23,8 @@
           "kind": "typing",
           "label": "1976",
           "text": "Loan request: International Monetary Fund",
-          "caption": "The lender of last resort"
+          "caption": "The lender of last resort",
+          "plain": true
         }
       },
       {
@@ -34,11 +35,11 @@
           "kind": "checklist",
           "title": "2022, in days",
           "items": [
-            "One budget announced",
             "Markets panic",
-            "Pension funds near collapse",
-            "Central bank steps in"
-          ]
+            "Pension funds wobble",
+            "Bank of England steps in"
+          ],
+          "plain": true
         }
       },
       {
@@ -46,10 +47,15 @@
         "visual_query": "49 days",
         "visual_type": "scene",
         "scene": {
-          "kind": "progress",
-          "have": 49,
-          "need": 365,
-          "caption": "49 days in office"
+          "kind": "kinetic",
+          "lines": [
+            {
+              "text": "49 DAYS",
+              "color": "loss"
+            }
+          ],
+          "sub": "Shorter than a lettuce stays fresh.",
+          "plain": true
         }
       },
       {
@@ -72,7 +78,7 @@
               "tone": "loss"
             }
           ],
-          "note": "Check latest figures before publishing"
+          "plain": true
         }
       },
       {
@@ -88,7 +94,7 @@
             }
           ],
           "sub": "Rich, and still not trusted.",
-          "badge": true
+          "plain": true
         }
       }
     ],
@@ -112,7 +118,8 @@
             "text": "ARE BACK",
             "color": "loss"
           }
-        ]
+        ],
+        "plain": true
       },
       "promise": {
         "kind": "kinetic",
@@ -122,18 +129,44 @@
             "color": "amber"
           }
         ],
-        "sub": "Out of options."
+        "sub": "Out of options.",
+        "plain": true
       },
       "cta": {
         "kind": "endcard",
         "title": "VOTE BELOW",
         "tagline": "France, Germany or the UK?",
-        "small": "NOT financial advice. Commentary and education only."
+        "small": "NOT financial advice. Commentary and education only.",
+        "plain": true,
+        "james": false
       }
     }
   },
   "post": {
     "ytTitle": "The Country That Almost Went Bankrupt Twice #shorts",
-    "series": "europe-fails-first"
+    "series": "europe-fails-first",
+    "ytDesc": "The 1976 IMF loan, the 2022 mini-budget meltdown, debt around 100% of GDP. Is the UK next? Commentary only, not financial advice.",
+    "tiktok": "This country has already had to beg the IMF for money once. And the warning signs are back. Not financial advice.",
+    "tags": [
+      "uk economy",
+      "uk debt crisis",
+      "uk imf bailout",
+      "liz truss mini budget",
+      "which european country will fail first"
+    ],
+    "hashtags": [
+      "#UK",
+      "#Britain",
+      "#Economy",
+      "#IMF"
+    ]
+  },
+  "audio": {
+    "blocks": [
+      {
+        "text": "This country has already had to beg the IMF for money once. And the warning signs are back. In 1976 it ran out of options. It had to borrow from the International Monetary Fund, the lender of last resort, the same one poor countries go to. Fast forward to 2022. The government announced one budget, and within days the markets panicked. Pension funds nearly collapsed. The central bank had to step in. The prime minister lasted forty-nine days. Fewer days than a head of lettuce stayed fresh. Today its debt is around a hundred percent of its economy, and its borrowing costs are among the highest in the developed world. It's the United Kingdom. One of the richest countries in history, and markets still don't trust it. So which fails first? France, Germany, or the UK? Vote in the comments.",
+        "file": "assets/voice/europe-3-uk.mp3"
+      }
+    ]
   }
 }

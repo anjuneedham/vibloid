@@ -23,7 +23,7 @@ export type Scene = (
   | { kind: "typing"; text: string; label?: string; caption?: string }
   | { kind: "checklist"; items: string[]; title?: string }
   | { kind: "dots"; total: number; label: string; caption?: string }
-) & { theme?: Theme };
+) & { theme?: Theme; /** Hide trading-channel extras (sample badge, app name, win/loss tally). */ plain?: boolean };
 
 export type JamesPose = "wave" | "write" | "think";
 /** James the stickman (same drawing as the TradeNotes site mascot), centred at (cx, cy), `h` pixels tall. Animated by t seconds. */
@@ -104,7 +104,7 @@ function drawSceneInner(c: SKRSContext2D, W: number, H: number, t: number, dur: 
       break;
     }
     case "chips": {
-      badge(c, W, H);
+      if (!s.plain) badge(c, W, H);
       const n = s.items.length, cols = Math.min(5, n), rows = Math.ceil(n / cols), cw = (W * 0.86) / cols, ch = cw * 0.8, x0 = W * 0.07, y0 = H * 0.24;
       s.items.forEach((it, i) => {
         const a = seg(t, 0.15 + i * (dur * 0.5) / n, 0.15 + i * (dur * 0.5) / n + 0.35), e = outBack(a);
@@ -117,12 +117,12 @@ function drawSceneInner(c: SKRSContext2D, W: number, H: number, t: number, dur: 
       const shown = s.items.filter((_, i) => t > 0.15 + i * (dur * 0.5) / n + 0.2);
       const wins = shown.filter((i) => i.k === "win").length, losses = shown.length - wins;
       const yb = y0 + rows * (ch + 22) + H * 0.05;
-      text(c, `${wins} wins`, W * 0.3, yb, Math.round(W / 10), PAL.win, 800); text(c, `${losses} losses`, W * 0.7, yb, Math.round(W / 10), PAL.loss, 800);
+      if (!s.plain) { text(c, `${wins} wins`, W * 0.3, yb, Math.round(W / 10), PAL.win, 800); text(c, `${losses} losses`, W * 0.7, yb, Math.round(W / 10), PAL.loss, 800); }
       if (s.caption) text(c, s.caption, W / 2, yb + H * 0.07, Math.round(W / 24), PAL.mute, 500, "center", W * 0.9);
       break;
     }
     case "sum": {
-      badge(c, W, H);
+      if (!s.plain) badge(c, W, H);
       const net = s.won - s.lost, per = net / s.trades, pf = s.won / s.lost, maxV = Math.max(s.won, s.lost), bx = W * 0.08, bw = W * 0.84, bh = H * 0.065;
       const bar = (label: string, v: number, y: number, color: string, a: number) => {
         text(c, label, bx, y - 14, Math.round(W / 22), PAL.mute, 600, "left");
@@ -143,11 +143,11 @@ function drawSceneInner(c: SKRSContext2D, W: number, H: number, t: number, dur: 
       break;
     }
     case "kpis": {
-      badge(c, W, H);
+      if (!s.plain) badge(c, W, H);
       const x = W * 0.07, y = H * 0.16, w = W * 0.86, h = H * 0.475, e = outCubic(seg(t, 0, 0.4));
       c.save(); c.globalAlpha = e; rr(c, x, y + (1 - e) * 30, w, h, 26); c.fillStyle = PAL.appBg; c.fill(); c.lineWidth = 3; c.strokeStyle = PAL.appBorder; c.stroke();
       text(c, s.title ?? "Dashboard", x + 36, y + 70 + (1 - e) * 30, Math.round(W / 22), PAL.appFg, 700, "left");
-      text(c, "TradeNotes", x + w - 36, y + 70 + (1 - e) * 30, Math.round(W / 34), PAL.accent, 700, "right"); c.restore();
+      if (!s.plain) text(c, "TradeNotes", x + w - 36, y + 70 + (1 - e) * 30, Math.round(W / 34), PAL.accent, 700, "right"); c.restore();
       // The real app shows this notice above the KPI cards when there are fewer than 30 closed trades.
       let gridTop = y + h * 0.15;
       if (s.note) {
@@ -175,7 +175,7 @@ function drawSceneInner(c: SKRSContext2D, W: number, H: number, t: number, dur: 
       break;
     }
     case "progress": {
-      badge(c, W, H);
+      if (!s.plain) badge(c, W, H);
       const x = W * 0.07, w = W * 0.86, y = H * 0.34, cellW = (w - (s.need - 1) * 6) / s.need, fill = Math.round(s.have * outCubic(seg(t, 0.2, dur * 0.7)));
       text(c, `${fill} of ${s.need} closed trades`, W / 2, H * 0.26, Math.round(W / 14), PAL.text, 800);
       for (let i = 0; i < s.need; i++) { rr(c, x + i * (cellW + 6), y, cellW, H * 0.1, 8); c.fillStyle = i < fill ? PAL.amber : PAL.panel; c.fill(); }

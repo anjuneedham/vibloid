@@ -27,7 +27,8 @@
               "k": "loss"
             }
           ],
-          "caption": "Bet 1: gone overnight"
+          "caption": "Bet 1: gone overnight",
+          "plain": true
         }
       },
       {
@@ -46,7 +47,8 @@
               "k": "loss"
             }
           ],
-          "caption": "Bet 2: China builds its own"
+          "caption": "Bet 2: China builds its own",
+          "plain": true
         }
       },
       {
@@ -69,7 +71,8 @@
               "k": "loss"
             }
           ],
-          "caption": "Bet 3: the world went digital"
+          "caption": "Bet 3: the world went digital",
+          "plain": true
         }
       },
       {
@@ -92,7 +95,7 @@
               "tone": "loss"
             }
           ],
-          "note": "Check latest figures before publishing"
+          "plain": true
         }
       },
       {
@@ -108,7 +111,7 @@
             }
           ],
           "sub": "When it slows, Europe slows.",
-          "badge": true
+          "plain": true
         }
       }
     ],
@@ -132,7 +135,8 @@
             "text": "CARRYING",
             "color": "loss"
           }
-        ]
+        ],
+        "plain": true
       },
       "promise": {
         "kind": "kinetic",
@@ -142,18 +146,44 @@
             "color": "amber"
           }
         ],
-        "sub": "All three are failing."
+        "sub": "All three are failing.",
+        "plain": true
       },
       "cta": {
         "kind": "endcard",
         "title": "COMMENT YOUR GUESS",
         "tagline": "Part 3: the country that went to the IMF.",
-        "small": "NOT financial advice. Commentary and education only."
+        "small": "NOT financial advice. Commentary and education only.",
+        "plain": true,
+        "james": false
       }
     }
   },
   "post": {
     "ytTitle": "Europe's Strongest Economy Just Broke #shorts",
-    "series": "europe-fails-first"
+    "series": "europe-fails-first",
+    "ytDesc": "Cheap Russian gas, cars for China, old-school factories: Germany's three bets are failing and growth has stalled. Commentary only, not financial advice.",
+    "tiktok": "For twenty years this country carried all of Europe. Now it's the one that needs carrying. Not financial advice.",
+    "tags": [
+      "germany economy",
+      "germany recession",
+      "german economy collapse",
+      "europe recession",
+      "which european country will fail first"
+    ],
+    "hashtags": [
+      "#Germany",
+      "#Europe",
+      "#Economy",
+      "#Recession"
+    ]
+  },
+  "audio": {
+    "blocks": [
+      {
+        "text": "For twenty years this country carried all of Europe. Now it's the one that needs carrying. Its whole economy rested on three bets. Bet one: cheap energy from Russia. Gone overnight. Bet two: selling cars to China. Now China builds its own, and they're cheaper. Bet three: factories, the old way, forever. Meanwhile the rest of the world went digital. Its economy has barely grown in years. Major manufacturers are cutting jobs. They called it the engine of Europe. The engine is stalling. It's Germany. And when Germany slows down, every country that sells to it slows down too. Which country gets hit first? Comment your guess. Part three is coming.",
+        "file": "assets/voice/europe-2-germany.mp3"
+      }
+    ]
   }
 }

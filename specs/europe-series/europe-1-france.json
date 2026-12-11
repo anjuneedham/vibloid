@@ -26,7 +26,8 @@
             "Luxury brands",
             "Nuclear power",
             "Top-10 economy"
-          ]
+          ],
+          "plain": true
         }
       },
       {
@@ -49,7 +50,7 @@
               "flag": true
             }
           ],
-          "note": "Check latest figures before publishing"
+          "plain": true
         }
       },
       {
@@ -76,7 +77,8 @@
               "k": "loss"
             }
           ],
-          "caption": "Every budget fight, a new PM"
+          "caption": "Every budget fight, a new PM",
+          "plain": true
         }
       },
       {
@@ -98,7 +100,8 @@
               "text": "LIKE ITALY",
               "color": "amber"
             }
-          ]
+          ],
+          "plain": true
         }
       },
       {
@@ -114,7 +117,7 @@
             }
           ],
           "sub": "Too big to bail out.",
-          "badge": true
+          "plain": true
         }
       }
     ],
@@ -134,7 +137,8 @@
             "text": "ITS BILLS",
             "color": "loss"
           }
-        ]
+        ],
+        "plain": true
       },
       "promise": {
         "kind": "kinetic",
@@ -144,18 +148,44 @@
             "color": "amber"
           }
         ],
-        "sub": "Greece already had its crisis."
+        "sub": "Greece already had its crisis.",
+        "plain": true
       },
       "cta": {
         "kind": "endcard",
         "title": "PART 2 NEXT",
         "tagline": "The engine of Europe is stalling.",
-        "small": "NOT financial advice. Commentary and education only."
+        "small": "NOT financial advice. Commentary and education only.",
+        "plain": true,
+        "james": false
       }
     }
   },
   "post": {
     "ytTitle": "France Is Running Out of Money (Nobody's Talking About It) #shorts",
-    "series": "europe-fails-first"
+    "series": "europe-fails-first",
+    "ytDesc": "France has run a deficit for about 50 years, its debt is above 110% of GDP and governments keep falling. If France needs a rescue, who saves it? Commentary only, not financial advice.",
+    "tiktok": "There's a country in Europe that can't pay its own bills, and it's not the one you think. Not financial advice.",
+    "tags": [
+      "france economy",
+      "france debt crisis",
+      "is france broke",
+      "european debt crisis",
+      "which european country will fail first"
+    ],
+    "hashtags": [
+      "#France",
+      "#Europe",
+      "#Economy",
+      "#Debt"
+    ]
+  },
+  "audio": {
+    "blocks": [
+      {
+        "text": "There's a country in Europe that can't pay its own bills, and it's not the one you think. It's not Greece. Greece already had its crisis. This country has luxury brands, nuclear power, and one of the biggest economies on Earth. But it has spent more than it earns every single year for about half a century. Its debt is now well over a hundred percent of everything the country produces. In just two years it went through several prime ministers, because every time one tried to cut spending, the government fell apart. Credit agencies noticed. They downgraded it. Now investors charge it about as much to borrow as they charge Italy. The country is France. If France ever needs a rescue, Europe has no plan, because France is too big to bail out. Follow, because next I'm showing you the country that's even closer to the edge.",
+        "file": "assets/voice/europe-1-france.mp3"
+      }
+    ]
   }
 }
