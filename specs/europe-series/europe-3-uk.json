@@ -1,0 +1,139 @@
+{
+  "slug": "europe-3-uk",
+  "title": "The country that almost went bankrupt twice",
+  "channel": {
+    "name": "Vibloid",
+    "kind": "attention",
+    "niche": "money"
+  },
+  "style": {
+    "preset": "bold",
+    "accent": "#C8102E",
+    "bg": "#0A0E14"
+  },
+  "body": {
+    "hook": "This country has already had to beg the IMF for money once. And the warning signs are back.",
+    "promise": "In 1976 it ran out of options.",
+    "beats": [
+      {
+        "narration": "It had to borrow from the International Monetary Fund, the lender of last resort, the same one poor countries go to.",
+        "visual_query": "imf",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "typing",
+          "label": "1976",
+          "text": "Loan request: International Monetary Fund",
+          "caption": "The lender of last resort"
+        }
+      },
+      {
+        "narration": "Fast forward to 2022. The government announced one budget, and within days the markets panicked. Pension funds nearly collapsed. The central bank had to step in.",
+        "visual_query": "2022 crisis",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "checklist",
+          "title": "2022, in days",
+          "items": [
+            "One budget announced",
+            "Markets panic",
+            "Pension funds near collapse",
+            "Central bank steps in"
+          ]
+        }
+      },
+      {
+        "narration": "The prime minister lasted forty-nine days. Fewer days than a head of lettuce stayed fresh.",
+        "visual_query": "49 days",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "progress",
+          "have": 49,
+          "need": 365,
+          "caption": "49 days in office"
+        }
+      },
+      {
+        "narration": "Today its debt is around a hundred percent of its economy, and its borrowing costs are among the highest in the developed world.",
+        "visual_query": "debt",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kpis",
+          "title": "Today",
+          "cards": [
+            {
+              "label": "Debt vs GDP",
+              "value": "~100%",
+              "tone": "loss",
+              "flag": true
+            },
+            {
+              "label": "Borrowing cost",
+              "value": "G7 high",
+              "tone": "loss"
+            }
+          ],
+          "note": "Check latest figures before publishing"
+        }
+      },
+      {
+        "narration": "It's the United Kingdom. One of the richest countries in history, and markets still don't trust it.",
+        "visual_query": "reveal",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kinetic",
+          "lines": [
+            {
+              "text": "IT'S THE UK",
+              "color": "loss"
+            }
+          ],
+          "sub": "Rich, and still not trusted.",
+          "badge": true
+        }
+      }
+    ],
+    "cta": "So which fails first? France, Germany, or the UK? Vote in the comments.",
+    "claims": [],
+    "scenes": {
+      "hook": {
+        "kind": "kinetic",
+        "lines": [
+          {
+            "text": "IT BEGGED THE IMF"
+          },
+          {
+            "text": "ONCE ALREADY"
+          },
+          {
+            "text": "THE SIGNS",
+            "color": "amber"
+          },
+          {
+            "text": "ARE BACK",
+            "color": "loss"
+          }
+        ]
+      },
+      "promise": {
+        "kind": "kinetic",
+        "lines": [
+          {
+            "text": "1976",
+            "color": "amber"
+          }
+        ],
+        "sub": "Out of options."
+      },
+      "cta": {
+        "kind": "endcard",
+        "title": "VOTE BELOW",
+        "tagline": "France, Germany or the UK?",
+        "small": "NOT financial advice. Commentary and education only."
+      }
+    }
+  },
+  "post": {
+    "ytTitle": "The Country That Almost Went Bankrupt Twice #shorts",
+    "series": "europe-fails-first"
+  }
+}

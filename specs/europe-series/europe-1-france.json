@@ -1,0 +1,161 @@
+{
+  "slug": "europe-1-france",
+  "title": "France is running out of money",
+  "channel": {
+    "name": "Vibloid",
+    "kind": "attention",
+    "niche": "money"
+  },
+  "style": {
+    "preset": "bold",
+    "accent": "#EF4135",
+    "bg": "#0A0E14"
+  },
+  "body": {
+    "hook": "There's a country in Europe that can't pay its own bills, and it's not the one you think.",
+    "promise": "It's not Greece. Greece already had its crisis.",
+    "beats": [
+      {
+        "narration": "This country has luxury brands, nuclear power, and one of the biggest economies on Earth.",
+        "visual_query": "rich country",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "checklist",
+          "title": "On paper, it's rich",
+          "items": [
+            "Luxury brands",
+            "Nuclear power",
+            "Top-10 economy"
+          ]
+        }
+      },
+      {
+        "narration": "But it has spent more than it earns every single year for about half a century. Its debt is now well over a hundred percent of everything the country produces.",
+        "visual_query": "debt",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kpis",
+          "title": "The problem",
+          "cards": [
+            {
+              "label": "Years of deficits",
+              "value": "~50",
+              "tone": "loss"
+            },
+            {
+              "label": "Debt vs GDP",
+              "value": "110%+",
+              "tone": "loss",
+              "flag": true
+            }
+          ],
+          "note": "Check latest figures before publishing"
+        }
+      },
+      {
+        "narration": "In just two years it went through several prime ministers, because every time one tried to cut spending, the government fell apart.",
+        "visual_query": "governments falling",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "chips",
+          "items": [
+            {
+              "t": "PM 1",
+              "k": "loss"
+            },
+            {
+              "t": "PM 2",
+              "k": "loss"
+            },
+            {
+              "t": "PM 3",
+              "k": "loss"
+            },
+            {
+              "t": "PM 4",
+              "k": "loss"
+            }
+          ],
+          "caption": "Every budget fight, a new PM"
+        }
+      },
+      {
+        "narration": "Credit agencies noticed. They downgraded it. Now investors charge it about as much to borrow as they charge Italy.",
+        "visual_query": "downgrade",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kinetic",
+          "lines": [
+            {
+              "text": "DOWNGRADED",
+              "color": "loss"
+            },
+            {
+              "text": "NOW BORROWS",
+              "color": "amber"
+            },
+            {
+              "text": "LIKE ITALY",
+              "color": "amber"
+            }
+          ]
+        }
+      },
+      {
+        "narration": "The country is France. If France ever needs a rescue, Europe has no plan, because France is too big to bail out.",
+        "visual_query": "reveal",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kinetic",
+          "lines": [
+            {
+              "text": "IT'S FRANCE",
+              "color": "loss"
+            }
+          ],
+          "sub": "Too big to bail out.",
+          "badge": true
+        }
+      }
+    ],
+    "cta": "Follow, because next I'm showing you the country that's even closer to the edge.",
+    "claims": [],
+    "scenes": {
+      "hook": {
+        "kind": "kinetic",
+        "lines": [
+          {
+            "text": "A EUROPEAN COUNTRY"
+          },
+          {
+            "text": "CAN'T PAY"
+          },
+          {
+            "text": "ITS BILLS",
+            "color": "loss"
+          }
+        ]
+      },
+      "promise": {
+        "kind": "kinetic",
+        "lines": [
+          {
+            "text": "NOT GREECE",
+            "color": "amber"
+          }
+        ],
+        "sub": "Greece already had its crisis."
+      },
+      "cta": {
+        "kind": "endcard",
+        "title": "PART 2 NEXT",
+        "tagline": "The engine of Europe is stalling.",
+        "small": "NOT financial advice. Commentary and education only."
+      }
+    }
+  },
+  "post": {
+    "ytTitle": "France Is Running Out of Money (Nobody's Talking About It) #shorts",
+    "series": "europe-fails-first"
+  }
+}

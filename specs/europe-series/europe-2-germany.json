@@ -1,0 +1,159 @@
+{
+  "slug": "europe-2-germany",
+  "title": "Europe's strongest economy just broke",
+  "channel": {
+    "name": "Vibloid",
+    "kind": "attention",
+    "niche": "money"
+  },
+  "style": {
+    "preset": "bold",
+    "accent": "#FFCE00",
+    "bg": "#0A0E14"
+  },
+  "body": {
+    "hook": "For twenty years this country carried all of Europe. Now it's the one that needs carrying.",
+    "promise": "Its whole economy rested on three bets.",
+    "beats": [
+      {
+        "narration": "Bet one: cheap energy from Russia. Gone overnight.",
+        "visual_query": "energy",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "chips",
+          "items": [
+            {
+              "t": "Cheap Russian gas",
+              "k": "loss"
+            }
+          ],
+          "caption": "Bet 1: gone overnight"
+        }
+      },
+      {
+        "narration": "Bet two: selling cars to China. Now China builds its own, and they're cheaper.",
+        "visual_query": "cars china",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "chips",
+          "items": [
+            {
+              "t": "Cheap Russian gas",
+              "k": "loss"
+            },
+            {
+              "t": "Cars to China",
+              "k": "loss"
+            }
+          ],
+          "caption": "Bet 2: China builds its own"
+        }
+      },
+      {
+        "narration": "Bet three: factories, the old way, forever. Meanwhile the rest of the world went digital.",
+        "visual_query": "factories",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "chips",
+          "items": [
+            {
+              "t": "Cheap Russian gas",
+              "k": "loss"
+            },
+            {
+              "t": "Cars to China",
+              "k": "loss"
+            },
+            {
+              "t": "Old-school factories",
+              "k": "loss"
+            }
+          ],
+          "caption": "Bet 3: the world went digital"
+        }
+      },
+      {
+        "narration": "Its economy has barely grown in years. Major manufacturers are cutting jobs. They called it the engine of Europe. The engine is stalling.",
+        "visual_query": "stalling",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kpis",
+          "title": "The engine",
+          "cards": [
+            {
+              "label": "Growth",
+              "value": "~0%",
+              "tone": "loss",
+              "flag": true
+            },
+            {
+              "label": "Factory jobs",
+              "value": "Cutting",
+              "tone": "loss"
+            }
+          ],
+          "note": "Check latest figures before publishing"
+        }
+      },
+      {
+        "narration": "It's Germany. And when Germany slows down, every country that sells to it slows down too.",
+        "visual_query": "reveal",
+        "visual_type": "scene",
+        "scene": {
+          "kind": "kinetic",
+          "lines": [
+            {
+              "text": "IT'S GERMANY",
+              "color": "loss"
+            }
+          ],
+          "sub": "When it slows, Europe slows.",
+          "badge": true
+        }
+      }
+    ],
+    "cta": "Which country gets hit first? Comment your guess. Part three is coming.",
+    "claims": [],
+    "scenes": {
+      "hook": {
+        "kind": "kinetic",
+        "lines": [
+          {
+            "text": "IT CARRIED EUROPE"
+          },
+          {
+            "text": "FOR 20 YEARS"
+          },
+          {
+            "text": "NOW IT NEEDS",
+            "color": "amber"
+          },
+          {
+            "text": "CARRYING",
+            "color": "loss"
+          }
+        ]
+      },
+      "promise": {
+        "kind": "kinetic",
+        "lines": [
+          {
+            "text": "3 BETS",
+            "color": "amber"
+          }
+        ],
+        "sub": "All three are failing."
+      },
+      "cta": {
+        "kind": "endcard",
+        "title": "COMMENT YOUR GUESS",
+        "tagline": "Part 3: the country that went to the IMF.",
+        "small": "NOT financial advice. Commentary and education only."
+      }
+    }
+  },
+  "post": {
+    "ytTitle": "Europe's Strongest Economy Just Broke #shorts",
+    "series": "europe-fails-first"
+  }
+}
