@@ -8,6 +8,7 @@ import { packagingJob } from "./packaging";
 import { uploadJob } from "./upload";
 import { pullAnalyticsJob, weeklyReportJob } from "./analytics";
 import { produceJob } from "./produce";
+import { polishVoiceJob } from "./polishVoice";
 
 export const handlers: Record<string, Handler> = {
   ingest_source: (job) => ingestSource(job),
@@ -18,6 +19,7 @@ export const handlers: Record<string, Handler> = {
   package_project: packagingJob,
   upload_video: uploadJob,
   produce_project: produceJob,
+  polish_voice: polishVoiceJob,
   pull_analytics: pullAnalyticsJob,
   weekly_report: weeklyReportJob,
 };

@@ -35,7 +35,7 @@ type Spec = {
   style?: { preset?: "andrew" | "bold"; accent?: string; bg?: string; tp?: number };
   body: unknown;
   /** Optional pre-made voice (e.g. ElevenLabs blocks). Each block's text must be the script parts, in order, joined by spaces. */
-  audio?: { blocks: { text: string; file: string }[] };
+  audio?: { blocks: { text: string; file: string }[]; /** true for your own mic recordings: denoise/EQ/compress/normalize first */ polish?: boolean };
   datasets?: { name: string; source: string; kind?: "ohlc" | "series"; csv?: string; points?: any[]; as_of?: string }[];
   post: { ytTitle: string; ytDesc: string; tiktok: string; tags: string[]; hashtags: string[] };
 };
@@ -75,7 +75,7 @@ for (const file of files) {
 
   const style = { captions: spec.style?.preset ?? ("bold" as const), highlight: accent, dipColor: bg ?? "#0A0F1A", dipS: 0.22, lufs: -16, tp: spec.style?.tp ?? -1.8, crf: 20, endHoldS: 2 };
   const t0 = Date.now();
-  const tl = await assembleProject(project.id, { style, ...(spec.audio ? { tts: new PrerecordedTTSProvider(spec.audio.blocks.map((b) => ({ text: b.text, file: path.resolve(b.file) }))) } : {}) });
+  const tl = await assembleProject(project.id, { style, ...(spec.audio ? { tts: new PrerecordedTTSProvider(spec.audio.blocks.map((b) => ({ text: b.text, file: path.resolve(b.file) })), { polish: spec.audio.polish }) } : {}) });
   const r = await renderProject(project.id, "final");
   const dir = path.resolve("output/shorts", spec.slug);
   fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });

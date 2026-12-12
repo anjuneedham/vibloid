@@ -1,5 +1,6 @@
 import { run, probeDuration } from "../media";
 import type { TTSProvider, TTSResult } from "./tts";
+import { polishVoice, type PolishOptions } from "../voicePolish";
 
 /**
  * Plays audio you generated elsewhere (e.g. ElevenLabs "blocks": one generation per ~15 s of narration) through the normal pipeline.
@@ -13,7 +14,20 @@ const norm = (s: string) => s.replace(/\s+/g, " ").trim();
 export class PrerecordedTTSProvider implements TTSProvider {
   private cursor: { block: number; pos: number } = { block: 0, pos: 0 };
   private cache = new Map<string, { dur: number; env: { t: number; db: number }[] }>();
-  constructor(private blocks: Block[]) {}
+  private polished = false;
+  /** opts.polish: run each block through the voice-polish chain once before cutting (for your own mic recordings). */
+  constructor(private blocks: Block[], private opts: { polish?: boolean | PolishOptions } = {}) {}
+
+  private async polishAll() {
+    if (this.polished || !this.opts.polish) return;
+    const o = typeof this.opts.polish === "object" ? this.opts.polish : {};
+    this.blocks = await Promise.all(this.blocks.map(async (b) => {
+      const out = b.file.replace(/\.\w+$/, "") + ".polished.wav";
+      await polishVoice(b.file, out, o);
+      return { ...b, file: out };
+    }));
+    this.polished = true;
+  }
 
   /** Loudness envelope (dB RMS per 20 ms hop), used to put each cut at the quietest moment near a sentence boundary. */
   private async info(file: string) {
@@ -33,6 +47,7 @@ export class PrerecordedTTSProvider implements TTSProvider {
   }
 
   async synthesize(text: string, outPath: string): Promise<TTSResult> {
+    await this.polishAll();
     const want = norm(text);
     // find this part inside the current (or a later) block, in order
     for (let b = this.cursor.block; b < this.blocks.length; b++) {
