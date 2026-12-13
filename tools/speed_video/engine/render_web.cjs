@@ -30,12 +30,18 @@ async function grab(p, t, q = 0.93) {
     const f0 = w * per, f1 = Math.min(nf, f0 + per); if (f0 >= f1) return;
     const part = `${out}.part${w}.mp4`; parts[w] = part;
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', part]);
-    const p = await page(browser);
+    let p = await page(browser);
     for (let f = f0; f < f1; f++) {
-      const buf = await grab(p, start + f / fps);
+      if ((f - f0) % 600 === 599) { await p.close().catch(() => { }); p = await page(browser); } // recycle to keep memory flat
+      let buf;
+      for (let tries = 0; ; tries++) {
+        try { buf = await grab(p, start + f / fps); break; }
+        catch (e) { if (tries > 3) throw e; console.log(`worker ${w} frame ${f} retry: ${String(e.message).slice(0, 80)}`); await p.close().catch(() => { }); p = await page(browser); }
+      }
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
       if (w === 0 && f % 300 === 0) console.log(`progress ${Math.round(100 * f / f1)}%`);
     }
+    await p.close().catch(() => { });
     ff.stdin.end(); await new Promise(r => ff.on('close', r));
   }));
   await browser.close();
