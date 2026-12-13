@@ -10,3 +10,4 @@ next-env.d.ts
 models/
 output/
 __pycache__/
+tools/speed_video/engine/bed.mp3

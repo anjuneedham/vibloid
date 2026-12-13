@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speed video editor</title>
+<meta name="claude:search" content="A video preview and editor for an 8-minute animated YouTube video in a blue blueprint style with orange flip counters. Play and scrub the animation with music and sound effects, pick a scene, and change its on-screen words and numbers live. Load your own voiceover to hear it in sync, then copy your edits. Like a simple timeline video editor or motion-graphics previewer.">
+<style>
+@font-face{font-family:Cond;font-weight:600;src:url(fonts/barlow-condensed-latin-600-normal.woff2)}
+@font-face{font-family:Cond;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:Mono;font-weight:800;src:url(fonts/jetbrains-mono-latin-800-normal.woff2)}
+:root{color-scheme:dark;--bg:#061433;--panel:#0B2F6E;--line:#2A5AA8;--ink:#F2F2EE;--dim:#9DB8E6;--or:#FF6A13}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Cond,system-ui,sans-serif;overflow-x:clip}
+header{display:flex;align-items:baseline;gap:12px;padding:14px 20px 6px;flex-wrap:wrap}
+h1{font-size:34px;line-height:1.05;margin:0;font-weight:800}
+header p{margin:0;color:var(--dim);font-size:16px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;padding:8px 20px 20px;max-width:1700px;margin:auto}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr)}}
+#stage{position:relative;background:#000;border:2px solid var(--line);border-radius:8px;overflow:hidden}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9}
+#caption{position:absolute;left:0;right:0;bottom:6%;text-align:center;font:600 clamp(14px,2vw,26px)/1.3 Cond;padding:0 10%;text-shadow:0 2px 8px #000;pointer-events:none}
+#bar{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+button,.file{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;font:700 16px Cond;min-height:44px;padding:0 16px;cursor:pointer}
+button:hover,.file:hover{border-color:var(--or)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,.file:focus-within{outline:3px solid var(--or);outline-offset:2px}
+#play{background:var(--or);border-color:var(--or);color:#061433;min-width:96px}
+#time{font:500 16px Mono;color:var(--dim)}
+#track{position:relative;height:56px;margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;cursor:pointer;touch-action:none}
+.seg{position:absolute;top:0;bottom:0;border-right:1px solid var(--bg);display:flex;align-items:flex-end;padding:0 3px 4px;font:600 12px Cond;color:var(--dim);overflow:hidden;white-space:nowrap}
+.seg.sel{background:rgba(255,106,19,.22);color:var(--ink)}
+#head{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--or);box-shadow:0 0 10px var(--or);pointer-events:none}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 90px);overflow:auto}
+aside h2{margin:0;font-size:24px;line-height:1.1}
+.meta{font:500 13px Mono;color:var(--dim)}
+label{display:block;font-weight:600;font-size:15px;color:var(--dim);margin-bottom:4px}
+input[type=text],textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px;font:16px Cond}
+textarea{min-height:90px;resize:vertical;font-family:system-ui,sans-serif;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.vol{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:15px}
+input[type=range]{accent-color:var(--or)}
+.file input{position:absolute;opacity:0;width:1px}
+.file{display:inline-flex;align-items:center;position:relative}
+#out{font:13px Mono;min-height:120px}
+#msg{color:var(--or);font-size:15px;min-height:1.2em}
+.note{color:var(--dim);font-size:14px;margin:0}
+@media (prefers-reduced-motion:reduce){#head{transition:none}}
+</style></head>
+<body>
+<header><h1>Speed Is a Secret Genius</h1><p>Preview and edit · 8:00 · Blueprint Velocity style</p></header>
+<main>
+<section>
+  <div id="stage"><canvas id="c" width="1920" height="1080"></canvas><div id="caption"></div></div>
+  <div id="bar">
+    <button id="play">Play</button>
+    <button id="back" aria-label="Back 5 seconds">−5s</button>
+    <button id="fwd" aria-label="Forward 5 seconds">+5s</button>
+    <span id="time">0:00.0 / 8:00</span>
+    <label class="vol">Music <input id="vm" type="range" min="0" max="1" step="0.05" value="0.8"></label>
+    <label class="vol">Voice <input id="vv" type="range" min="0" max="1" step="0.05" value="1"></label>
+    <label class="vol"><input id="cap" type="checkbox"> Show script</label>
+    <span class="file">Load my voiceover<input id="vo" type="file" accept="audio/*"></span>
+  </div>
+  <div id="track"><div id="head"></div></div>
+  <p class="note">Click the track to jump. Space plays/pauses, ← → step a scene. Your edits stay in this browser.</p>
+</section>
+<aside>
+  <div><h2 id="sTitle">Scene</h2><div class="meta" id="sMeta"></div></div>
+  <div id="fields"></div>
+  <div><label for="sText">Voiceover line (reference)</label><textarea id="sText" readonly></textarea></div>
+  <div class="row"><button id="copy">Copy my edits</button><button id="reset">Reset scene</button><button id="resetAll">Reset all</button></div>
+  <div id="msg" role="status"></div>
+  <div><label for="out">Edits (send these to Claude to render the final)</label><textarea id="out" readonly></textarea></div>
+</aside>
+</main>
+<audio id="bed" src="bed.mp3" preload="auto"></audio>
+<audio id="voice" preload="auto"></audio>
+<script src="timeline.js"></script>
+<script src="style.js"></script>
+<script src="scenes.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const ORIG = JSON.parse(JSON.stringify(TL));
+const KEY = 'speed-editor-edits-v1';
+const FIELDS = { title: 'Title', val: 'Counter number', label: 'Counter label', num: 'Card number', lines: 'Big text lines (one per line)', items: 'Bullet items (one per line)', note: 'Small note', a: 'Loop left word', b: 'Loop right word' };
+let t = 0, playing = false, sel = 0, last = 0;
+const fmt = x => { const d = Math.round(x * 10); return `${Math.floor(d / 600)}:${String(Math.floor(d / 10) % 60).padStart(2, '0')}.${d % 10}`; };
+
+function loadEdits() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } }
+function saveEdits(e) { try { localStorage.setItem(KEY, JSON.stringify(e)); } catch {} }
+let edits = loadEdits();
+function apply() {
+  TL.forEach((s, i) => { s.vis = JSON.parse(JSON.stringify(ORIG[i].vis)); s.sec = ORIG[i].sec; const e = edits[i]; if (e) { if (e.sec != null) s.sec = e.sec; Object.assign(s.vis, e.vis || {}); } });
+  $('out').value = Object.keys(edits).length ? JSON.stringify(edits, null, 1) : '';
+}
+function setEdit(i, k, v) {
+  edits[i] = edits[i] || { vis: {} };
+  if (k === 'sec') edits[i].sec = v; else edits[i].vis[k] = v;
+  saveEdits(edits); apply(); draw();
+}
+function track() {
+  const tr = $('track'); tr.querySelectorAll('.seg').forEach(n => n.remove());
+  TL.forEach((s, i) => { const d = document.createElement('div'); d.className = 'seg' + (i === sel ? ' sel' : ''); d.style.left = (s.t0 / TOTAL * 100) + '%'; d.style.width = (s.dur / TOTAL * 100) + '%'; d.textContent = s.vis.title || s.vis.val || s.vis.lines?.[0] || s.vis.k; d.title = `${i + 1}. ${s.sec}`; tr.insertBefore(d, $('head')); });
+}
+function panel() {
+  const s = TL[sel], f = $('fields');
+  $('sTitle').textContent = `Scene ${sel + 1} · ${s.sec}`;
+  $('sMeta').textContent = `${fmt(s.t0)} – ${fmt(s.t0 + s.dur)} · type: ${s.vis.k}`;
+  $('sText').value = s.text;
+  const rows = [['sec', 'Section label', s.sec]];
+  for (const k in FIELDS) if (s.vis[k] != null) rows.push([k, FIELDS[k], Array.isArray(s.vis[k]) ? s.vis[k].join('\n') : s.vis[k]]);
+  f.innerHTML = '';
+  rows.forEach(([k, name, v]) => {
+    const w = document.createElement('div'), id = 'f_' + k, multi = k === 'lines' || k === 'items';
+    const lab = document.createElement('label'); lab.htmlFor = id; lab.textContent = name;
+    const inp = document.createElement(multi ? 'textarea' : 'input'); if (!multi) inp.type = 'text'; inp.id = id; inp.value = v;
+    inp.addEventListener('input', () => setEdit(sel, k, multi ? inp.value.split('\n').filter(Boolean) : inp.value));
+    w.append(lab, inp); f.append(w);
+  });
+}
+function select(i, jump) { sel = Math.max(0, Math.min(TL.length - 1, i)); if (jump) seek(TL[sel].t0 + 0.6); track(); panel(); }
+function draw() {
+  renderFrame(Math.min(t, TOTAL - 0.01));
+  $('time').textContent = `${fmt(t)} / ${fmt(TOTAL)}`;
+  $('head').style.left = (t / TOTAL * 100) + '%';
+  const s = sceneAt(t); if (s.i !== sel) { sel = s.i; track(); panel(); }
+  $('caption').textContent = $('cap').checked && t >= s.t0 + 0.1 ? s.text : '';
+}
+function seek(x) { t = Math.max(0, Math.min(TOTAL, x)); for (const a of [$('bed'), $('voice')]) if (a.src) try { a.currentTime = t; } catch {} draw(); }
+function loop(now) {
+  if (!playing) return;
+  const a = $('bed'); t = (a.readyState > 1 && !a.paused) ? a.currentTime : t + (now - last) / 1000; last = now;
+  if (t >= TOTAL) { pause(); t = TOTAL; }
+  draw(); requestAnimationFrame(loop);
+}
+async function play() {
+  playing = true; $('play').textContent = 'Pause'; last = performance.now();
+  for (const a of [$('bed'), $('voice')]) if (a.src) { try { a.currentTime = t; await a.play(); } catch {} }
+  requestAnimationFrame(loop);
+}
+function pause() { playing = false; $('play').textContent = 'Play'; $('bed').pause(); $('voice').pause(); }
+
+$('play').addEventListener('click', () => playing ? pause() : play());
+$('back').addEventListener('click', () => seek(t - 5));
+$('fwd').addEventListener('click', () => seek(t + 5));
+$('vm').addEventListener('input', e => $('bed').volume = +e.target.value);
+$('vv').addEventListener('input', e => $('voice').volume = +e.target.value);
+$('cap').addEventListener('change', draw);
+$('vo').addEventListener('change', e => { const f = e.target.files[0]; if (!f) return; $('voice').src = URL.createObjectURL(f); $('voice').currentTime = t; $('msg').textContent = `Voiceover loaded: ${f.name}`; });
+const tr = $('track');
+const scrub = e => { const r = tr.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * TOTAL); };
+tr.addEventListener('pointerdown', e => { tr.setPointerCapture(e.pointerId); scrub(e); tr.onpointermove = scrub; });
+tr.addEventListener('pointerup', () => { tr.onpointermove = null; });
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,textarea')) return;
+  if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); }
+  if (e.key === 'ArrowRight') select(sel + 1, true);
+  if (e.key === 'ArrowLeft') select(sel - 1, true);
+});
+$('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText($('out').value || '{}'); $('msg').textContent = 'Copied. Paste it to Claude to render the final.'; } catch { $('out').select(); $('msg').textContent = 'Select the edits box and copy it.'; } });
+$('reset').addEventListener('click', () => { delete edits[sel]; saveEdits(edits); apply(); panel(); draw(); });
+$('resetAll').addEventListener('click', () => { edits = {}; saveEdits(edits); apply(); panel(); draw(); $('msg').textContent = 'All edits cleared.'; });
+$('bed').volume = 0.8;
+document.fonts.ready.then(() => { apply(); track(); panel(); seek(1.2); });
+}
+</script>
+</body></html>
