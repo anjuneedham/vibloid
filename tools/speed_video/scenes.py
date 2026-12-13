@@ -5,14 +5,14 @@ Timing is derived from word count and scaled to TARGET seconds.
 """
 
 TARGET = 480.0  # 8:00
-LEAD_IN = 0.8
+LEAD_IN = 0.15
 WPS = 2.42  # words/sec, a comfortable voiceover pace
 
 S = [
  # ---- HOOK ----
- dict(sec="HOOK", text="In 1995, one programmer was given ten days to build a brand-new programming language. Ten days.",
-      vis=dict(k="counter", val="10", label="DAYS", shape="screen"), sfx=["flap@0.6"], hook=True),
- dict(sec="HOOK", text="That language is JavaScript. Today it runs on almost every website on Earth, including the one you're watching right now. Not ten years. Not ten months. Ten days.",
+ dict(sec="HOOK", text="Ten days. That's all it took one programmer to build the code running on almost every website you'll visit today.",
+      vis=dict(k="counter", val="10", label="DAYS", shape="screen", settled=True), sfx=["slam"], hook=True),
+ dict(sec="HOOK", text="The year was 1995. The code was JavaScript. And it's still everywhere, including the page you're watching this on. Not ten years. Not ten months. Ten days.",
       vis=dict(k="typing"), sfx=["keys"], hook=True),
  dict(sec="HOOK", text="In 1943, a small team at Lockheed was asked for a jet fighter. They had a prototype ready in one hundred and forty-three days.",
       vis=dict(k="counter", val="143", label="DAYS", shape="jet"), sfx=["scratch", "flap@0.5"], hook=True),

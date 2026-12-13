@@ -141,7 +141,7 @@ def door():
 def build_sfx():
     buf = np.zeros(N)
     hook_end = max(s["t0"] + s["dur"] - s.get("pause", 0) for s in SC if s.get("hook"))
-    t = 0.5
+    t = 1.0
     while t < hook_end:
         add(buf, t, tick(), 0.35 if int(t) % 2 else 0.5)
         t += 1.0
@@ -151,7 +151,11 @@ def build_sfx():
         for e in s.get("sfx", []):
             name, _, at = e.partition("@")
             when = t0 + (dur - 1.0 if at == "end" else float(at) * dur if at else 0.0)
-            if name == "flap": add(buf, when, flap(), 0.55)
+            if name == "slam":
+                add(buf, 0.0, boom(), 1.0)
+                add(buf, 0.0, band(rng.standard_normal(int(0.25 * SR)), 1500, 9000) * np.exp(-tarr(0.25) * 18), 0.8)
+                add(buf, 0.3, flap(0.35), 0.5)
+            elif name == "flap": add(buf, when, flap(), 0.55)
             elif name == "whoosh": add(buf, max(0, t0 - 0.2), whoosh(), 0.7)
             elif name == "boom": add(buf, when, boom(), 0.9)
             elif name == "riser": add(buf, when - 1.6, riser(2.0), 0.35)

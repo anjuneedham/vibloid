@@ -230,7 +230,7 @@ def paint(img, d, sc, t):
         shape = v.get("shape", "none")
         if shape != "none":
             draw_shape(d, shape, (180, 260, 860, 760), ramp(T, 0.1, min(3.0, dur * 0.6)))
-            counter(d, 1340, 470, v["val"], ramp(T, 0.3, 2.0), size=150, frm=v.get("frm"), label=v.get("label"), seed=sc["i"])
+            counter(d, 1340, 470, v["val"], (1.0 if v.get("settled") else ramp(T, 0.3, 2.0)), size=150, frm=v.get("frm"), label=v.get("label"), seed=sc["i"])
             if v.get("fly"):
                 fx = -400 + ramp(p, 0.55, 0.95) * (W + 800)
                 draw_shape(d, "jet", (fx, 820, fx + 300, 920), 1.0, ORANGE, 3, dims=False)
@@ -428,6 +428,60 @@ def paint(img, d, sc, t):
 SCENES, _ = timeline()
 
 
+def intro(scene_img, t):
+    """First second: a giant '10' slams in with a flash, shockwave, shake and radial speed lines."""
+    img = make_bg_cached().copy()
+    d = ImageDraw.Draw(img)
+    cx, cy = W // 2, H // 2 - 40
+    rnd = random.Random(int(t * 48))
+    sh = max(0.0, 1 - t / 0.5) * 28
+    ox, oy = rnd.uniform(-sh, sh), rnd.uniform(-sh, sh)
+    # radial speed lines converging on center
+    for k in range(48):
+        a = k * 2 * math.pi / 48 + 0.05 * math.sin(k)
+        r1 = 260 + 900 * ease(min(1, t / 0.35)) + (k % 5) * 30
+        r0 = r1 + 260 + (k % 3) * 120
+        col = ORANGE if k % 4 == 0 else LINE
+        d.line([(cx + math.cos(a) * r1, cy + math.sin(a) * r1), (cx + math.cos(a) * r0, cy + math.sin(a) * r0)], fill=col, width=4 if k % 4 else 7)
+    # shockwave rings
+    for j, delay in enumerate((0.0, 0.12)):
+        tt = t - delay
+        if 0 < tt < 0.7:
+            rr = 120 + tt * 1900
+            wv = max(1, int(16 * (1 - tt / 0.7)))
+            d.ellipse([cx - rr, cy - rr * 0.62, cx + rr, cy + rr * 0.62], outline=ORANGE if j == 0 else LINE, width=wv)
+    # the number: slams from 3x to 1x in 0.18s
+    sc = 1 + 2.0 * (1 - ease(min(1, t / 0.18)))
+    m = ease((t - 0.72) / 0.3) if t > 0.72 else 0.0  # fly to the counter slot
+    sc *= 1 - m * 0.73
+    cx, cy = cx + (1340 - cx) * m, cy + (474 - cy) * m
+    size = int(560 * sc)
+    f = F(size, True)
+    txt = "10"
+    if size < 2200:
+        d.text((cx + ox + 14, cy + oy + 14), txt, font=f, fill=(5, 15, 40), anchor="mm")
+        d.text((cx + ox, cy + oy), txt, font=f, fill=ORANGE, anchor="mm")
+    if t > 0.3:
+        a = ease((t - 0.3) / 0.15)
+        d.text((cx + ox, cy + (330 - 180 * m) + oy + (1 - a) * 40), "DAYS", font=F(int(130 - 78 * m)), fill=mix(BLUE, LINE, a), anchor="mm")
+    # flash
+    if t < 0.12:
+        img = Image.blend(img, Image.new("RGB", (W, H), (255, 236, 210)), 0.85 * (1 - t / 0.12))
+    # hand off to the normal first scene
+    if t > 0.98:
+        img = Image.blend(img, scene_img, ease((t - 0.98) / 0.12))
+    return img
+
+
+_BG = []
+
+
+def make_bg_cached():
+    if not _BG:
+        _BG.append(make_bg())
+    return _BG[0]
+
+
 def frame_at(bg, t):
     sc = SCENES[-1]
     for s in SCENES:
@@ -439,7 +493,9 @@ def frame_at(bg, t):
     paint(img, d, sc, t - sc["t0"])
     # global fade in/out
     total = SCENES[-1]["t0"] + SCENES[-1]["dur"]
-    g = min(1.0, t / 0.6, max(0.0, (total - t) / 1.5))
+    if t < 1.1:
+        img = intro(img, t)
+    g = min(1.0, max(0.0, (total - t) / 1.5))
     if g < 1:
         img = Image.blend(Image.new("RGB", (W, H), (0, 0, 0)), img, g)
     return img
