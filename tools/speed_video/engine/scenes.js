@@ -109,7 +109,7 @@ P.big = (ctx, s, T) => {
   const v = s.vis, L = v.lines, y0 = H / 2 - (L.length - 1) * 75 + 30;
   L.forEach((ln, i) => kinetic(ctx, ln, W / 2, y0 + i * 150, 130, T - 0.15 - i * 0.35, { accent: v.accent === i ? ln.split(' ').map((_, k) => k) : [], glow: v.accent === i }));
   const u = ramp(T, 0.9, 1.6); ctx.save(); ctx.fillStyle = C.orange; ctx.shadowColor = C.orange; ctx.shadowBlur = 20; ctx.fillRect(W / 2 - 520 * u, y0 + L.length * 150 - 80, 1040 * u, 7); ctx.restore();
-  if (v.accent === 1 && s.i === 5) { const tt = T - 0.5; if (tt > 0 && tt < 1) for (let j = 0; j < 2; j++) { const rr = 100 + (tt - j * 0.1) * 1600; ctx.save(); ctx.strokeStyle = hexA(j ? C.line : C.orange, 1 - tt); ctx.lineWidth = 8 * (1 - tt); ctx.beginPath(); ctx.ellipse(W / 2, H / 2, rr, rr * 0.55, 0, 0, 7); ctx.stroke(); ctx.restore(); } }
+  if (v.accent === 1 && s.i === 5) { const tt = T - 0.5; if (tt > 0 && tt < 1) for (let j = 0; j < 2; j++) { const rr = Math.max(1, 100 + (tt - j * 0.1) * 1600); ctx.save(); ctx.strokeStyle = hexA(j ? C.line : C.orange, 1 - tt); ctx.lineWidth = 8 * (1 - tt); ctx.beginPath(); ctx.ellipse(W / 2, H / 2, rr, rr * 0.55, 0, 0, 7); ctx.stroke(); ctx.restore(); } }
   if (s.i === 4) { drawPolys(ctx, SH.brain, [W / 2 - 110, 120, W / 2 + 110, 300], ramp(T, 0.2, 2), { width: 3, color: C.dim }); const bulb = ramp(T, 2.2, 2.6); ctx.save(); ctx.globalAlpha = bulb; ctx.fillStyle = C.amber; ctx.shadowColor = C.amber; ctx.shadowBlur = 60; ctx.beginPath(); ctx.arc(W / 2, 210, 22, 0, 7); ctx.fill(); ctx.restore(); }
   if (v.note) label(ctx, v.note, W / 2, H - 170, 30, C.dim, 'center', 500, 'Mono', ramp(T, 1.2, 2));
 };

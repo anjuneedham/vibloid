@@ -1,6 +1,10 @@
 // Blueprint Velocity: the channel's reusable visual language.
 // Every primitive here is deterministic in time t, so any frame can be rendered independently.
 const W = 1920, H = 1080;
+// never let a negative radius throw mid-render
+{ const e = CanvasRenderingContext2D.prototype.ellipse, a = CanvasRenderingContext2D.prototype.arc;
+  CanvasRenderingContext2D.prototype.ellipse = function (x, y, rx, ry, ...r) { return e.call(this, x, y, Math.max(0, rx), Math.max(0, ry), ...r); };
+  CanvasRenderingContext2D.prototype.arc = function (x, y, rad, ...r) { return a.call(this, x, y, Math.max(0, rad), ...r); }; }
 const C = {
   blue: '#0B2F6E', deep: '#051840', line: '#F2F2EE', dim: '#7FA3D8', grid: '#1D4890',
   grid2: '#2A5AA8', orange: '#FF6A13', amber: '#FFB067', ink: '#0A1630',
