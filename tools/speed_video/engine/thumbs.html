@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cond;font-weight:600;src:url(fonts/barlow-condensed-latin-600-normal.woff2)}
+@font-face{font-family:Cond;font-weight:800;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:Mono;font-weight:800;src:url(fonts/jetbrains-mono-latin-800-normal.woff2)}
+body{margin:0;background:#000}
+</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<canvas id="t" width="1920" height="1080"></canvas>
+<script src="timeline.js"></script>
+<script src="style.js"></script>
+<script src="scenes.js"></script>
+<script>
+// Thumbnails built to common YouTube/vidIQ guidance: 16:9, one focal point, 2-3 words max,
+// text readable at phone size, high contrast, nothing important in the bottom-right timestamp zone.
+const T = document.getElementById('t'), Q = T.getContext('2d');
+function base() {
+  Q.setTransform(1, 0, 0, 1, 0, 0); Q.clearRect(0, 0, W, H); drawBG(Q, 0);
+  const v = Q.createRadialGradient(W * 0.5, H * 0.5, 200, W * 0.5, H * 0.5, W * 0.75);
+  v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(2,8,28,0.75)'); Q.fillStyle = v; Q.fillRect(0, 0, W, H);
+}
+function big(s, x, y, size, color, align = 'left', glowOn = true) {
+  Q.save(); Q.font = font(size, 800); Q.textAlign = align; Q.textBaseline = 'alphabetic';
+  Q.lineJoin = 'round'; Q.strokeStyle = '#020A1E'; Q.lineWidth = size * 0.09; Q.strokeText(s, x, y);
+  Q.fillStyle = '#020A1E'; Q.fillText(s, x + size * 0.03, y + size * 0.04);
+  if (glowOn) { Q.shadowColor = color; Q.shadowBlur = size * 0.25; }
+  Q.fillStyle = color; Q.fillText(s, x, y); Q.restore();
+}
+function streaks(seed, y0, y1, xEnd) {
+  const r = rng(seed); Q.save();
+  for (let k = 0; k < 22; k++) { const y = y0 + r() * (y1 - y0), L = 300 + r() * 900, x = xEnd - r() * 200; Q.strokeStyle = r() < 0.4 ? C.orange : hexA(C.line, 0.7); Q.lineWidth = 3 + r() * 7; Q.lineCap = 'round'; Q.globalAlpha = 0.5 + r() * 0.5; Q.beginPath(); Q.moveTo(x - L, y); Q.lineTo(x, y); Q.stroke(); }
+  Q.restore();
+}
+const D = {
+  A() { // 143 DAYS + jet ripping across
+    base(); streaks(3, 560, 860, 1500);
+    Q.save(); Q.translate(1350, 700); Q.rotate(-0.18); drawPolys(Q, SH.jet, [-560, -300, 560, 300], 1, { width: 11, pen: false }); Q.restore();
+    flap(Q, 520, 330, '143', 1, 300, {});
+    big('DAYS', 520, 760, 260, C.line, 'center');
+    big('TO BUILD A JET', 520, 900, 92, C.orange, 'center');
+  },
+  B() { // NOT SMARTER. FASTER.
+    base(); streaks(8, 600, 1000, 1300);
+    const cx = 1470, cy = 520, R = 330;
+    glow(Q, C.line, 16, () => { Q.beginPath(); Q.arc(cx, cy, R, 0, 7); });
+    Q.fillStyle = C.line; Q.fillRect(cx - 50, cy - R - 80, 100, 60);
+    for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6; Q.strokeStyle = C.line; Q.lineWidth = 10; Q.beginPath(); Q.moveTo(cx + Math.cos(a) * (R - 60), cy + Math.sin(a) * (R - 60)); Q.lineTo(cx + Math.cos(a) * (R - 20), cy + Math.sin(a) * (R - 20)); Q.stroke(); }
+    glow(Q, C.orange, 22, () => { Q.beginPath(); Q.moveTo(cx, cy); Q.lineTo(cx + 200, cy - 170); });
+    Q.fillStyle = C.orange; Q.beginPath(); Q.arc(cx, cy, 30, 0, 7); Q.fill();
+    big('NOT SMARTER.', 90, 340, 200, C.line, 'left', false);
+    Q.save(); Q.strokeStyle = C.orange; Q.lineWidth = 26; Q.lineCap = 'round'; Q.shadowColor = C.orange; Q.shadowBlur = 30; Q.beginPath(); Q.moveTo(80, 275); Q.lineTo(1080, 255); Q.stroke(); Q.restore();
+    big('FASTER.', 90, 720, 380, C.orange);
+  },
+  C() { // 10 DAYS + code
+    base(); streaks(5, 200, 900, 1900);
+    Q.save(); Q.translate(1380, 470); Q.rotate(0.05);
+    drawPolys(Q, SH.screen, [-470, -380, 470, 420], 1, { width: 10, pen: false });
+    Q.font = font(92, 800, 'Mono'); Q.fillStyle = C.orange; Q.shadowColor = C.orange; Q.shadowBlur = 30; Q.fillText('ship();', -300, -120);
+    Q.fillStyle = C.line; Q.shadowColor = C.line; Q.shadowBlur = 20; Q.fillText('learn();', -300, 20); Q.fillText('repeat;', -300, 160); Q.restore();
+    flap(Q, 450, 380, '10', 1, 380, {});
+    big('DAYS', 450, 900, 280, C.line, 'center');
+  },
+};
+window.makeThumb = k => { D[k](); return T.toDataURL('image/jpeg', 0.9).slice(23); };
+</script></body></html>
