@@ -23,7 +23,16 @@ export type Scene = (
   | { kind: "typing"; text: string; label?: string; caption?: string }
   | { kind: "checklist"; items: string[]; title?: string }
   | { kind: "dots"; total: number; label: string; caption?: string }
+  // Kinetic typography: words pop in one by one across the scene (= the voice line), in chunks of up to 3; emphasis words get the accent + a swipe bar.
+  | { kind: "words"; text: string; emphasis?: string[]; sub?: string }
+  // Animated data stories. `source` is required and always drawn on screen; "illustration" marks made-up example numbers as such.
+  | { kind: "counter"; from?: number; to: number; prefix?: string; suffix?: string; decimals?: number; label: string; sub?: string; tone?: "win" | "loss" | "accent"; source: string }
+  | { kind: "compare"; title?: string; bars: { label: string; value: number; display?: string; tone?: "win" | "loss" | "accent" | "mute" }[]; note?: string; source: string }
+  | { kind: "growth"; title?: string; points: { t: string; v: number }[]; prefix?: string; suffix?: string; decimals?: number; markers?: { at: number; text: string }[]; source: string }
 ) & { theme?: Theme };
+
+/** True if a data scene's source marks its numbers as an example, not real data. */
+export const isIllustration = (src: string) => /^illustrat/i.test(src.trim());
 
 export type JamesPose = "wave" | "write" | "think";
 /** James the stickman (same drawing as the TradeNotes site mascot), centred at (cx, cy), `h` pixels tall. Animated by t seconds. */
@@ -79,6 +88,25 @@ function badge(c: SKRSContext2D, W: number, H: number, a = 1) {
 }
 const tone = (t?: string) => (t === "win" ? PAL.win : t === "loss" ? PAL.loss : PAL.appFg);
 const col = (n?: string) => (n === "amber" ? PAL.amber : n === "loss" ? PAL.loss : n === "win" ? PAL.win : PAL.text);
+
+const toneCol = (t?: string) => (t === "win" ? PAL.win : t === "loss" ? PAL.loss : t === "mute" ? PAL.mute : PAL.amber);
+const num = (v: number, d = 0) => v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+/** Source line (or an ILLUSTRATION pill) under data scenes, kept above the caption box. */
+function sourceLine(c: SKRSContext2D, W: number, H: number, src: string, y = H * 0.545) {
+  if (isIllustration(src)) {
+    const s = "ILLUSTRATION · EXAMPLE NUMBERS, NOT REAL DATA", size = Math.round(W / 40);
+    c.font = `700 ${size}px ${FONT}`; const w = c.measureText(s).width + size * 2, h = size * 2.1;
+    rr(c, (W - w) / 2, y - h * 0.7, w, h, h / 2); c.lineWidth = 2; c.strokeStyle = PAL.mute; c.stroke();
+    text(c, s, W / 2, y + h * 0.02, size, PAL.mute, 700);
+  } else text(c, `Source: ${src}`, W / 2, y, Math.round(W / 38), PAL.mute, 500, "center", W * 0.9);
+}
+/** Split into chunks of <= 3 words, breaking after punctuation. */
+export function wordChunks(textIn: string): string[][] {
+  const out: string[][] = []; let cur: string[] = [];
+  for (const w of textIn.split(/\s+/).filter(Boolean)) { cur.push(w); if (cur.length === 3 || /[.,!?;:]$/.test(w)) { out.push(cur); cur = []; } }
+  if (cur.length) out.push(cur);
+  return out;
+}
 
 /** Draw one frame. t = seconds into the scene, dur = scene length. Exported for tests. */
 export function drawScene(c: SKRSContext2D, W: number, H: number, t: number, dur: number, s: Scene) {
@@ -226,6 +254,84 @@ function drawSceneInner(c: SKRSContext2D, W: number, H: number, t: number, dur: 
       text(c, `${filled}/${n}`, W / 2, H * 0.5, Math.round(W / 6), PAL.text, 800);
       text(c, s.label, W / 2, H * 0.5 + W * 0.09, Math.round(W / 22), PAL.mute, 600, "center", W * 0.86);
       if (s.caption) { c.save(); c.globalAlpha = seg(t, dur * 0.6, dur * 0.85); text(c, s.caption, W / 2, H * 0.6, Math.round(W / 20), PAL.amber, 700, "center", W * 0.86); c.restore(); }
+      break;
+    }
+    case "words": {
+      const chunks = wordChunks(s.text), total = chunks.reduce((a, ch) => a + ch.length, 0), span = Math.max(0.5, dur * 0.9);
+      const emph = new Set((s.emphasis ?? []).map((w) => w.toLowerCase().replace(/[^a-z0-9$%]/g, "")));
+      const isE = (w: string) => emph.has(w.toLowerCase().replace(/[^a-z0-9$%]/g, ""));
+      let before = 0, ci = 0;
+      for (let k = 0; k < chunks.length; k++) { if (t >= ((before) / total) * span) ci = k; before += chunks[k].length; }
+      const startIdx = chunks.slice(0, ci).reduce((a, ch) => a + ch.length, 0);
+      const size = Math.round(W / 7.2), cy = H * 0.34;
+      // previous chunk drifts up and fades
+      if (ci > 0) {
+        const tIn = (startIdx / total) * span, a = 1 - seg(t, tIn, tIn + 0.25);
+        if (a > 0) { c.save(); c.globalAlpha = a * 0.35; text(c, chunks[ci - 1].join(" ").toUpperCase(), W / 2, cy - size * 1.1 - (1 - a) * 40, Math.round(size * 0.55), PAL.mute, 800, "center", W * 0.9); c.restore(); }
+      }
+      // current chunk: lay words out on one line (shrink to fit), each pops in at its own time
+      const words = chunks[ci].map((w) => w.toUpperCase());
+      c.font = `800 ${size}px ${FONT}`;
+      const space = size * 0.28, widths = words.map((w) => c.measureText(w).width), full = widths.reduce((a, b) => a + b, 0) + space * (words.length - 1);
+      const k = Math.min(1, (W * 0.9) / full), fs = Math.floor(size * k);
+      let x = W / 2 - (full * k) / 2;
+      words.forEach((w, j) => {
+        const tW = ((startIdx + j) / total) * span, a = seg(t, tW, tW + 0.18), e = outBack(a), ww = widths[j] * k;
+        if (a > 0) {
+          const em = isE(chunks[ci][j]);
+          if (em) { const bar = outCubic(seg(t, tW + 0.08, tW + 0.32)); c.fillStyle = PAL.amber; c.globalAlpha = 0.22; rr(c, x - fs * 0.08, cy - fs * 0.86, (ww + fs * 0.16) * bar, fs * 1.08, fs * 0.14); c.fill(); c.globalAlpha = 1; }
+          c.save(); c.translate(x + ww / 2, cy - fs * 0.32); const sc = 0.6 + 0.4 * e * (em ? 1.06 : 1); c.scale(sc, sc); c.globalAlpha = clamp(a * 2);
+          text(c, w, 0, fs * 0.32, fs, em ? PAL.amber : PAL.text, 800, "center"); c.restore();
+        }
+        x += ww + space * k;
+      });
+      if (s.sub) { c.save(); c.globalAlpha = seg(t, dur * 0.75, dur * 0.95); text(c, s.sub, W / 2, cy + size * 0.95, Math.round(W / 22), PAL.mute, 500, "center", W * 0.86); c.restore(); }
+      break;
+    }
+    case "counter": {
+      const from = s.from ?? 0, e = outCubic(seg(t, 0.15, Math.max(0.6, dur * 0.7))), v = from + (s.to - from) * e;
+      const color = toneCol(s.tone);
+      c.save(); c.globalAlpha = seg(t, 0, 0.3); text(c, s.label.toUpperCase(), W / 2, H * 0.22, Math.round(W / 20), PAL.mute, 700, "center", W * 0.9); c.restore();
+      const pop = t > dur * 0.7 ? 1 + 0.04 * Math.sin(Math.min(1, (t - dur * 0.7) * 4) * Math.PI) : 1;
+      c.save(); c.translate(W / 2, H * 0.36); c.scale(pop, pop);
+      text(c, `${s.prefix ?? ""}${num(v, s.decimals ?? 0)}${s.suffix ?? ""}`, 0, 0, Math.round(W / 4.6), color, 800, "center", W * 0.94); c.restore();
+      if (s.sub) { c.save(); c.globalAlpha = seg(t, dur * 0.6, dur * 0.85); text(c, s.sub, W / 2, H * 0.44, Math.round(W / 21), PAL.text, 600, "center", W * 0.88); c.restore(); }
+      sourceLine(c, W, H, s.source, H * 0.515);
+      break;
+    }
+    case "compare": {
+      if (s.title) { c.save(); c.globalAlpha = seg(t, 0, 0.3); text(c, s.title.toUpperCase(), W / 2, H * 0.17, Math.round(W / 17), PAL.text, 800, "center", W * 0.9); c.restore(); }
+      const n = s.bars.length, maxV = Math.max(...s.bars.map((b) => Math.abs(b.value)), 1e-9), x = W * 0.08, w = W * 0.84;
+      const top = H * 0.22, avail = H * 0.27, slot = avail / n, bh = Math.min(H * 0.05, slot * 0.42);
+      s.bars.forEach((b, i) => {
+        const t0 = 0.2 + i * Math.min(0.6, dur * 0.18), g = outCubic(seg(t, t0, t0 + Math.max(0.5, dur * 0.35))), y = top + i * slot + slot * 0.42, col2 = toneCol(b.tone);
+        c.save(); c.globalAlpha = clamp(seg(t, t0 - 0.1, t0 + 0.15) * 1.5);
+        text(c, b.label, x, y - bh * 0.35, Math.round(W / 24), PAL.text, 700, "left", w * 0.6);
+        rr(c, x, y, w, bh, bh / 2); c.fillStyle = PAL.panel; c.fill();
+        const bw = Math.max(bh, (w * Math.abs(b.value) * g) / maxV); rr(c, x, y, bw, bh, bh / 2); c.fillStyle = col2; c.fill();
+        const shown = b.display && g >= 0.999 ? b.display : num(b.value * g, Number.isInteger(b.value) ? 0 : 2);
+        text(c, shown, x + w, y - bh * 0.35, Math.round(W / 17), col2, 800, "right"); c.restore();
+      });
+      if (s.note) { c.save(); c.globalAlpha = seg(t, dur * 0.65, dur * 0.85); text(c, s.note, W / 2, H * 0.505, Math.round(W / 24), PAL.amber, 700, "center", W * 0.88); c.restore(); }
+      sourceLine(c, W, H, s.source, H * 0.548);
+      break;
+    }
+    case "growth": {
+      if (s.title) { c.save(); c.globalAlpha = seg(t, 0, 0.3); text(c, s.title.toUpperCase(), W / 2, H * 0.17, Math.round(W / 17), PAL.text, 800, "center", W * 0.9); c.restore(); }
+      const pts = s.points, n = pts.length, x0 = W * 0.1, x1 = W * 0.9, y0 = H * 0.24, y1 = H * 0.47;
+      const lo = Math.min(0, ...pts.map((q) => q.v)), hi = Math.max(...pts.map((q) => q.v)), X = (i: number) => x0 + (i / Math.max(1, n - 1)) * (x1 - x0), Y = (v: number) => y1 - ((v - lo) / (hi - lo || 1)) * (y1 - y0);
+      const pr = outCubic(seg(t, 0.2, Math.max(0.8, dur * 0.75))) * (n - 1), last = Math.floor(pr), fr = pr - last;
+      c.strokeStyle = "rgba(255,255,255,.08)"; c.lineWidth = 2; c.beginPath(); c.moveTo(x0, y1); c.lineTo(x1, y1); c.stroke();
+      const tipX = last >= n - 1 ? X(n - 1) : X(last) + (X(last + 1) - X(last)) * fr, tipV = last >= n - 1 ? pts[n - 1].v : pts[last].v + (pts[last + 1].v - pts[last].v) * fr;
+      const area = c.createLinearGradient(0, y0, 0, y1); area.addColorStop(0, PAL.amber + "55"); area.addColorStop(1, PAL.amber + "00");
+      c.beginPath(); c.moveTo(X(0), Y(pts[0].v)); for (let i = 1; i <= Math.min(last, n - 1); i++) c.lineTo(X(i), Y(pts[i].v)); c.lineTo(tipX, Y(tipV));
+      c.lineJoin = "round"; c.lineCap = "round"; c.strokeStyle = PAL.amber; c.lineWidth = Math.max(6, W / 140); c.stroke();
+      c.lineTo(tipX, y1); c.lineTo(X(0), y1); c.closePath(); c.fillStyle = area; c.fill();
+      c.beginPath(); c.arc(tipX, Y(tipV), W / 70, 0, Math.PI * 2); c.fillStyle = PAL.text; c.fill();
+      text(c, `${s.prefix ?? ""}${num(tipV, s.decimals ?? 0)}${s.suffix ?? ""}`, Math.min(W * 0.8, Math.max(W * 0.2, tipX)), Math.max(y0 - 10, Y(tipV) - W / 22), Math.round(W / 15), PAL.text, 800);
+      text(c, pts[0].t, x0, y1 + W / 22, Math.round(W / 34), PAL.mute, 600, "left"); text(c, pts[n - 1].t, x1, y1 + W / 22, Math.round(W / 34), PAL.mute, 600, "right");
+      for (const m of s.markers ?? []) { if (pr < m.at) continue; const a = seg(pr, m.at, m.at + 0.6); c.save(); c.globalAlpha = a; c.fillStyle = PAL.text; c.beginPath(); c.arc(X(m.at), Y(pts[Math.min(n - 1, Math.round(m.at))].v), W / 90, 0, Math.PI * 2); c.fill(); text(c, m.text, X(m.at), Y(pts[Math.min(n - 1, Math.round(m.at))].v) + W / 14, Math.round(W / 32), PAL.mute, 700, "center", W * 0.4); c.restore(); }
+      sourceLine(c, W, H, s.source, H * 0.548);
       break;
     }
     case "james": {

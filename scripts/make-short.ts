@@ -37,6 +37,8 @@ type Spec = {
   /** Optional pre-made voice (e.g. ElevenLabs blocks). Each block's text must be the script parts, in order, joined by spaces. */
   audio?: { blocks: { text: string; file: string }[]; /** true for your own mic recordings: denoise/EQ/compress/normalize first */ polish?: boolean };
   datasets?: { name: string; source: string; kind?: "ohlc" | "series"; csv?: string; points?: any[]; as_of?: string }[];
+  /** One entry per claim with needs_source, in order: where you verified it. Resolves that fact-check item (shown in POST-COPY.md). */
+  sources?: { source: string; url?: string }[];
   post: { ytTitle: string; ytDesc: string; tiktok: string; tags: string[]; hashtags: string[] };
 };
 
@@ -69,7 +71,12 @@ for (const file of files) {
   const parsed = ScriptBody.parse(body);
 
   const project = await createProject({ title: spec.title, format: "short", topic: spec.title, channelId: channel.id });
-  const script = await saveScript(project.id, parsed);
+  const { buildFactItems } = await import("../src/lib/scripts");
+  const items = buildFactItems(parsed, channel).map((it) => {
+    const k = it.kind === "claim" ? Number(it.id.split("-")[1]) : -1, src = spec.sources?.[k];
+    return src ? { ...it, resolved: true, source: src.url ? `${src.source} (${src.url})` : src.source } : it;
+  });
+  const script = await saveScript(project.id, parsed, items);
   const blockers = renderBlockers(script.body, script.fact_check_items, channel);
   if (blockers.length) throw new Error(`${spec.slug} is blocked by the platform's own checks: ${blockers.join("; ")}`);
 
@@ -113,6 +120,9 @@ ${spec.post.hashtags.join(" ")} #shorts
 
 ## TikTok
 **Caption:** ${spec.post.tiktok} ${spec.post.hashtags.slice(0, 3).join(" ")}
+
+## Sources (for the description / pinned comment)
+${items.filter((i) => i.kind === "claim").map((i) => `- ${i.text} — ${i.source ?? "UNVERIFIED"}`).join("\n") || "- none"}
 
 ## Before you post
 - [ ] You approve every claim in the script. Nothing here promises income; keep it that way if you edit.

@@ -1,0 +1,64 @@
+{
+  "slug": "rich-pay-zero-tax",
+  "title": "Buy, Borrow, Die: how Elon Musk paid $0 in federal income tax (legally)",
+  "channel": { "name": "Vibloid Money", "kind": "attention", "niche": "money" },
+  "style": { "preset": "bold", "accent": "#F2B01E", "bg": "#0A0F1A" },
+  "body": {
+    "hook": "In 2018, Elon Musk paid zero dollars in federal income tax.",
+    "promise": "And it was completely legal. Here is the three step playbook.",
+    "beats": [
+      {
+        "narration": "Step one. Buy. Musk's wealth is mostly stock. Stock that grows but is never sold is not taxed.",
+        "visual_query": "stock grows unsold", "visual_type": "scene",
+        "scene": { "kind": "growth", "title": "Step 1: Buy and hold", "points": [{ "t": "Year 0", "v": 1 }, { "t": "", "v": 1.8 }, { "t": "", "v": 3.2 }, { "t": "", "v": 5.5 }, { "t": "", "v": 7.4 }, { "t": "Year 20", "v": 10 }], "prefix": "$", "suffix": "B", "markers": [{ "at": 5, "text": "Never sold = no tax" }], "source": "Illustration" }
+      },
+      {
+        "narration": "Step two. Borrow. He has pledged shares as collateral for loans. A loan is not income, so it is not taxed.",
+        "visual_query": "loan is not income", "visual_type": "scene",
+        "scene": { "kind": "words", "text": "Step 2: Borrow. A loan is not income.", "emphasis": ["borrow.", "not"] }
+      },
+      {
+        "narration": "Step three. Die. Heirs inherit the shares at today's value, so the lifetime gain is never taxed as income.",
+        "visual_query": "step up in basis", "visual_type": "scene",
+        "scene": { "kind": "words", "text": "Step 3: Die. The gain resets to zero.", "emphasis": ["die.", "zero."] }
+      },
+      {
+        "narration": "ProPublica found Musk's true tax rate from 2014 to 2018 was just over three percent of his new wealth.",
+        "visual_query": "true tax rate", "visual_type": "scene",
+        "scene": { "kind": "counter", "to": 3.27, "decimals": 2, "suffix": "%", "label": "Musk's true tax rate, 2014-2018", "sub": "taxes paid ÷ wealth gained", "source": "ProPublica, June 2021" }
+      },
+      {
+        "narration": "The typical American household paid fourteen percent of its income.",
+        "visual_query": "household vs richest", "visual_type": "scene",
+        "scene": { "kind": "compare", "title": "Who pays more?", "bars": [{ "label": "Typical household (tax ÷ income)", "value": 14, "display": "14%", "tone": "mute" }, { "label": "25 richest (tax ÷ wealth growth)", "value": 3.4, "display": "3.4%", "tone": "accent" }], "note": "Different measures. That is the loophole.", "source": "ProPublica, June 2021" }
+      }
+    ],
+    "cta": "To be fair, Musk said he paid over eleven billion dollars for 2021 after selling stock. Follow for more money explained. Not financial advice.",
+    "claims": [
+      { "text": "Elon Musk paid no federal income tax in 2018.", "needs_source": true },
+      { "text": "Musk has pledged Tesla shares as collateral for personal loans.", "needs_source": true },
+      { "text": "Inherited assets get a stepped-up cost basis (the gain during the owner's life is not taxed as income).", "needs_source": true },
+      { "text": "Musk's true tax rate 2014-2018 was 3.27%; the 25 richest Americans' was 3.4%; the median household paid 14% of income in federal taxes.", "needs_source": true },
+      { "text": "Musk said he would pay over $11 billion in taxes for 2021.", "needs_source": true }
+    ],
+    "scenes": {
+      "hook": { "kind": "words", "text": "Elon Musk paid $0 in federal income tax.", "emphasis": ["$0"] },
+      "promise": { "kind": "kinetic", "lines": [{ "text": "COMPLETELY" }, { "text": "LEGAL", "color": "amber" }], "sub": "Buy. Borrow. Die." },
+      "cta": { "kind": "endcard", "title": "MONEY, EXPLAINED", "tagline": "Follow for the next one.", "small": "Educational only. Not financial or tax advice.", "james": false }
+    }
+  },
+  "sources": [
+    { "source": "ProPublica, 'The Secret IRS Files', June 8 2021", "url": "https://www.propublica.org/article/the-secret-irs-files-trove-of-never-before-seen-records-reveal-how-the-wealthiest-avoid-income-tax" },
+    { "source": "Tesla annual proxy statement (pledged shares disclosure)", "url": "https://ir.tesla.com/#quarterly-disclosure" },
+    { "source": "26 U.S. Code § 1014 (basis of property acquired from a decedent)", "url": "https://www.law.cornell.edu/uscode/text/26/1014" },
+    { "source": "ProPublica, 'The Secret IRS Files', June 8 2021", "url": "https://www.propublica.org/article/the-secret-irs-files-trove-of-never-before-seen-records-reveal-how-the-wealthiest-avoid-income-tax" },
+    { "source": "Elon Musk on Twitter/X, Dec 19 2021 ('I will pay over $11 billion in taxes this year')" }
+  ],
+  "post": {
+    "ytTitle": "Buy, Borrow, Die: How Musk Paid $0 Tax (Legally)",
+    "ytDesc": "How the richest Americans legally pay so little income tax: buy assets, borrow against them, and pass them on with a stepped-up basis. Numbers from ProPublica's 2021 IRS files. This explains how the system works; it is not tax advice.",
+    "tiktok": "Elon Musk paid $0 federal income tax in 2018. Legally. Here's the 3-step playbook. Not financial advice.",
+    "tags": ["buy borrow die", "elon musk taxes", "how the rich avoid taxes", "step up in basis", "money explained", "propublica irs files"],
+    "hashtags": ["#money", "#taxes", "#elonmusk", "#personalfinance"]
+  }
+}

@@ -94,3 +94,30 @@ describe("caption files for upload", () => {
     expect(vtt).toMatch(/00:00:00\.000 --> \d\d:\d\d:\d\d\.\d{3}/);
   });
 });
+
+describe("kinetic typography + data story scenes", () => {
+  const draw = (s: Scene, t: number, dur = 4) => { const c = createCanvas(270, 480), x = c.getContext("2d") as any; x.setTransform(0.25, 0, 0, 0.25, 0, 0); drawScene(x, 1080, 1920, t, dur, s); return c; };
+  const lit = (c: { getContext(t: "2d"): any }) => { const d = c.getContext("2d").getImageData(0, 0, 270, 480).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] + d[i + 1] + d[i + 2] > 300) n++; return n; };
+  it("chunks words in threes, breaking at punctuation", async () => {
+    const { wordChunks } = await import("../src/lib/scenes");
+    expect(wordChunks("Step 2: Borrow. A loan is not income.")).toEqual([["Step", "2:"], ["Borrow."], ["A", "loan", "is"], ["not", "income."]]);
+  });
+  it("words reveal over time", () => {
+    const s: Scene = { kind: "words", text: "Elon Musk paid $0 in tax.", emphasis: ["$0"] };
+    expect(lit(draw(s, 0))).toBe(0);
+    expect(lit(draw(s, 3.5))).toBeGreaterThan(0);
+  });
+  it("data scenes draw for every kind, including the illustration label", () => {
+    const scenes: Scene[] = [
+      { kind: "counter", to: 3.27, decimals: 2, suffix: "%", label: "rate", source: "ProPublica" },
+      { kind: "compare", bars: [{ label: "a", value: 14 }, { label: "b", value: 3.4 }], source: "ProPublica" },
+      { kind: "growth", points: [{ t: "0", v: 1 }, { t: "1", v: 5 }], source: "Illustration" },
+    ];
+    for (const s of scenes) expect(lit(draw(s, 3.5))).toBeGreaterThan(100);
+  });
+  it("marks illustration sources", async () => {
+    const { isIllustration } = await import("../src/lib/scenes");
+    expect(isIllustration("Illustration")).toBe(true);
+    expect(isIllustration("ProPublica")).toBe(false);
+  });
+});
