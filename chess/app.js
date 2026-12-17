@@ -22,11 +22,12 @@ class Engine {
     this.send('isready'); await this.waitFor(l => l === 'readyok');
   }
   // Serialized search. Resolves with {lines:[{multipv,depth,score:{cp|mate},pv:[uci]}], bestmove}
-  analyse(fen, { depth = 18, multipv = 1, onInfo } = {}) {
+  analyse(fen, { depth = 18, multipv = 1, onInfo, isStale } = {}) {
     const run = async () => {
       this.cancelled = false;
       this.send(`setoption name MultiPV value ${multipv}`);
       this.send('isready'); await this.waitFor(l => l === 'readyok');
+      if (isStale && isStale()) return { lines: [], bestmove: null, stale: true };
       const lines = [];
       const onLine = (l) => {
         if (!l.startsWith('info') || !l.includes(' pv ')) return;
@@ -109,7 +110,7 @@ function loadGame(chess, startFen) {
 }
 function headerLine() {
   const h = state.headers || {};
-  if (!h.White) return '';
+  if (!h.White || h.White === '?') return '';
   return `<div><b>${esc(h.White)}</b> (${esc(h.WhiteElo || '?')}) vs <b>${esc(h.Black)}</b> (${esc(h.BlackElo || '?')}) — ${esc(h.Result || '')} <span class="muted">${esc(h.Date || '')}</span></div>`;
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -136,7 +137,6 @@ function lastMoveSquares() {
 }
 
 /* ---------------- Board rendering ---------------- */
-const GLYPH = { k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟' };
 const FILES = 'abcdefgh';
 function render() {
   const c = currentChess();
@@ -153,7 +153,7 @@ function render() {
     if (state.sel === sq) d.classList.add('sel');
     if (targets.includes(sq)) d.classList.add('tgt');
     const p = c.get(sq);
-    if (p) d.innerHTML = `<span class="pc ${p.color}">${GLYPH[p.type]}</span>`;
+    if (p) d.innerHTML = `<span class="pc ${p.color}${p.type}"></span>`;
     if (r === 7) d.innerHTML += `<span class="coord f">${FILES[file]}</span>`;
     if (f === 0) d.innerHTML += `<span class="coord r">${rank}</span>`;
     d.onclick = () => onSquare(sq, c);
@@ -215,7 +215,11 @@ function renderMoves() {
   if (state.vari.length) h += `<span></span><span class="muted" style="grid-column:span 2">Exploring variation (${state.vari.length} moves) — ◀ to go back</span>`;
   el.innerHTML = h;
   el.querySelectorAll('.mv').forEach(m => m.onclick = () => goto(+m.dataset.i));
-  el.querySelector('.cur')?.scrollIntoView({ block: 'nearest' });
+  const cur = el.querySelector('.cur');
+  if (cur) { // scroll only the move list, never the page
+    const t = cur.offsetTop - el.offsetTop;
+    if (t < el.scrollTop || t > el.scrollTop + el.clientHeight - cur.offsetHeight) el.scrollTop = t - el.clientHeight / 2;
+  }
 }
 function goto(i) { state.vari = []; state.sel = null; state.idx = Math.max(0, Math.min(state.main.length, i)); render(); }
 
@@ -230,6 +234,7 @@ async function startLive() {
   const depth = +$('depth').value + 4, multipv = +$('multipv').value;
   await engine.analyse(fen, {
     depth, multipv,
+    isStale: () => token !== liveToken,
     onInfo: (lines) => {
       if (token !== liveToken) return;
       showLines(lines, fen, turn);

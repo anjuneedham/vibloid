@@ -12,4 +12,4 @@ New Project → import this repo → set **Root Directory** to `chess`, Framewor
 
 Local: serve the folder with any static server (multi-threading needs the same two headers).
 
-Engine: stockfish.js 19.0.2 (GPLv3, see `engine/Copying.txt`). Board logic: chess.js 1.4.0 (BSD-2).
+Engine: stockfish.js 19.0.2 (GPLv3, see `engine/Copying.txt`). Board logic: chess.js 1.4.0 (BSD-2). Pieces: cburnett set by Colin M.L. Burnett (CC BY-SA 3.0), from @lichess-org/chessground.
