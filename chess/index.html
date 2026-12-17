@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess Analysis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Chess Analysis</h1>
+  <span id="engineStatus" class="muted">Loading Stockfish…</span>
+</header>
+
+<main>
+  <section class="left">
+    <div class="board-wrap">
+      <div id="evalbar"><div id="evalfill"></div><span id="evaltext">0.0</span></div>
+      <div id="board"></div>
+    </div>
+    <div class="nav">
+      <button id="first" title="Start (Home)">⏮</button>
+      <button id="prev" title="Back (←)">◀</button>
+      <button id="next" title="Forward (→)">▶</button>
+      <button id="last" title="End (End)">⏭</button>
+      <button id="flip" title="Flip board (F)">⇅</button>
+    </div>
+    <div id="lines" class="panel"></div>
+  </section>
+
+  <section class="right">
+    <div class="panel">
+      <div class="tabs">
+        <button data-tab="pgn" class="active">PGN</button>
+        <button data-tab="lichess">Lichess</button>
+        <button data-tab="chesscom">Chess.com</button>
+        <button data-tab="fen">FEN</button>
+      </div>
+      <div class="tab" id="tab-pgn">
+        <textarea id="pgnInput" placeholder="Paste a PGN here…"></textarea>
+        <button id="loadPgn">Load PGN</button>
+      </div>
+      <div class="tab hidden" id="tab-lichess">
+        <input id="lichessUser" placeholder="Lichess username">
+        <button id="fetchLichess">Fetch recent games</button>
+      </div>
+      <div class="tab hidden" id="tab-chesscom">
+        <input id="chesscomUser" placeholder="Chess.com username">
+        <button id="fetchChesscom">Fetch recent games</button>
+      </div>
+      <div class="tab hidden" id="tab-fen">
+        <input id="fenInput" placeholder="FEN">
+        <button id="loadFen">Set position</button>
+      </div>
+      <div id="gameList"></div>
+    </div>
+
+    <div class="panel">
+      <div class="row">
+        <label>Depth <input id="depth" type="number" min="8" max="30" value="18"></label>
+        <label>Lines <input id="multipv" type="number" min="1" max="5" value="3"></label>
+        <button id="analyze" class="primary">Analyze full game</button>
+        <button id="stop">Stop</button>
+      </div>
+      <progress id="progress" value="0" max="1" class="hidden"></progress>
+      <div id="summary"></div>
+      <canvas id="graph" height="110"></canvas>
+    </div>
+
+    <div class="panel"><div id="moves"></div></div>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
