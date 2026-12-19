@@ -69,7 +69,7 @@ const cpOf = (s) => s.mate !== undefined ? (s.mate > 0 ? 10000 - s.mate : -10000
 const winPct = (s) => { const cp = Math.max(-1000, Math.min(1000, cpOf(s))); return 50 + 50 * (2 / (1 + Math.exp(-0.00368208 * cp)) - 1); };
 const fmtScore = (s) => s.mate !== undefined ? (s.mate === 0 ? '#' : `${s.mate > 0 ? '' : '-'}M${Math.abs(s.mate)}`) : `${s.cp > 0 ? '+' : ''}${(s.cp / 100).toFixed(2)}`;
 const moveAccuracy = (drop) => Math.max(0, Math.min(100, 103.1668 * Math.exp(-0.04354 * drop) - 3.1669));
-function classify(drop, isBest) {
+function baseClass(drop, isBest) {
   if (isBest) return 'best';
   if (drop < 2) return 'excellent';
   if (drop < 5) return 'good';
@@ -77,7 +77,36 @@ function classify(drop, isBest) {
   if (drop < 20) return 'mistake';
   return 'blunder';
 }
-const SYM = { best: '★', excellent: '!', good: '', inaccuracy: '?!', mistake: '?', blunder: '??' };
+// Chess.com-style move ratings: icon, label, colour
+const KINDS = {
+  brilliant:  { sym: '!!', label: 'Brilliant',  color: '#1baca6' },
+  great:      { sym: '!',  label: 'Great',      color: '#5c8bb0' },
+  best:       { sym: '★',  label: 'Best',       color: '#81b64c' },
+  excellent:  { sym: '👍', label: 'Excellent',  color: '#81b64c' },
+  good:       { sym: '✓',  label: 'Good',       color: '#95b776' },
+  book:       { sym: '📖', label: 'Book',       color: '#a88865' },
+  inaccuracy: { sym: '?!', label: 'Inaccuracy', color: '#f7c631' },
+  mistake:    { sym: '?',  label: 'Mistake',    color: '#ffa459' },
+  miss:       { sym: '✗',  label: 'Miss',       color: '#ff7769' },
+  blunder:    { sym: '??', label: 'Blunder',    color: '#fa412d' },
+};
+const KIND_ORDER = Object.keys(KINDS);
+const badge = (k, cls = 'badge') => `<span class="${cls}" style="background:${KINDS[k].color}" title="${KINDS[k].label}">${KINDS[k].sym}</span>`;
+const VAL = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 };
+function material(c, color) {
+  let s = 0;
+  for (const row of c.board()) for (const p of row) if (p) s += (p.color === color ? 1 : -1) * VAL[p.type];
+  return s;
+}
+// Estimated performance rating from accuracy (rough fit to Chess.com Game Review; an estimate only)
+function estRating(acc) {
+  const pts = [[0, 100], [40, 250], [50, 400], [60, 700], [70, 1000], [75, 1250], [80, 1500], [85, 1800], [90, 2150], [93, 2400], [96, 2700], [100, 3100]];
+  for (let i = 1; i < pts.length; i++) if (acc <= pts[i][0]) {
+    const [x0, y0] = pts[i - 1], [x1, y1] = pts[i];
+    return Math.round((y0 + (acc - x0) / (x1 - x0) * (y1 - y0)) / 50) * 50;
+  }
+  return 3100;
+}
 
 /* ---------------- State ---------------- */
 const $ = (id) => document.getElementById(id);
@@ -111,7 +140,7 @@ function loadGame(chess, startFen) {
 function headerLine() {
   const h = state.headers || {};
   if (!h.White || h.White === '?') return '';
-  return `<div><b>${esc(h.White)}</b> (${esc(h.WhiteElo || '?')}) vs <b>${esc(h.Black)}</b> (${esc(h.BlackElo || '?')}) — ${esc(h.Result || '')} <span class="muted">${esc(h.Date || '')}</span></div>`;
+  return `<div><b>${esc(h.White)}</b> (${esc(h.WhiteElo || '?')}) vs <b>${esc(h.Black)}</b> (${esc(h.BlackElo || '?')}) — ${esc(h.Result || '')} <span class="muted">${esc((h.Date || '').includes('?') ? '' : h.Date)}</span></div>`;
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -163,6 +192,13 @@ function render() {
   renderMoves();
   const ev = state.vari.length ? null : state.evals[state.idx];
   if (ev) { setEvalBar(ev.score); drawArrow(ev.best); }
+  const rv = !state.vari.length && state.idx > 0 ? state.review[state.idx - 1] : null;
+  if (rv) {
+    const to = state.main[state.idx - 1].uci.slice(2, 4);
+    const [x, y] = sqXY(to);
+    board.insertAdjacentHTML('beforeend', `<div class="sqbadge" style="left:${(x + 50) / 8}%;top:${(y - 50) / 8}%">${badge(rv.cls, 'badge big')}</div>`);
+  }
+  $('comment').innerHTML = rv ? commentFor(state.idx - 1, rv) : '';
   if (!state.reviewing) startLive();
 }
 
@@ -208,8 +244,8 @@ function renderMoves() {
   for (let i = 0; i < state.main.length; i++) {
     if (i % 2 === 0) h += `<span class="no">${Math.floor(i / 2) + 1}.</span>`;
     const rv = state.review[i];
-    const cls = rv ? `<span class="cls ${rv.cls}">${SYM[rv.cls]}</span>` : '';
-    h += `<span class="mv ${state.idx === i + 1 && !state.vari.length ? 'cur' : ''} ${rv ? rv.cls : ''}" data-i="${i + 1}">${state.main[i].san}${cls}</span>`;
+    const cls = rv ? badge(rv.cls) : '';
+    h += `<span class="mv ${state.idx === i + 1 && !state.vari.length ? 'cur' : ''}" data-i="${i + 1}">${cls}${state.main[i].san}</span>`;
   }
   if (state.main.length % 2 === 1) h += '<span></span>';
   if (state.vari.length) h += `<span></span><span class="muted" style="grid-column:span 2">Exploring variation (${state.vari.length} moves) — ◀ to go back</span>`;
@@ -274,10 +310,10 @@ async function analyzeGame() {
     if (c.isCheckmate()) state.evals[i] = { score: { cp: turn === 'w' ? -10000 : 10000 } };
     else if (c.isGameOver()) state.evals[i] = { score: { cp: 0 } };
     else {
-      const r = await engine.analyse(state.fens[i], { depth, multipv: 1 });
+      const r = await engine.analyse(state.fens[i], { depth, multipv: 2 });
       if (!state.reviewing) break;
-      const top = r.lines[0];
-      state.evals[i] = { score: toWhite(top.score, turn), best: r.bestmove, pv: top.pv };
+      const top = r.lines[0], second = r.lines[1];
+      state.evals[i] = { score: toWhite(top.score, turn), best: r.bestmove, pv: top.pv, second: second && toWhite(second.score, turn) };
     }
     prog.value = i + 1;
     if (i > 0) computeReview(i - 1);
@@ -289,11 +325,34 @@ async function analyzeGame() {
 function computeReview(i) {
   const before = state.evals[i], after = state.evals[i + 1];
   if (!before || !after) return;
-  const white = new Chess(state.fens[i]).turn() === 'w';
-  const wb = winPct(before.score), wa = winPct(after.score);
-  const drop = Math.max(0, white ? wb - wa : wa - wb);
+  const pos = new Chess(state.fens[i]), color = pos.turn(), white = color === 'w';
+  const mine = (s) => white ? winPct(s) : 100 - winPct(s);   // win % for the side that moved
+  const wBefore = mine(before.score), wAfter = mine(after.score);
+  const drop = Math.max(0, wBefore - wAfter);
   const isBest = before.best === state.main[i].uci;
-  state.review[i] = { drop, cls: classify(drop, isBest), acc: moveAccuracy(drop), white };
+  let cls = baseClass(drop, isBest);
+
+  // Book: early, sound opening moves (no opening database; heuristic)
+  if (i < 10 && drop < 3) cls = 'book';
+
+  // Brilliant: a sound piece sacrifice. Near-best move that still leaves material
+  // down after the opponent's best reply, without leaving you worse.
+  if (drop < 2 && after.pv?.length && wAfter >= 45 && wBefore < 97) {
+    const c = new Chess(state.fens[i + 1]);
+    const matBefore = material(pos, color);
+    try { const u = after.pv[0]; c.move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] }); } catch {}
+    const matAfterReply = material(c, color);
+    if (matBefore - matAfterReply >= 2 && cls !== 'book') cls = 'brilliant';
+  }
+
+  // Great: the only good move (the second-best move was much worse)
+  if (cls === 'best' && before.second && mine(before.score) - mine(before.second) >= 15 && wBefore < 97) cls = 'great';
+
+  // Miss: opponent just erred and you didn't punish it (but didn't lose the game either)
+  const prev = state.review[i - 1];
+  if (prev && ['mistake', 'blunder'].includes(prev.cls) && ['mistake', 'blunder'].includes(cls) && wAfter >= 35) cls = 'miss';
+
+  state.review[i] = { drop, cls, acc: moveAccuracy(drop), white, wBefore, wAfter };
 }
 function summarize() {
   const side = (w) => state.review.filter(r => r && r.white === w);
@@ -304,14 +363,30 @@ function summarize() {
     return (mean + harm) / 2;
   };
   const count = (arr, k) => arr.filter(r => r.cls === k).length;
-  const W = side(true), B = side(false);
-  const kinds = ['best', 'excellent', 'good', 'inaccuracy', 'mistake', 'blunder'];
+  const W = side(true), B = side(false), aW = acc(W), aB = acc(B);
   const h = state.headers || {};
-  $('summary').innerHTML = headerLine() + `<table>
-    <tr><th></th><th>${esc(h.White || 'White')}</th><th>${esc(h.Black || 'Black')}</th></tr>
-    <tr><td>Accuracy</td><td><b>${acc(W).toFixed(1)}%</b></td><td><b>${acc(B).toFixed(1)}%</b></td></tr>
-    ${kinds.map(k => `<tr><td class="${k}">${k[0].toUpperCase() + k.slice(1)} ${SYM[k]}</td><td>${count(W, k)}</td><td>${count(B, k)}</td></tr>`).join('')}
+  const name = (n, d) => esc(n && n !== '?' ? n : d);
+  $('summary').innerHTML = headerLine() + `<table class="review">
+    <tr><th></th><th>${name(h.White, 'White')}</th><th>${name(h.Black, 'Black')}</th></tr>
+    <tr><td>Accuracy</td><td><span class="accbox w">${aW.toFixed(1)}</span></td><td><span class="accbox b">${aB.toFixed(1)}</span></td></tr>
+    <tr><td title="Estimated from accuracy, like Chess.com's Game Rating. A rough guide, not an official number.">Game rating (est.)</td><td><b>${estRating(aW)}</b></td><td><b>${estRating(aB)}</b></td></tr>
+    ${KIND_ORDER.map(k => `<tr><td class="kind" style="color:${KINDS[k].color}">${badge(k)} ${KINDS[k].label}</td><td>${count(W, k)}</td><td>${count(B, k)}</td></tr>`).join('')}
   </table>`;
+}
+function commentFor(i, rv) {
+  const m = state.main[i], ev = state.evals[i];
+  const text = {
+    brilliant: 'is brilliant!', great: 'is a great move!', best: 'is the best move', excellent: 'is excellent',
+    good: 'is good', book: 'is a book move', inaccuracy: 'is an inaccuracy', mistake: 'is a mistake',
+    miss: 'is a miss: your opponent slipped and you didn\'t punish it', blunder: 'is a blunder',
+  }[rv.cls];
+  let s = `${badge(rv.cls, 'badge big')} <b>${m.san}</b> ${text}`;
+  const after = state.evals[i + 1];
+  if (after) s += ` <span class="muted">(${fmtScore(after.score)})</span>`;
+  if (!['best', 'brilliant', 'great', 'book'].includes(rv.cls) && ev?.best) {
+    s += `<div class="muted">Best was <b>${pvToSan(state.fens[i], [ev.best]).replace(/^\d+\.+(…)? ?/, '')}</b> (${fmtScore(ev.score)})</div>`;
+  }
+  return s;
 }
 
 /* ---------------- Eval graph ---------------- */
@@ -328,9 +403,9 @@ function drawGraph() {
   }
   ctx.strokeStyle = '#777'; ctx.beginPath(); ctx.moveTo(0, H / 2); ctx.lineTo(W, H / 2); ctx.stroke();
   state.review.forEach((r, i) => {
-    if (!r || !['mistake', 'blunder', 'inaccuracy'].includes(r.cls)) return;
+    if (!r || !['mistake', 'blunder', 'inaccuracy', 'miss', 'brilliant', 'great'].includes(r.cls)) return;
     const e = state.evals[i + 1]; if (!e) return;
-    ctx.fillStyle = { inaccuracy: '#f2c14e', mistake: '#f28c28', blunder: '#ff4d4d' }[r.cls];
+    ctx.fillStyle = KINDS[r.cls].color;
     ctx.beginPath(); ctx.arc((i + 1) / n * W, H - winPct(e.score) / 100 * H, 4 * devicePixelRatio, 0, 7); ctx.fill();
   });
   ctx.strokeStyle = '#5aa0ff'; ctx.lineWidth = 2;
