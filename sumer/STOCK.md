@@ -71,3 +71,25 @@ Attribution is not legally required for CC0 or NASA images, but crediting them i
 
 Images: The Metropolitan Museum of Art, Open Access (public domain). Earth imagery: NASA.
 
+
+## Video B-roll (Pixabay, Pixabay Content License: free to use, no attribution required)
+
+I kept 17 clips. They are listed in `stock/manifest.json` (`keep: true`). The media files are in `stock/pixabay/`, which is gitignored.
+
+| Pixabay ID | Use |
+|---|---|
+| 143419 | A match lighting a candle (intro, school at night) |
+| 51142 | Clay oil lamp (scribe-school mood) |
+| 151940 | Reeds (marsh and river texture) |
+| 168742, 146323 | River mist |
+| 43370 | River in flood (flood myth) |
+| 78, 161060 | Rain (lament) |
+| 38270, 389949 | Sandstorm and wind-blown dunes (fall, crumble) |
+| 134252 | Star trails (king list, deep time) |
+| 3068, 306 | Smoke overlays |
+| 175213 | Candle going out (ending) |
+| 128273, 128162, 128424 | Desert-ruin aerials. These are sites in Israel, so use them only as generic shots and never caption them as Sumer. |
+
+I rejected 34 clips: AI-generated fantasy "ziggurats" and pyramids with waterfalls, AI Egyptian queens, modern cities and floods, and off-topic clips. The reasons are in the manifest.
+
+Credit line, which is optional but courteous: "Additional footage: Pixabay contributors (Pixabay Content License)."
