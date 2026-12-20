@@ -93,3 +93,9 @@ I kept 17 clips. They are listed in `stock/manifest.json` (`keep: true`). The me
 I rejected 34 clips: AI-generated fantasy "ziggurats" and pyramids with waterfalls, AI Egyptian queens, modern cities and floods, and off-topic clips. The reasons are in the manifest.
 
 Credit line, which is optional but courteous: "Additional footage: Pixabay contributors (Pixabay Content License)."
+
+## Museum inserts (in the final cut)
+
+`inserts.py` builds 10 photo inserts, each 4.6 s long. They show the artefact on a walnut background with lamp lighting, a slow push-in and a gold caption. The inserts are laid over the silent cut, so the timings in RECORDING-SHEET.md don't change. The insert times are listed in `INSERTS` at the top of the script.
+
+Shots and times: F2 1:03, F5 1:51, K4 3:49, W1 4:06, W5 5:07, P1 5:50 and 5:58, P2 6:16 and 6:26, L1 6:56.

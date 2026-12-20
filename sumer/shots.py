@@ -772,7 +772,7 @@ def puabi_shot(tl, fid, dur):
     gl = (np.clip(np.sin(tl * 1.6 + ph), 0, 1) ** 12)[..., None] * spec[..., None]
     fr = rgb * (0.35 + 0.9 * fl * reveal) * (0.6 + 0.8 * beam) + gl * A.hexc('#fff0c0') * 1.4 * reveal
     motes(fr, tl, seed=3, n=90, amt=0.3, center=(960, 400))
-    for txd in [tx('pu0', 'Puabi', 120, 170, 1.5, sweep=2.1), sc('pu1', 'Ur · c. 2600–2500 BCE', 240, 2.4, size=38),
+    for txd in [tx('pu0', 'Puabi', 112, 128, 1.5, sweep=2.1), sc('pu1', 'Ur · c. 2600–2500 BCE', 182, 2.4, size=34),
                 it('pu2', 'Her seal says “queen”.', 64, 160, 12.0, 18.0), it('pu3', 'No husband named.', 64, 240, 13.5, 18.0),
                 sc('pu4', 'she may have ruled in her own right', 160, 18.5, size=38)]:
         say(fr, tl, **txd)
