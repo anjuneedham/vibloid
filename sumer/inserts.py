@@ -30,6 +30,22 @@ INSERTS = [
 ]
 
 PLATE = {'met-322903', 'met-324572', 'nasa-PIA11021', 'met-329072', 'met-329067'}
+# B-roll (Pixabay Content License): (start in cut, pixabay id, source in-point, length)
+BROLL = [
+    (30.2, '143419', 6.0, 3.8),   # match lights a candle: the school day begins
+    (171.3, '151940', 8.0, 3.8),  # reeds: Shuruppak's world
+    (225.2, '168742', 6.0, 3.6),  # river mist, then the delta insert
+    (237.3, '128273', 4.0, 3.6),  # generic desert ruin (no caption: not a Sumerian site)
+    (407.4, '38270', 10.0, 3.8),  # sandstorm: the next victim
+    (451.6, '78', 6.0, 3.8),      # rain: Ningal's lament
+    (475.3, '389949', 6.0, 3.8),  # dunes in wind: copying a dead city's poem
+    (484.3, '134252', 8.0, 3.8),  # star trails: 28,800 years
+    (516.2, '43370', 6.0, 3.8),   # river in flood
+    (557.0, '175213', 2.0, 4.0),  # candle goes out
+]
+GRADE = ('scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,'
+         'eq=saturation=0.55:contrast=1.06:brightness=-0.05:gamma=0.92,'
+         'colorbalance=rs=0.07:bs=-0.09:rm=0.07:bm=-0.07:rh=0.05:bh=-0.10,vignette=PI/4.2,noise=alls=5:allf=t')
 WALNUT = A.hexc('#17110c'); LAMP = A.hexc('#ffd98a')
 
 def manifest():
@@ -144,6 +160,14 @@ def final():
     args = ['ffmpeg', '-y', '-loglevel', 'error', '-stats', '-i', src]
     for i in range(len(INSERTS)): args += ['-i', os.path.join(OUT, f'ins{i:02d}.mov')]
     fc, last = [], '0:v'
+    m = manifest()
+    for j, (start, pid, ss, d) in enumerate(BROLL):
+        args += ['-ss', str(ss), '-t', str(d), '-i', os.path.join(HERE, m['pixabay-' + pid]['file'])]
+        k = len(INSERTS) + 1 + j
+        fc.append(f'[{k}:v]{GRADE},format=yuva420p,fade=t=in:d=0.7:alpha=1,fade=t=out:st={d - 0.7}:d=0.7:alpha=1,'
+                  f'setpts=PTS-STARTPTS+{start}/TB[b{j}]')
+        fc.append(f"[{last}][b{j}]overlay=eof_action=pass:enable='between(t,{start},{start + d})'[w{j}]")
+        last = f'w{j}'
     for i, (start, _, _) in enumerate(INSERTS):
         fc.append(f'[{i + 1}:v]setpts=PTS-STARTPTS+{start}/TB[s{i}]')
         fc.append(f'[{last}][s{i}]overlay=eof_action=pass:enable=\'between(t,{start},{start + DUR})\'[v{i}]')
