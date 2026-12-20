@@ -37,9 +37,8 @@ BROLL = [
     (225.2, '168742', 6.0, 3.6),  # river mist, then the delta insert
     (237.3, '128273', 4.0, 3.6),  # generic desert ruin (no caption: not a Sumerian site)
     (407.4, '38270', 10.0, 3.8),  # sandstorm: the next victim
-    (451.6, '78', 6.0, 3.8),      # rain: Ningal's lament
     (475.3, '389949', 6.0, 3.8),  # dunes in wind: copying a dead city's poem
-    (484.3, '134252', 8.0, 3.8),  # star trails: 28,800 years
+    (484.3, '134252', 8.0, 3.8, 'eq=brightness=0.05:gamma=1.7,'),  # star trails: 28,800 years
     (516.2, '43370', 6.0, 3.8),   # river in flood
     (557.0, '175213', 2.0, 4.0),  # candle goes out
 ]
@@ -161,10 +160,10 @@ def final():
     for i in range(len(INSERTS)): args += ['-i', os.path.join(OUT, f'ins{i:02d}.mov')]
     fc, last = [], '0:v'
     m = manifest()
-    for j, (start, pid, ss, d) in enumerate(BROLL):
+    for j, (start, pid, ss, d, *pre) in enumerate(BROLL):
         args += ['-ss', str(ss), '-t', str(d), '-i', os.path.join(HERE, m['pixabay-' + pid]['file'])]
         k = len(INSERTS) + 1 + j
-        fc.append(f'[{k}:v]{GRADE},format=yuva420p,fade=t=in:d=0.7:alpha=1,fade=t=out:st={d - 0.7}:d=0.7:alpha=1,'
+        fc.append(f'[{k}:v]{GRADE},{pre[0] if pre else ""}format=yuva420p,fade=t=in:d=0.7:alpha=1,fade=t=out:st={d - 0.7}:d=0.7:alpha=1,'
                   f'setpts=PTS-STARTPTS+{start}/TB[b{j}]')
         fc.append(f"[{last}][b{j}]overlay=eof_action=pass:enable='between(t,{start},{start + d})'[w{j}]")
         last = f'w{j}'
