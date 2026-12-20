@@ -6,3 +6,4 @@ render.log
 __pycache__/
 stock/met/
 stock/nasa/
+stock/pixabay/
