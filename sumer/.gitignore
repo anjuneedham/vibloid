@@ -1,0 +1,6 @@
+cache/
+shots/
+out/
+kf/
+render.log
+__pycache__/
