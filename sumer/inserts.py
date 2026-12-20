@@ -38,7 +38,6 @@ BROLL = [
     (237.3, '128273', 4.0, 3.6),  # generic desert ruin (no caption: not a Sumerian site)
     (407.4, '38270', 10.0, 3.8),  # sandstorm: the next victim
     (475.3, '389949', 6.0, 3.8),  # dunes in wind: copying a dead city's poem
-    (484.3, '134252', 8.0, 3.8, 'eq=brightness=0.05:gamma=1.7,'),  # star trails: 28,800 years
     (516.2, '43370', 6.0, 3.8),   # river in flood
     (557.0, '175213', 2.0, 4.0),  # candle goes out
 ]
